@@ -1,0 +1,84 @@
+<apex:page standardController="A__c" >
+    <script src="https://code.jquery.com/jquery-git2.js"/>
+    <script src="http://ajax.aspnetcdn.com/ajax/jquery/jquery-1.9.0.js"/>
+    <script src="https://code.jquery.com/ui/jquery-ui-git.js"/>
+    <apex:detail inlineEdit="true" />
+    <script type="text/javascript">
+            console.log(getInvoiceCurrency());
+            console.log(getBrandingTheme());
+            $(document).ready(setOnChange(getInvoiceCurrency()));
+
+            function getInvoiceCurrency(){
+                 var LabelName = 'test';
+                 var LabelsFromLabelCol = $(".labelCol");
+                 var LabelNames = [];
+                 var cId;
+
+                 $(".labelCol").each(function() { LabelNames.push($(this).text().trim());});
+                 for (var i = 0; i < LabelsFromLabelCol.length; i++) {
+                         LabelNames.push(LabelsFromLabelCol[i].textContent.substr(0, LabelName.length));
+                 }
+
+                 for (var i = 0; i < LabelNames.length; i++) {
+                     if ((LabelNames[i]).localeCompare(LabelName)==0) {
+                         console.log(LabelNames[i]);
+                         var childs = LabelsFromLabelCol[i].getElementsByTagName('span');
+                             cId = childs[0].id;
+                             cId = cId.slice(cId.indexOf(".")+1, cId.indexOf("-"));
+                         }
+                     }
+                 var child = $( "td.dataCol > div[id*="+cId+"]" );
+                 return child;
+                }
+
+             function getBrandingTheme(){
+                var LabelName = 'Status';
+                var LabelsFromLabelCol = $("[class$=labelCol]");
+                var LabelNames = [];
+                var sib;
+                for (var i = 0; i < LabelsFromLabelCol.length; i++) {
+                         LabelNames.push(LabelsFromLabelCol[i].textContent.substr(0, LabelName.length));
+                     }
+                for (var i = 0; i < LabelNames.length; i++) {
+                     if ((LabelNames[i]).localeCompare(LabelName)==0) {
+                         sib = $(LabelsFromLabelCol[i]);
+                         }
+                     }
+                return $(sib.next());
+                }
+
+            function setOnChange(el) {
+              //  el.bind("DOMCharacterDataModified", function() {
+                el.bind("DOMCharacterDataModified", function() {
+                 //   var elementID = $(this).attr('id');
+                    console.log('changed');
+                    setBrandingTheme(el);
+                //    if (!sfdcPage.editMode)
+                //    sfdcPage.activateInlineEditMode();
+
+                //    if (!sfdcPage.inlineEditData.isCurrentField(sfdcPage.getFieldById(elementID)))
+                //    sfdcPage.inlineEditData.openField(sfdcPage.getFieldById(elementID));
+
+                } );
+            }
+
+            function setBrandingTheme(element) {
+                alert('changed');
+                var el = document.getElementById(getBrandingTheme().children("div").attr('id'));
+                var clickedEl = document.getElementById(getBrandingTheme().attr('id'));
+                console.log(el.textContent + clickedEl.id);
+                var evnt = clickedEl["ondblclick"];
+                evnt.call(clickedEl);
+                el.innerHTML = 'Default';
+                el.css({ display: "block" });
+                //getBrandingTheme().dblclick();
+                //document.getElementById(getBrandingTheme().attr('id')).onclick();
+                //document.getElementById(getBrandingTheme().attr('id')).ondblclick();
+                //console.log(getBrandingTheme().children("sel"));
+                if(element.text().localeCompare('AED (United Arab Emirates Dirham)')==0) {
+                    el.innerHTML = 'Default';
+                  //  clickedEl.ondblclick.apply(clickedEl);
+                }
+            }
+    </script>
+</apex:page>

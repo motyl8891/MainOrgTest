@@ -1,0 +1,21 @@
+<apex:page standardController="Contact" recordSetVar="contacts">
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css" />
+	<!-- Optional theme -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap-theme.min.css" />
+	<!-- Latest compiled and minified JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js" />
+
+    <ul class="list-group">
+        <apex:repeat value="{!contacts}" var="c">
+            <li class="list-group-item">{!c.Name} </li>
+        </apex:repeat>
+    </ul>
+      
+    <!--  
+      <li class="list-group-item">Morbi leo risus</li>
+      <li class="list-group-item">Porta ac consectetur ac</li>
+      <li class="list-group-item">Vestibulum at eros</li>-->
+   
+     
+</apex:page>

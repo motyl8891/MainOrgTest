@@ -1,0 +1,38 @@
+<apex:page standardController="Donation__c">
+  <style>
+      .footer {
+        margin-top: 100px ;
+        text-align: center ;
+        font-size: 16px ;
+        font-family: verdana ;
+        width: 600px ;
+        height: 50px ;
+        background-color: #f6f6f6 ;
+    }
+  </style>
+  <apex:form >
+      <!-- Begin Default Content REMOVE THIS -->
+      <h1>Congratulations</h1><br />
+      Hallo, {!$User.FirstName}<br />
+      <apex:pageBlock >
+        This is your new Page: QuickCollect <br />
+        <!-- End Default Content REMOVE THIS -->
+        <apex:pageblockSection columns="2" title="Donation Details">
+          <apex:inputField value="{!Donation__c.Donation_Amount__c}"/>
+          Donation value is <b>{!Donation__c.Name} </b>
+        </apex:pageblockSection>
+        <apex:pageBlockTable value="{!Donation__c}" var="record">
+          <apex:column value="{!record.Name}"/>
+          <apex:column value="{!record.Donation_Amount__c}"/>
+          <apex:column value="{!record.Donation_Date__c}"/>
+        </apex:pageBlockTable>
+        <apex:pageBlockButtons >
+          <apex:commandButton action="{!save}" value="Update Value"/>
+        </apex:pageBlockButtons>
+    </apex:pageBlock>
+    <apex:detail />
+  </apex:form>
+  <div class="footer">
+    <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+  </div>
+</apex:page>

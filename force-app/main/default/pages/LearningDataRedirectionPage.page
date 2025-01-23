@@ -1,0 +1,6 @@
+<!--
+ - Created by golabeks on 2015-12-11.
+ -->
+
+<apex:page id="LearningDataRedirectionPage" standardController="Learning_Data__c" extensions="LearningDataRedirectionController" action="{!goToLearningApp}">
+</apex:page>

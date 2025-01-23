@@ -1,0 +1,3 @@
+<apex:page standardController="JobAdvertise__c" showHeader="false">   
+   <apex:iframe src="/maps/SourceBuilder?center={!JobAdvertise__c.test40__contact__r.MailingStreet}+100%2C{!JobAdvertise__c.test40__Contact__r.MailingCity}&zoom=15&size=400x168&markers=color%3Ared|{!JobAdvertise__c.test40__Contact__r.MailingStreet}+100%2C{!JobAdvertise__c.test40__Contact__r.MailingCity}%2C%2CDE&language=en_US&src=aloha"/>
+</apex:page>

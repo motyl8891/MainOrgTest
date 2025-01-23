@@ -1,0 +1,20 @@
+<apex:page controller="passparamController" docType="html-5.0">
+    <!-- Pass parameters from visualforce page to controller -->
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+
+    <apex:form >
+        <apex:pageblock >
+            Input2 Here
+            <apex:input type="date" value="{!myinput2}"/>
+            Input Here
+            <apex:input type="date" value="{!myinput}"/>
+            <apex:commandButton value="Submit" reRender="outputID" action="{!MyMethode}"/>
+        </apex:pageblock>
+        <apex:pageblock >
+            <b>Output here = </b>
+            <apex:outputText value="{!myoutput}" id="outputID"/>
+            <b>Output int here = </b>
+            <apex:outputText value="{!myoutput2}" id="outputID2"/>
+        </apex:pageblock>
+    </apex:form>
+</apex:page>

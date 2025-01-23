@@ -1,0 +1,9 @@
+<apex:page standardController="campaign" extensions="test17Controller">
+	<apex:stylesheet value="{!$Resource.TestPageLook}"/>
+	<apex:form >
+		<c:TestComponent objId="{!idString}" />
+	</apex:form>
+	<div class="footer">
+		<a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+	</div>
+</apex:page>

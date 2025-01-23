@@ -1,0 +1,9 @@
+<apex:page standardController="Contact">
+  <apex:form >
+      <apex:pageBlock id="Contact">
+          <apex:outputField value="{!Contact.AssistantName}"/>
+          <apex:outputField value="{!Contact.AssistantPhone}"/>
+          <apex:outputLink value="{!Contact.AssistantPhone}">{!Contact.AssistantPhone}</apex:outputLink><a href="tel:{!Contact.AssistantPhone}">{!Contact.AssistantPhone}</a>
+      </apex:pageBlock>
+  </apex:form>
+</apex:page>

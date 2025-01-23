@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Test_phone_validation</fullName>
+    <active>false</active>
+    <errorConditionFormula>NOT(REGEX(Phone,&quot;^(\\+\\d{1,3}\\s?)(\\d{1,4})?$&quot;))</errorConditionFormula>
+    <errorMessage>Test phone validation ^(\\+\\d{1,3}\\s?)$</errorMessage>
+</ValidationRule>

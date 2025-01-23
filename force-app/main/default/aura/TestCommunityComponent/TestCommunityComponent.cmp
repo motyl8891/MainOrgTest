@@ -1,0 +1,13 @@
+<aura:component controller="pdfGenerate" implements="forceCommunity:availableForAllPageTypes" access="global" >
+ <!-- <ltng:require scripts='/resource//path/to/js1.js,[/resource//path/to/js2.js]'  -->
+ <!-- afterScriptsLoaded="{!c.initLibrary}"  -->
+ <aura:handler name="change" value="{!v.pdfBlob}" action="{!c.myAction}"/>
+<!-- /> -->
+<aura:attribute name="type" type="String" default="Loading" />
+<aura:attribute name="pdfBlob" type="Blob" />
+<iframe aura:id="pdfFrame" src="/resource/lcins1_pdfjs/web/viewer.html" class="pdfFrame" onload="{!c.loadpdf}"></iframe>
+{!v.type}
+	<!--<aura:handler name="init" value="{!this}" action="{!c.initHandler}"/> -->
+    Test component
+    <lightning:button variant="destructive" label="Base" title="Base action" onclick="{!c.initHandler}"/>
+</aura:component>

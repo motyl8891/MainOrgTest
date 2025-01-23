@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Wykszta_cenie__c</fullName>
+    <label>Wykształcenie</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Podstawowe</fullName>
+                <default>true</default>
+                <label>Podstawowe</label>
+            </value>
+            <value>
+                <fullName>Średnie</fullName>
+                <default>false</default>
+                <label>Średnie</label>
+            </value>
+            <value>
+                <fullName>Wyższe</fullName>
+                <default>false</default>
+                <label>Wyższe</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

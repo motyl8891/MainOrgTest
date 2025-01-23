@@ -1,0 +1,66 @@
+.THIS {
+    width: 100% !important;
+}
+
+.THIS .searchHeader {
+    float: left;
+    width: 100%
+}
+.THIS .SalesforceLogo {
+    float: left;
+    width: 33%;
+}
+.THIS .SearchBox {
+    float: left;
+}
+.THIS .searchInput {
+    padding: 5%;
+    margin-top: 7%;
+    margin-left: 125%;
+}
+.THIS .slds-page-header{
+    clear: left;
+}
+.THIS .menuBar {
+    background-color: #16325C !important;
+    color: #EEE;
+    float: left;
+    width: 66px;
+    display:block;
+    height: 150% !important;
+}
+
+.THIS .menuBar--down {
+    padding-bottom: 90%;
+}
+
+.THIS .uiMenu{
+	 padding-bottom: 36px;
+}
+
+.THIS .slds-page-header{
+	 /*float: left;*/
+}
+
+/*.THIS body{
+	 background-color: #F0F1F2;
+}
+.THIS .mainContent{
+    background-color: #F0F1F2;
+    height: 80%;
+    width: auto;
+    float: left;
+}
+.THIS .searchHeader{
+    background-color: #FFF060;
+    height: 60px;
+    box-shadow:inset 0 -4px 2px -2px gray;
+    /*box-shadow:inset 131px 0px 22px 20px #9A57FF;*/
+/*}
+.THIS .header {
+    background-color: #BCE7F5 !important;
+    text-align: center;
+    font-size: 27px;
+    margin-left: -15px;
+}
+*/

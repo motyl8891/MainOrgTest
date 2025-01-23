@@ -1,0 +1,11 @@
+<apex:page controller="TestController2" docType="html-5.0">
+  <!-- Begin Default Content REMOVE THIS -->
+  <h1>Congratulations</h1>
+  This is your new Page: SamplePage2
+  <!-- End Default Content REMOVE THIS -->
+  <apex:Form >
+    <apex:input value="{!input1}"/>
+    <br/>Text:<apex:outputText value="{!showvalue}"></apex:outputText><br/>
+    <apex:commandButton value="Test" action="{!showvalue2}" />
+  </apex:Form>
+</apex:page>

@@ -1,0 +1,172 @@
+<apex:page >
+    <style>
+        .chartHidden{
+            display: none;
+        }
+        .chartShown{
+            display: block;
+        }
+    </style>
+    <apex:includeScript value="{!$Resource.Jquary}" />
+    <apex:includeScript value="{!$Resource.ForceTK}"  />
+    <apex:includeScript value="https://www.google.com/jsapi" />
+    <script>
+        function renderPieChart(report, column) {
+            // Default to first column
+            column = column || 0;
+
+            google.load("visualization", "1", {packages:["Table"], 'callback' : function() {
+                // Metadata for the aggregate column
+                var columnInfo = report.reportExtendedMetadata.aggregateColumnInfo[report.reportMetadata.aggregates[column]];
+
+                // Legends (not shown on pie chart)
+                var dataArray = [[
+                    report.reportExtendedMetadata.groupingColumnInfo[report.reportMetadata.groupingsDown[0].name].label,
+                    columnInfo.label
+                ]];
+
+                // Iterate through summary data
+                $.each(report.groupingsDown.groupings, function(index, grouping) {
+                    dataArray.push([grouping.label, report.factMap[index.toString()+"!T"].aggregates[column].value]);
+                });
+
+                var data = google.visualization.arrayToDataTable(dataArray);
+
+                var options = {
+                    title: report.attributes.reportName + ": " + columnInfo.label,
+                    is3D: true,
+                };
+
+                if (columnInfo.dataType === "currency") {
+                    var formatter = new google.visualization.NumberFormat({
+                        prefix: '$'
+                    });
+                    formatter.format(data, 1);
+                }
+
+                // Create and draw the chart
+                var chart = new google.visualization.Table(document.getElementById('piechart_3d'));
+                chart.draw(data, options);
+                var chart2 = new google.visualization.Table(document.getElementById('piechart_3d2'));
+                chart2.draw(data, options);
+            }});
+        }
+
+        function ShowOnPage(reportId){
+            if (reportId) {
+                // Get an instance of the REST API client and set the session ID
+                var client = new forcetk.Client();
+                client.setSessionToken('{!$Api.Session_ID}');
+
+                // We'll keep the report data around for the life of the page
+                var report = null;
+
+                // Run the report synchronously
+                client.ajax("/v29.0/analytics/reports/"+reportId+"?includeDetails=true", function(response){
+                    // Save the report data
+                    report = response;
+
+                    // For debugging
+                    $("#output").text(JSON.stringify(report, null, '    '));
+
+                    // Grab the aggregate metadata and load it into a <select>
+                    $.each(report.reportMetadata.aggregates, function(index, agg) {
+                        $("#selectAgg").append('<option value="'+index+'">'+
+                                                   report.reportExtendedMetadata.aggregateColumnInfo[agg].label+
+                                               '</option>');
+                    });
+
+                    renderPieChart(report);
+
+                    // We're done with the status
+                    $("#statusText").hide();
+
+                    // Show the pie chart
+                    $("#reportChart").removeClass("chartHidden").addClass("chartShown");
+                }, function(jqXHR, textStatus, errorThrown){
+                    // uh-oh
+                    $("#statusText").text("Error: "+jqXHR.status+" "+jqXHR.statusText);
+
+                    $("#output").text(jqXHR.responseText);
+                });
+
+                // Rerender the pie chart when the user selects an aggregation
+                $("#selectAgg").change(function () {
+                    renderPieChart(report, $('#selectAgg').val());
+                });
+            } else {
+                $("#statusText").text("Need a reportId!");
+            }
+        }
+
+        function ShowOnPage2(reportId){
+            if (reportId) {
+                // Get an instance of the REST API client and set the session ID
+                var client = new forcetk.Client();
+                client.setSessionToken('{!$Api.Session_ID}');
+
+                // We'll keep the report data around for the life of the page
+                var report = null;
+
+                // Run the report synchronously
+                client.ajax("/v29.0/analytics/reports/"+reportId+"?includeDetails=true", function(response){
+                    // Save the report data
+                    report = response;
+
+                    // For debugging
+                    $("#output2").text(JSON.stringify(report, null, '    '));
+
+                    // Grab the aggregate metadata and load it into a <select>
+                    $.each(report.reportMetadata.aggregates, function(index, agg) {
+                        $("#selectAgg2").append('<option value="'+index+'">'
+                            + report.reportExtendedMetadata.aggregateColumnInfo[agg].label
+                            + '</option>');
+                    });
+
+                    renderPieChart(report);
+
+                    // We're done with the status
+                    $("#statusText2").hide();
+
+                    // Show the pie chart
+                    $("#reportChart2").removeClass("chartHidden2").addClass("chartShown2");
+                }, function(jqXHR, textStatus, errorThrown) {
+                    // uh-oh
+                    $("#statusText2").text("Error: "+jqXHR.status+" "+jqXHR.statusText);
+                    $("#output2").text(jqXHR.responseText);
+                });
+
+                // Rerender the pie chart when the user selects an aggregation
+                $("#selectAgg2").change(function () {
+                    renderPieChart(report, $('#selectAgg2').val());
+                });
+            } else {
+                $("#statusText2").text("Need a reportId!");
+            }
+        }
+
+        // When the DOM is ready...
+        $(document).ready(function() {
+            var reportId = '{!$CurrentPage.parameters.reportId}';
+            var reportId2 = '{!$CurrentPage.parameters.reportId2}';
+            ShowOnPage(reportId);
+            ShowOnPage2(reportId2);
+        });
+    </script>
+    <h1 id="statusText">Loading data...</h1>
+    <div id="reportChart" class="chartHidden">
+        <label id="selectLabel" for="selectAgg">Show data for: </label>
+        <select id="selectAgg"></select>
+        <div id="piechart_3d" style="width: 500px; height: 300px;"></div>
+    </div>
+        <div id="reportChart2" class="chartHidden2">
+        <label id="selectLabel2" for="selectAgg2">Show data for: </label>
+        <select id="selectAgg2"></select>
+        <div id="piechart_3d2" style="width: 500px; height: 300px;"></div>
+    </div>
+    <div>
+        <br/>
+        <h1>Raw Response</h1>
+        <pre id="output"></pre><br/>
+    </div>
+</apex:page>

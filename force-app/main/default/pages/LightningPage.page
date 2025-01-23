@@ -1,0 +1,28 @@
+<apex:page >
+    <apex:includeLightning />
+
+    <div id="lightning" />
+
+    <script>
+        $Lightning.use("c:MyVFAp", function() {
+          $Lightning.createComponent("ui:button",
+          { label : "Press Me!" },
+          "lightning",
+          function(cmp) {
+            // do some stuff
+          });
+          $Lightning.createComponent("lightning:button",
+          { label : "Press Me2!" },
+          "lightning",
+          function(cmp) {
+            // do some stuff
+          });
+          $Lightning.createComponent("c:dataTable",
+          {  },
+          "lightning",
+          function(cmp) {
+            // do some stuff
+          });
+        });
+    </script>
+</apex:page>

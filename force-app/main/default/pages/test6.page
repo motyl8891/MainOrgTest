@@ -1,0 +1,57 @@
+<apex:page controller="cos">
+    <style>
+        .footer {
+            margin-top: 100px ;
+            text-align: center ;
+            font-size: 16px ;
+            font-family: verdana ;
+            width: 600px ;
+            height: 50px ;
+            background-color: #f6f6f6;
+        }
+    </style>
+    <script data-require="jquery@*" data-semver="2.1.4" src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+    <apex:form >
+        <apex:selectRadio value="{!livraison}" layout="pageDirection" id="radios">
+            <apex:selectOption id="a" itemLabel="aaa" itemValue="radio1"/>
+            <apex:selectOption id="b" itemLabel="bbb" itemValue="radio2"/>
+            <apex:selectOption id="c" itemLabel="bbbc" itemValue="radio3"/>
+        </apex:selectRadio>
+    </apex:form>
+    <div id="diva">
+        blablaA
+    </div>
+    <div id="divb">
+        blablaB
+    </div>
+    <div id="divc">
+        blablaC
+    </div>
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+    <script type="text/javascript">
+        // j$ = jQuery.noConflict();
+        jQuery(document).ready(function() {
+            $('[id$=diva]').hide();
+            $('[id$=divb]').hide();
+            $('[id$=divc]').hide();
+            jQuery('input:radio[name$=radios]').change(function(){
+                var radio_value= $(this).val();
+                if(radio_value=='radio1'){
+                jQuery('[id$=diva]').show();
+                    jQuery('[id$=divb]').hide();
+                    jQuery('[id$=divc]').hide();
+                }else if(radio_value=='radio2'){
+                    jQuery('[id$=diva]').hide();
+                    jQuery('[id$=divb]').show();
+                    jQuery('[id$=divc]').hide();
+                }else{
+                    jQuery('[id$=diva]').hide();
+                    jQuery('[id$=divb]').hide();
+                    jQuery('[id$=divc]').show();
+                }
+            });
+        });
+    </script>
+</apex:page>

@@ -1,0 +1,11 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForRecordHome,force:hasRecordId" access="global" controller="auraButtonHandler">
+	<style>
+    
+    </style>
+    <aura:attribute name="recordId" type="String"/>
+	<aura:handler name="init" value="{!this}" action="{!c.init}" />
+    
+	<p class="slds-align_absolute-center">Value was incremented!</p><br></br>
+	<lightning:button class="button_incrementValue" variant="brand" label="Ok" onclick="{! c.cancel }" />
+	
+</aura:component>

@@ -1,0 +1,6 @@
+<apex:page showHeader="true" standardController="Zadanie__c">
+  <!-- Begin Default Content REMOVE THIS -->
+  <h1>Congratulations</h1>
+  This is your new Page: newtest
+  <!-- End Default Content REMOVE THIS -->
+</apex:page>

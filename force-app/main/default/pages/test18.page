@@ -1,0 +1,15 @@
+<apex:page >
+	<!-- <apex:stylesheet value="{!$Resource.TestPageLook}"/> -->
+	<!-- <apex:composition template="test19"> template must be to anather website -->
+		<!-- <apex:define name="footer">	
+			<div class="footer">
+				<a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+			</div>
+		</apex:define>
+	</apex:composition> -->
+	<!-- main page which uses template -->
+	<apex:composition template="test19">
+		<apex:define name="header">(page) This is the header of mypage</apex:define>
+		<apex:define name="body">(page) This is the body of mypage</apex:define>
+	</apex:composition>
+</apex:page>

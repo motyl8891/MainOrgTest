@@ -1,0 +1,40 @@
+<apex:page controller="test7Controller" showHeader="true">
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+	<!-- // <script data-require="jquery@*" data-semver="2.1.4" src="https://code.jquery.com/jquery-2.1.4.min.js"></script> -->
+    <apex:form >
+      	<!-- <apex:input type="date" value="{!data1}"></apex:input> -->
+        <!-- <apex:inputField value="{!aObject.YesName__c}"/> -->
+        <br />
+        <apex:pageBlock title="Tooltip page block">
+            <apex:outputPanel id="Enterprise">
+	        	<apex:pageBlockSection >
+		            <apex:pageBlockSectionItem helpText="{!$Label.ToolTipDescription}">
+		                <apex:outputLabel value="{!$Label.ToolTipLabel}"/>
+				        <apex:inputField value="{!aObject.YesName__c}">
+			                <apex:actionSupport event="onchange" reRender="Enterprise"/>
+			          	</apex:inputField>
+				    </apex:pageBlockSectionItem>
+				    <apex:pageBlockSectionItem helpText="{!$Label.ToolTipDescription}">
+		                <apex:outputLabel value="{!$Label.ToolTipLabel}"/>
+				        <apex:OutputField value="{!aObject.YesName__c}" />
+				    </apex:pageBlockSectionItem>
+	        	</apex:pageBlockSection>
+	        </apex:outputPanel>
+        </apex:pageBlock>
+        <apex:pageBlock id="dropBlock" mode="edit">
+            <apex:pageBlockSection title="Elements" columns="1" showHeader="false">
+                <!-- ... a number of other pageBlockSectionItems-->
+                <apex:pageBlockSectionItem helpText="String">
+                    <apex:outputLabel value="Required String Property" />
+                    <apex:outputPanel layout="block" styleClass="requiredInput">
+                        <div class="requiredBlock"></div>
+                        <apex:inputText value="{!data1}" required="true"/>
+                    </apex:outputPanel>
+                </apex:pageBlockSectionItem>
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+  	<div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+</apex:page>

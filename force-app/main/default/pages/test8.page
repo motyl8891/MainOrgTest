@@ -1,0 +1,60 @@
+<apex:page controller="test2s">
+<apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <style type="text/css">
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        a: hover {
+            background: #ffffff;
+            text-decoration: none;
+        }
+        a.podpowiedz span {
+            display: none;
+            padding: 2px 3px;
+            margin-left: 8px;
+            width: 130px;
+        }
+        img {
+            border: none;
+        }
+        a.podpowiedz:hover span{
+            display: inline;
+            position: absolute;
+            margin: 15px 0 0 5px;
+            background: #dddddd;
+            border: 1px solid #b30000;
+            color: #000000;
+            -moz-opacity: 0.8;
+            opacity:.80;
+            filter: alpha(opacity=80);
+            text-align: center;
+        }
+    </style>
+    <p>Podpowiedź <a class="podpowiedz" href="#">w dymku<span>To jest taki sobie dymek :)</span></a>. Bla bla bla jakis tekst.</p>
+    <p>A tu inny <a class="podpowiedz" href="#">dymek<span><img src="../demo/PN.png" width="69px" height="69px" /></span></a> z obrazkiem w środku.</p>
+    <!-- End Default Content REMOVE THIS -->
+    <apex:form >
+        <apex:inputText styleClass="cssbody" value="{!datename}" size="10" id="demo" onfocus="DatePicker.pickDate(false, 'myPage:myForm:demo', false);" />
+        <table>
+            <tr>
+                <!-- <input id="demo3" type="text" size="25"><a href="javascript&colon;NewCal('demo3','ddmmmyyyy',true,24)"><img src="images/cal.gif" width="16" height="16" border="0" alt="Pick a date"></a> -->
+                <!-- NewCal([textbox id],[date format],[show time in calendar?],[time mode (12,24)?]) -->
+                <td>
+                    Date<br/>
+                    <apex:pageBlock >
+                        <apex:pageBlockSection >
+                            <input id="t" name="datee" onfocus="DatePicker.pickDate(false,this, false);" size="12" tabindex="28" type="text" />
+                            <apex:inputField value="{!acc.Birthdate} "/>
+                        </apex:pageBlockSection>
+                    </apex:pageBlock>
+                    <span class="dateFormat">
+                        [&nbsp;<a href="javascript&colon;DatePicker.insertDate('2/3/2011', 't', true);">2/3/2011</a>&nbsp;]
+                    </span>
+                </td>
+            </tr>
+        </table>
+    </apex:form>
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+</apex:page>

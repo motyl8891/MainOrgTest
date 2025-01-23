@@ -1,0 +1,14 @@
+<aura:component controller="pdfGenerate" implements="forceCommunity:availableForAllPageTypes" access="GLOBAL">
+	<aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+	<aura:attribute name="pdfData" type="String"/>
+	<aura:attribute name="pdfDataDownload" type="String"/>
+	<aura:attribute name="pdfContainer" type="Aura.Component[]"/>
+	<div class="pdfContent">
+		{!v.pdfContainer}
+	</div>
+	<lightning:button variant="destructive" label="Base" title="Base action" onclick="{!c.handleCreate}"/>
+	<a href="{!v.pdfDataDownload}" download="file.pdf">download</a>
+
+	<!-- {!v.pdfData} -->
+	<img src="http://sennheiser-brandzone.com/themes/custom/images/brand-visual.jpg"/>
+</aura:component>

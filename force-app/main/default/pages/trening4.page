@@ -1,0 +1,17 @@
+<apex:page controller="TestController">
+ <apex:pageBlock >
+    <apex:form >
+       <!--  <apex:repeat value="{!Summaries}" var="summary"> -->
+       <!--     {!summary.Name}: {!summary.Quantity}<br/> -->
+      <!--  </apex:repeat> -->
+        <apex:pageBlockTable value="{!Summaries}" var="summary">
+<apex:column value="{!summary.Quantity}"/>
+<apex:column value="{!summary.name}"/>
+<apex:column value="{!summary.CID}"/>
+
+<!-- <apex:column value="{!b.week__c}"/> -->
+<!-- <apex:column value="{!b.BookingHours__c}"/> -->
+</apex:pageBlockTable>
+    </apex:form>
+     </apex:pageBlock>
+</apex:page>

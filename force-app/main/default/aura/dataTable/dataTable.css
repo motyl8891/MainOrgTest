@@ -1,0 +1,35 @@
+.THIS .btn{
+    width: auto;
+    margin: auto;
+    text-align: center;
+    margin-right: 2px;
+}
+.THIS table {
+    height: auto;
+	width: auto;
+    margin: auto;
+}
+.THIS .header {
+    background-color: #BCE7F5 !important;
+    text-align: center;
+    font-size: 27px;
+}
+.THIS .buttonsArea {
+    width: auto;
+    margin: auto;
+    text-align: center;
+}
+.THIS thead th {
+  /*background-color: #006DCC;
+  color: white;*/
+}
+.THIS tr td:last-child,
+.THIS tr th:last-child {
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+.THIS tr td:first-child,
+.THIS tr th:first-child {
+  	border-top-left-radius: 6px;
+  	border-bottom-left-radius: 6px;
+}

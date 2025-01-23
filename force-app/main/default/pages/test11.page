@@ -1,0 +1,23 @@
+<apex:page standardController="Contact" recordSetVar="contacts">
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <apex:form >
+        <apex:pageBlock title="Donors">
+            <apex:outputText value="{!resultSize}"/>
+            <apex:commandLink styleClass="btn" value="First" action="{!first}" rendered="{!hasprevious}"/>
+            <apex:commandLink styleClass="btn" value="Next" action="{!next}" rendered="{!hasNext}"/>
+            <apex:commandLink styleClass="btn" title="previous" value="Previous" action="{!previous}" rendered="{!hasprevious}"/>
+            <apex:commandLink styleClass="btn" title="previous" value="Last" action="{!last}" rendered="{!hasNext}"/>
+            <apex:pageBlockTable value="{!contacts}" var="contact">
+                <apex:column headerValue="Name">
+                    <apex:outputField value="{!contact.Name}"/>
+                </apex:column>
+                <apex:column headerValue="Created Date">
+                    <apex:outputField value="{!contact.CreatedDate}"/>
+                </apex:column>
+            </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+</apex:page>

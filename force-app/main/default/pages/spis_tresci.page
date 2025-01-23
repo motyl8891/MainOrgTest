@@ -1,0 +1,287 @@
+<apex:page docType="html-5.0"  sidebar="false">
+
+    <style>
+        .pbSubheader {
+            background-color: #1797C0 !important
+        }
+        .list tr:hover {
+          background-color: #ffff99;
+        }
+    </style>
+    <!-- <apex:stylesheet value="{!$Resource.visualstrap}"/> -->
+    <div class="slds">
+    <apex:tabPanel switchType="client" selectedTab="name1" id="theTabPanel">
+        <apex:tab label="Apex" name="name1" id="tabOne">
+            <apex:pageBlock >
+                <!-- <vs:importvisualstrap theme="paper" /> -->
+                <!-- <vs:visualstrapblock > -->
+                    <!-- <vs:panel title="Working Usable Code Examples(Mostly :-))" type="success"> -->
+                    <!-- <apex:pageBlockSection title="unsorted code samples" columns="1"> -->                      
+                <table class="list">
+                    <tr class="headerRow">
+                        <th>Lp.</th>
+                        <th>Example Name</th>
+                        <th>Page Name</th>
+                        <th>Percent of Completion</th>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test6" >hiding divs on radiobutton click</a></td>
+                        <td>test6</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test7" >ToolTip Example working partially</a></td>
+                        <td>test7</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test8" >Working Standard Calendar from SFDC in every browser</a></td>
+                        <td>test8</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test9" >Visual Force Component test</a></td>
+                        <td>test9</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test10" >Angular get data</a></td>
+                        <td>test10</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test11" >Pagination Example</a></td>
+                        <td>test11</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>7.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test12" >Dependant picklist using apex </a></td>
+                        <td>test12</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>8.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test13" >Dependant picklist using JS</a></td>
+                        <td>test13</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>9.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test14" >For Future Examples</a></td>
+                        <td>test14</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>10.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test15" >POC for Community. Check if Standard community licence can see more than 10 custom objects</a></td>
+                        <td>test15</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>11.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/samplepage2" >Input showed in output after click</a></td>
+                        <td>samplepage2</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>12.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/samplepage3" >Some Select option To check</a></td>
+                        <td>samplepage3</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>13.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/remotetest" >Some Remote Action test</a></td>
+                        <td>remotetest</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>14.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/quickcollect" >Input text into table after click test</a></td>
+                        <td>quickcollect</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>15.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/dashboardsvisualforce" >Workaround with dashboards to have a lot more than 20</a></td>
+                        <td>dashboardsvisualforce</td>
+                        <td></td>
+                    </tr>
+                </table>
+                <!-- </vs:panel> -->
+                <!-- </apex:pageBlockSection> -->
+                <!-- </vs:visualstrapblock> -->
+            </apex:pageBlock>
+        </apex:tab>
+        <apex:tab label="VisualForce" name="name2" id="tabTwo">
+            <apex:pageBlock >
+                <table class="list">
+                    <tr class="headerRow">
+                        <th>Lp.</th>
+                        <th>Example Name</th>
+                        <th>Page Name</th>
+                        <th>Percent of Completion</th>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test16" >Visual Force custom component playground</a></td>
+                        <td>test16</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test17" >Visual Force custom component partially reusable, only with standardcontroller and custom setting</a></td>
+                        <td>test17</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test18">main page using template from test19 (apex:composition,apex:insert,apex:define)</a></td>
+                        <td>test18</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test19">Template for test18 (apex:composition,apex:insert,apex:define)</a></td>
+                        <td>test19</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test20">For Future Examples</a></td>
+                        <td>test20</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="/apex/test21">Inline edit</a></td>
+                        <td>test21</td>
+                        <td></td>
+                    </tr>
+                </table>
+            </apex:pageBlock>
+        </apex:tab>
+        <apex:tab label="APIs" name="name3" id="tabtree">
+            <apex:pageBlock >
+                tralalala
+            </apex:pageBlock>
+        </apex:tab>
+        <apex:tab label="certification Data" name="name5" id="tabfive">
+            <apex:pageBlock >
+                <table class="list">
+                    <tr class="headerRow">
+                        <th>Lp.</th>
+                        <th>Link</th>
+                        <th>Description</th>
+                    </tr>
+                     <tr>
+                        <td>1.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://agileones.wordpress.com/2012/02/10/salesforce-sales-cloud-the-factors-that-influence-sales-metrics-kpiskey-performance-indicatiors-and-business-challenges">Sales Cloud Consultant</a></td>
+                        <td>Something about KPI</td>
+                    </tr>
+                </table>
+            </apex:pageBlock>
+        </apex:tab>
+        <apex:tab label="Przydatne linki" name="name4" id="tabFour">
+            <apex:pageBlock >
+                <table class="list">
+                    <tr class="headerRow">
+                        <th>Lp.</th>
+                        <th>Link</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://developer.salesforce.com/page/Cheat_Sheets" >Cheat Sheets</a></td>
+                        <td>Cheat Sheets</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="http://www.salesforcehacker.com/2014/03/auto-magical-things-you-can-do-with.html">Salesforce Link Hacks</a></td>
+                        <td>Salesforce Link Hacks</td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="http://amitsalesforce.blogspot.com/2015/02/defining-templates-with-apexcomposition.html" >VF composition define insert</a></td>
+                        <td>Interesting link about templates(composition,define,insert), but also some interesting links in sidebar</td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://help.salesforce.com/apex/HTViewSolution?urlname=Standard-Field-Record-ID-Prefix-Decoder&language=en_US" >SFDC Prefixes</a></td>
+                        <td>Specification of dalesforce ID construction</td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://developer.salesforce.com/page/Sample_SOAP_Messages" >Soap Api</a></td>
+                        <td>Soap Api Requests Examples</td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="http://scottgeosits.com/2014/08/14/scripting-data-loads-for-salesforce-part-1/" >Ant DataLoader</a></td>
+                        <td>Instructions how to set up ant to use it as dataloader</td>
+                    </tr>
+                    <tr>
+                        <td>7.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://developer.salesforce.com/docs/atlas.en-us.198.0.pages.meta/pages/pages_compref.htm/" >VisualForce Components</a></td>
+                        <td>Shortcut to list of all visualforce components</td>
+                    </tr>
+                    <tr>
+                        <td>8.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://developer.salesforce.com/docs/atlas.en-us.198.0.pages.meta/pages/pages_variables_functions.htm" >VisualForce Formulas</a></td>
+                        <td>Shortcut to list of all visualforce formulas</td>
+                    </tr>
+                    <tr>
+                        <td>9.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://developer.salesforce.com/docs/atlas.en-us.dataLoader.meta/dataLoader/loader_params.htm" >Data loader params</a></td>
+                        <td>Data loader params for ANT</td>
+                    </tr>
+                    <tr>
+                        <td>10.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://developer.salesforce.com/releases/release/Spring15/TestClasses" >testSetup Method</a></td>
+                        <td>new Best Practice in testing Spring 2015</td>
+                    </tr>
+                    <tr>
+                        <td>11.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="http://www.jitendrazaa.com/blog/" >Blog</a></td>
+                        <td>Some blog provided by some Indian guy Jitendra Zaa or what ever</td>
+                    </tr>
+                    <tr>
+                        <td>12.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="http://www.jitendrazaa.com/blog/salesforce/auto-generate-package-xml-using-ant-complete-source-code-and-video/" >Ant dynamic package</a></td>
+                        <td>Tutorial how to build dynamically package.xml using metadata API oraz ANT (not tried) </td>
+                    </tr>
+                    <tr>
+                        <td>13.</td>
+                        <td><a id="thePage:theForm:theCommandLink" href="https://sites.google.com/site/ezrakenigsberg/" >Obróbka danych</a></td>
+                        <td>Zestaw do obróbki danych w SFDC </td>
+                    </tr>
+                </table>
+            </apex:pageBlock>
+        </apex:tab>
+    </apex:tabPanel>
+    </div>
+    <footer class="modal-footer">
+        <div class="label label-warning">VisualStrap Powered(not anymore)</div>
+    </footer>
+    <script type="text/javascript">
+piAId = '163511';
+piCId = '1171';
+
+(function() {
+    function async_load(){
+        var s = document.createElement('script'); s.type = 'text/javascript';
+        s.src = ('https:' == document.location.protocol ? 'https://pi' : 'http://cdn') + '.pardot.com/pd.js';
+        var c = document.getElementsByTagName('script')[0]; c.parentNode.insertBefore(s, c);
+    }
+    if(window.attachEvent) { window.attachEvent('onload', async_load); }
+    else { window.addEventListener('load', async_load, false); }
+})();
+</script>
+</apex:page>

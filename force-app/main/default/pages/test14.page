@@ -1,0 +1,18 @@
+<apex:page controller="test14Controller">
+   <!-- <apex:stylesheet value="{!URLFOR($Resource.SLDS0120, 'assets/styles/salesforce-lightning-design-system-vf.css')}" />
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <apex:form >
+        <apex:inputField value="{!user.firstName}"/>
+        {!date1}
+        <br/>
+        {!date2}
+        <apex:commandButton action="{!changeName}" value="click"/>
+    </apex:form>
+    <!-- Begin Default Content REMOVE THIS -->
+    <h1>Congratulations</h1>
+    This is your new Page: test14
+    <!-- End Default Content REMOVE THIS -->
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div> -->
+</apex:page>

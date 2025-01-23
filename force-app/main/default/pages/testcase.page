@@ -1,0 +1,4 @@
+<apex:page standardController="Case">
+  Sławek Case!
+  <apex:detail />
+</apex:page>

@@ -1,0 +1,9 @@
+<apex:page >
+	<apex:stylesheet value="{!$Resource.TestPageLook}"/>
+  	<apex:form >
+  		<c:MyVisualforceComponent NumberOfColumns="6"/>
+  	</apex:form>
+	<div class="footer">
+		<a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+	</div>
+</apex:page>

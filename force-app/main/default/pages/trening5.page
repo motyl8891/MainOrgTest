@@ -1,0 +1,34 @@
+<apex:page controller="trening5controller">
+    <apex:pageBlock title="{!a}" ></apex:pageBlock>
+    <apex:form >
+        <apex:commandbutton value="TMC Member Checklist" onclick="window.location='/apex/MemberFileChecklist?id='; return false;"/>
+    </apex:form>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <analytics:reportChart reportId="00O24000001Af8s"/>
+    <a onclick="window.top.location = '/services/data/v29.0/analytics/reports/00O240000017mAl'">
+        <analytics:reportChart reportId="/analytics/reports/01Z24000000LbOu"  size="tiny" cacheResults="false"></analytics:reportChart>
+    </a>
+</apex:page>

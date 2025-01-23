@@ -1,0 +1,20 @@
+<apex:component controller="VisualForceComponentController">
+ 
+    <apex:attribute name="NumberOfColumns" description="Nomber of columns in table"  type="Integer" required="true"/>
+ 
+    <!-- <apex:attribute name="inputList_string" description="Received list of strings" type="string[]" assignTo="{!Received_List_string}" required="false"/> -->
+
+    <!-- <apex:attribute name="InputList_sObje" description="Received list of sObject records" type="sObject[]" assignTo="{!Received_List_sObject}" required="false"/> -->
+ 
+    <!-- Print your received string here -->
+    <b> Received Input string is  : </b><apex:outputtext value="{!NumberOfColumns}"/>
+    <apex:pageblock > 
+        <apex:pageblocktable value="{!Received_List_string}" var="str"  >
+            <apex:repeat >
+                <apex:column headerValue="String">
+                    <apex:outputtext value="{!str}"/>
+                </apex:column>
+            </apex:repeat>
+        </apex:pageblocktable>
+    </apex:pageblock>
+</apex:component>

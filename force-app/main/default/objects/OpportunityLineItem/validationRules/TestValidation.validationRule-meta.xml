@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TestValidation</fullName>
+    <active>false</active>
+    <errorConditionFormula>Product2.CanUseRevenueSchedule = true</errorConditionFormula>
+    <errorMessage>Cant add this product</errorMessage>
+</ValidationRule>

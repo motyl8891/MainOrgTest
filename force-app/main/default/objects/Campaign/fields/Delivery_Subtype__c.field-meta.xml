@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Subtype__c</fullName>
+    <label>Delivery Subtype</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Delivery_Type__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mass mailing</fullName>
+                <default>false</default>
+                <label>Mass mailing</label>
+            </value>
+            <value>
+                <fullName>Targeted mailing</fullName>
+                <default>false</default>
+                <label>Targeted mailing</label>
+            </value>
+            <value>
+                <fullName>Facebook</fullName>
+                <default>false</default>
+                <label>Facebook</label>
+            </value>
+            <value>
+                <fullName>Twitter</fullName>
+                <default>false</default>
+                <label>Twitter</label>
+            </value>
+            <value>
+                <fullName>Candidate website</fullName>
+                <default>false</default>
+                <label>Candidate website</label>
+            </value>
+            <value>
+                <fullName>Other website</fullName>
+                <default>false</default>
+                <label>Other website</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Mail</controllingFieldValue>
+            <controllingFieldValue>Email</controllingFieldValue>
+            <valueName>Mass mailing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mail</controllingFieldValue>
+            <controllingFieldValue>Email</controllingFieldValue>
+            <valueName>Targeted mailing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web</controllingFieldValue>
+            <valueName>Candidate website</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web</controllingFieldValue>
+            <controllingFieldValue>Social</controllingFieldValue>
+            <valueName>Other website</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Social</controllingFieldValue>
+            <valueName>Facebook</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Social</controllingFieldValue>
+            <valueName>Twitter</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

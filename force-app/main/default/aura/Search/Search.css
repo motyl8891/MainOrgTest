@@ -1,0 +1,23 @@
+.THIS {
+    
+}
+
+.THIS.search{
+    width:200px;
+}
+.THIS .searchInput{
+    width: 100%;
+}
+.THIS #filter {
+   
+     vertical-align: top;
+      }
+.THIS #tabela {
+    width: 100%;
+	font-family: verdana,arial,sans-serif;
+	font-size:11px;
+	
+	border-width: 1px;
+	border-color: #666666;
+	border-collapse: collapse;
+}

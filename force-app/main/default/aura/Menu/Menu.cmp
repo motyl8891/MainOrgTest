@@ -1,0 +1,37 @@
+<aura:component implements="flexipage:availableForAllPageTypes">
+    <aura:registerEvent name="dataTransferEvent" type="c:dataTransferEvent" />
+    <aura:attribute name="term" type="String" default="world"/>
+
+    
+      <div class="menu-content">
+        <ui:menu >
+            <button class="toggleButton" onclick="{!c.toggle}">
+                <img src="/resource/LightningAppResources/images/lightningC2.png" />
+            </button>
+            <!--<div aura:id="menuContent">
+                <div class="menu-Item">
+                    <img class="menu-Item-image" src="/resource/LightningAppResources/images/apexc.png" />
+                    <ui:menuTriggerLink aura:id="Apex" label="Apex" class="menu-Item-Link" click="{!c.sendParam}"/>
+                </div>
+                <div class="menu-Item">
+                    <img class="menu-Item-image" src="/resource/LightningAppResources/images/Visualforcec.png" />
+                    <ui:menuTriggerLink aura:id="VisualForce" label="VisualForce" class="menu-Item-Link" click="{!c.sendParam}"/>
+                </div>
+                <div class="menu-Item">
+                    <img class="menu-Item-image" src="/resource/LightningAppResources/images/lightningC2.png" />
+                    <ui:menuTriggerLink aura:id="Aura" label="Aura" class="menu-Item-Link" click="{!c.sendParam}"/>
+                </div>
+                <div class="menu-Item">
+                    <img class="menu-Item-image" src="/resource/LightningAppResources/images/APIc.jpg" />
+                    <ui:menuTriggerLink aura:id="API" label="API" class="menu-Item-Link" click="{!c.sendParam}"></ui:menuTriggerLink>
+                </div>
+                <div class="menu-Item">
+                    <ui:menuTriggerLink aura:id="CertificationData" label="Certifiation Data" class="menu-Item-Link" click="{!c.sendParam}"/>
+                </div>
+                <div class="menu-Item">
+                    <ui:menuTriggerLink aura:id="HandyLinks" label="Handy Links" class="menu-Item-Link" click="{!c.sendParam}"/>
+                </div>
+            </div>-->
+        </ui:menu>
+    </div>
+</aura:component>

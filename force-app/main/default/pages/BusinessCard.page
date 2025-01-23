@@ -1,0 +1,9 @@
+<apex:page >
+  <apex:form >
+      <apex:outputText value="{!$User.FirstName}"/>
+      <apex:outputText value="{!$User.LastName}"/>
+      <apex:outputText value="{!$User.Email}"/>
+      <apex:outputText value="{!$User.Phone}"/>
+      <apex:outputText value="{!$User.Title}"/>
+  </apex:form>
+</apex:page>

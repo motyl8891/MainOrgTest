@@ -1,0 +1,79 @@
+<apex:page controller="CommunityTest" showHeader="false" sidebar="false">
+    <a target="_blank" id="theLink" name="theLink" href="https://slawekgolabek-dev-ed.my.salesforce.com/01h?retURL=%2Fui%2Fsetup%2FSetup%3Fsetupid%3DLabelWorkbench&setupid=LabelWorkbenchSetup">www.salesforce.com</a>
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <br/><H1>A</H1>
+    <ul>
+        <apex:repeat value="{!asStringList}" var="a">
+            <li>{!a}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>B</H1>
+    <ul>
+        <apex:repeat value="{!bsStringList}" var="b">
+            <li>{!b}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>child</H1>
+    <ul>
+        <apex:repeat value="{!childsStringList}" var="child">
+            <li>{!child}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>detail</H1>
+    <ul>
+        <apex:repeat value="{!detailsStringList}" var="detail">
+            <li>{!detail}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>donor</H1>
+    <ul>
+        <apex:repeat value="{!donorsStringList}" var="donor">
+            <li>{!donor}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>employee</H1>
+    <ul>
+        <apex:repeat value="{!employeesStringList}" var="employee">
+            <li>{!employee}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>incident</H1>
+    <ul>
+        <apex:repeat value="{!incidentsStringList}" var="incident">
+            <li>{!incident}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>invoice</H1>
+    <ul>
+        <apex:repeat value="{!invoicesStringList}" var="invoice">
+            <li>{!invoice}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>invoiceStatesmant</H1>
+    <ul>
+        <apex:repeat value="{!invoiceStatesmantsStringList}" var="invoiceStatesmant">
+            <li>{!invoiceStatesmant}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>job</H1>
+    <ul>
+        <apex:repeat value="{!jobsStringList}" var="job">
+            <li>{!job}</li>
+        </apex:repeat>
+    </ul>
+    <br/><H1>parent</H1>
+    <ul>
+        <apex:repeat value="{!parentnamesStringList}" var="parent">
+            <li>{!parent}</li>
+        </apex:repeat>
+    </ul>
+    <!--    <apex:iframe src="www.facebook.com" id="theFrame" />
+    <script>document.getElementById('theFrame').height = window.innerHeight + 220;</script> -->
+    <!-- Begin Default Content REMOVE THIS -->
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+    <script>
+    console.log("Hello!");
+    </script>
+</apex:page>

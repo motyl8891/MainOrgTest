@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employees_Payment</fullName>
+    <columns>NAME</columns>
+    <columns>Employee__c</columns>
+    <columns>Paid__c</columns>
+    <columns>From__c</columns>
+    <columns>To__c</columns>
+    <columns>Amount_of_Jobs_Done__c</columns>
+    <columns>Amount__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Payment__c.EmployeePayment</value>
+    </filters>
+    <label>Employees Payment</label>
+    <language>en_US</language>
+</ListView>

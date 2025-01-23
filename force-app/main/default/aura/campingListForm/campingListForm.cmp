@@ -1,0 +1,30 @@
+<aura:component >
+	<aura:registerEvent name="addItem" type="c:addItemEvent"/>
+    <aura:attribute name="newItem" 
+                    type="Camping_Item__c" 
+                    required="false" 
+                    default="{ 'sobjectType': 'Camping_Item__c',
+                    'Name': '',
+                    'test40__Quantity__c': 0,
+                    'test40__Price__c': 0,
+                    'test40__Packed__c': false }"/>
+    <div class="slds-form-element slds-is-required">
+        <div class="slds-form-element__control">
+            <ui:inputText aura:id="campingName" label="Name" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Name}" required="true"/>
+        </div>
+    </div>
+    <div class="slds-form-element slds-is-required">
+        <ui:inputNumber aura:id="campingQuantity" label="Camping Quantity" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Quantity__c}" required="true"/>
+    </div>
+    <div class="slds-form-element slds-is-required">
+        <ui:inputCurrency aura:id="campingPrice" label="Camping Price" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Price__c}" required="true"/>
+    </div>
+    <div class="slds-form-element slds-is-required">
+        <ui:inputCheckbox label="Camping Packed" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Packed__c}" required="true"/>
+    </div>
+    <div class="slds-form-element">
+    	<ui:button label="Submit Form"
+                  class="slds-button slds-button--brand"
+                  press="{!c.submitForm}"/>
+    </div>
+</aura:component>

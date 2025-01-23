@@ -1,0 +1,13 @@
+<apex:page >
+	<apex:stylesheet value="{!$Resource.TestPageLook}"/>
+  	<!-- <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+  	<apex:insert name="footer" /> -->
+  	<!-- That is template to test18 -->
+  	<apex:outputText value="(template) This is before the header"/>
+    <br/><apex:insert name="header"/>
+    <br/><apex:outputText value="(template) This is between the header and body"/>
+    <br/><apex:insert name="body"/>
+	<div class="footer">
+		<a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+	</div>
+</apex:page>

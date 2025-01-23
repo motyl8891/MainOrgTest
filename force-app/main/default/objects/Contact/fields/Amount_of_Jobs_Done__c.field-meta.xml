@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount_of_Jobs_Done__c</fullName>
+    <label>Amount of Jobs Done</label>
+    <summarizedField>JobAdvertise__c.Amount_of_Executed_Jobs__c</summarizedField>
+    <summaryForeignKey>JobAdvertise__c.Contact__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <type>Summary</type>
+</CustomField>

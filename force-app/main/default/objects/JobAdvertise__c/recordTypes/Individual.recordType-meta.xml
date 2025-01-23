@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Individual</fullName>
+    <active>true</active>
+    <label>Individual</label>
+    <picklistValues>
+        <picklist>Booking_Type__c</picklist>
+        <values>
+            <fullName>Ad Hoc</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Bi-week</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Day</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Week</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

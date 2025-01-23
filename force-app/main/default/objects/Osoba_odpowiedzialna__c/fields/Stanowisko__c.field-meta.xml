@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stanowisko__c</fullName>
+    <label>Stanowisko</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Specjalista</fullName>
+                <default>false</default>
+                <label>Specjalista</label>
+            </value>
+            <value>
+                <fullName>Kierownik</fullName>
+                <default>false</default>
+                <label>Kierownik</label>
+            </value>
+            <value>
+                <fullName>Dyrektor</fullName>
+                <default>false</default>
+                <label>Dyrektor</label>
+            </value>
+            <value>
+                <fullName>HR</fullName>
+                <default>false</default>
+                <label>HR</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

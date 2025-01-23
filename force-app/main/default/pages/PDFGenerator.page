@@ -1,0 +1,11 @@
+<apex:page controller="DataDisplayController" renderAs="pdf">
+	<head>
+		<style>
+		@page{
+        	size: A4 landscape;
+        }
+		</style> 
+	</head> 
+    {!PDFData}
+    <apex:image url="http://sennheiser-brandzone.com/themes/custom/images/brand-visual.jpg" height="100%" width="100%"/>
+</apex:page>

@@ -1,0 +1,24 @@
+<apex:page standardController="A__c" extensions="test12controller" >
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <script data-require="jquery@*" data-semver="2.1.4" src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+    <apex:form >
+        <apex:pageBlock mode="edit">
+            <apex:pageblockSection title="Dependent Picklists" columns="2">
+                <div class="displayInlineBlock searchCriteriaItem">
+                    <apex:inputField value="{!aForDependandList.Choice__c}"/>
+                </div>
+                <div class="displayInlineBlock searchCriteriaItem subCategoryOtherEvent">
+                    <apex:inputField value="{!aForDependandList.SubChoice__c}"/>
+                </div>
+            </apex:pageblockSection>
+        </apex:pageBlock>
+    </apex:form>
+    <script type="text/javascript">
+        $('.subCategoryOtherEvent').keypress(function(event) {
+            processEnterPress(event, 'filterNonSpaceProdButton');
+        });
+    </script>
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+</apex:page>

@@ -1,0 +1,14 @@
+<apex:page standardController="Contact" recordSetVar="a">
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <apex:form >
+        <apex:pageBlock Title="List of Contacts">
+            <apex:pageBlockTable value="{!a}" var="b">
+                <apex:column value="{!b.FirstName}"/>
+                <apex:inlineEditSupport />
+            </apex:pageBlockTable>
+        </apex:pageBlock>
+    </apex:form>
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+</apex:page>

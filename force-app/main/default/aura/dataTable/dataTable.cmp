@@ -1,0 +1,60 @@
+<aura:component controller="LearningDataSelector" implements="flexipage:availableForAllPageTypes">
+    <aura:attribute name="LearningDataArray" type="sObject[]"/>
+    <aura:attribute name="FiltredDataArray" type="sObject[]"/>
+    <aura:attribute name="msg" type="String" default="Apex" />
+    <aura:attribute name="edit" type="Boolean" default="true"/>
+    <aura:handler name="init" value="{!this}" action="{!c.getData}"/>
+    <aura:handler event="c:dataTransferEvent" action="{!c.searched}"/>
+    <aura:registerEvent name="SearchDataLoadEvent" type="c:SearchDataLoadEvent" />
+    <aura:dependency resource="markup://force:*" type="EVENT"/>
+	<div class="container">
+        <!--<div class="header">
+            <b> List of {!v.msg} Content </b>
+        </div>-->
+        <br/>
+        <div class="buttonsArea">
+           <!-- <ui:button label="change value" press="{!c.CreateRecord}"/>-->
+            <a class="slds-button slds-button--neutral" title="New" href="/a0b/e">New</a>
+            <a class="slds-button slds-button--neutral" title="New" href="/">Cancel</a>
+        </div>
+        <br/>
+        <table class="slds-table slds-table--bordered slds-table--cell-buffer">
+            <thead>
+                <tr class="slds-text-heading--label">
+                    <th><strong> Lp. </strong></th>
+                    <th> <strong>  Id  </strong> </th>
+                    <th> <strong>  Name </strong> </th>
+                    <aura:if isTrue="{!v.edit}">
+                        <th> <strong>  Page Name </strong> </th>
+                        <aura:set attribute="else">
+                            <th> <strong>  Page Name </strong> </th>
+                            <th> <strong>  Description </strong> </th>
+                        </aura:set>
+                    </aura:if>
+                </tr>
+            </thead>
+            <tbody>
+                <aura:iteration items="{!v.FiltredDataArray}" var="obj">
+                    <tr>
+                        <td> {!obj.test40__Lpg__c} </td>
+                        <td> <a href="{! '/'+obj.Id+'/e?retURL='+obj.Id}"> {!obj.Id} </a> </td>
+                        <td> {!obj.Name}  </td>
+                        <aura:if isTrue="{!v.edit}">
+                            <td> <a target="_blank" href="{! '../'+obj.test40__Data_URL__c}">{!obj.test40__Data_URL__c} </a></td>
+                            <aura:set attribute="else">
+                                <td> <a target="_blank" href="{!obj.test40__Data_URL__c}">{!obj.test40__Data_URL__c} </a></td>
+                                <td> {!obj.test40__Description__c} </td>
+                            </aura:set>
+                        </aura:if>
+                    </tr>
+                </aura:iteration>
+            </tbody>
+        </table>
+        <br/>
+        <div class="buttonsArea lds-button-group">
+            <a class="slds-button slds-button--neutral" href="/a0b/e">New</a>
+            <a class="slds-button slds-button--neutral">Cancel</a>
+        </div>
+        <br/>
+ 	</div>
+</aura:component>

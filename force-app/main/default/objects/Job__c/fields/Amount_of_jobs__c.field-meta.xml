@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount_of_jobs__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(  Booking_Type__c  , &quot;Day&quot;, 
+Cleaning_End_Date__c  -  Execute_Date__c, &quot;Week&quot;, 
+(Cleaning_End_Date__c  -  Execute_Date__c)/7,&quot;Bi-week&quot;,
+(Cleaning_End_Date__c  -  Execute_Date__c)/14,&quot;Month&quot;, 
+(Cleaning_End_Date__c  -  Execute_Date__c)/30,1)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Amount of jobs</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

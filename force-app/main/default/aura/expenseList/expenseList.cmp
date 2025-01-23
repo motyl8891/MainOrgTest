@@ -1,0 +1,24 @@
+<aura:component >
+	<aura:attribute name="expense" type="Expense__c"/>
+	<!-- Color the item blue if the expense is reimbursed -->   
+	<div class="{!v.expense.test40__Reimbursed__c == true ? 'listRecord recordLayout blue' : 'listRecord recordLayout white'}">
+            <a aura:id="expense" href="{!'/' + v.expense.Id}">
+                <div class="itemTitle">{!v.expense.Name}</div>
+            </a>
+        <div class="recordItem">Amount:
+            <ui:outputNumber value="{!v.expense.test40__Amount__c}" format=".00"/>
+        </div>
+        <div class="recordItem">Client:
+            <ui:outputText value="{!v.expense.test40__Client__c}"/>
+        </div>
+        <div class="recordItem">Date:
+            <ui:outputDateTime value="{!v.expense.test40__Date__c}" />
+        </div>
+        <div class="recordItem">Reimbursed?
+            <ui:inputCheckbox value="{!v.expense.test40__Reimbursed__c}" click="{!c.update}"/>
+        </div>
+        <div>
+        Ciekawe czy sie pokaże
+        </div>
+	</div>
+</aura:component>

@@ -1,0 +1,7 @@
+<apex:page standardController="Contact">
+    <apex:form >
+    	<apex:inputField value="{!Contact.FirstName}"/>
+        <apex:inputField value="{!Contact.LastName}"/>
+        <apex:outputField value="{!Contact.Owner.Email}"/>
+    </apex:form>
+</apex:page>

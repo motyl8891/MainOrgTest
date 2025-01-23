@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Kandydat__c</fullName>
+    <label>Kandydat</label>
+    <referenceTo>Kandydat__c</referenceTo>
+    <relationshipLabel>Zgłoszenia</relationshipLabel>
+    <relationshipName>Zg_oszenia</relationshipName>
+    <relationshipOrder>1</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

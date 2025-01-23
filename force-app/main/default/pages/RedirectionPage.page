@@ -1,0 +1,6 @@
+<!--
+ - Created by golabeks on 2015-12-11.
+ -->
+
+<apex:page id="RedirectionPage" controller="RedirectionController" action="{!goToLearningApp}">
+</apex:page>

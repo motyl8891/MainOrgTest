@@ -1,0 +1,14 @@
+.THIS {
+   display: table; 
+}
+.THIS .button_incrementValue {
+        align: center;
+    }
+
+button.slds-button.slds-button--brand.button_incrementValue.test40LightningTestButtom {
+    	left: 45%;
+    	margin-top: 10px;
+}
+p.slds-align_absolute-center.test40LightningTestButtom {
+    margin-top: 70px;
+}

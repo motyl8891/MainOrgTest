@@ -1,0 +1,15 @@
+<apex:page controller="test20Controller">
+    <apex:stylesheet value="{!$Resource.TestPageLook}"/>
+    <apex:form >
+		Apex:CommandButton:<apex:commandButton value="testButton"  action="{!save}" />
+		<br />Apex:CommandLink:<apex:commandLink action="{!save}" value="testLink"/>
+		<br />Apex:inputCheckbox:<apex:inputCheckbox />
+		<br />Apex:inputField:
+		<br />Apex:inputFile:<!-- <apex:inputFile /> -->
+		<br />Apex:inputHidden:
+		<br />
+    </apex:form>
+    <div class="footer">
+        <a id="thePage:theForm:theCommandLink" href="/apex/spis_tresci" >Powrót do spisu treści</a>
+    </div>
+</apex:page>

@@ -1,0 +1,52 @@
+<aura:component controller="CampingListController">
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+	<aura:handler name="addItem" event="c:addItemEvent" action="{!c.handleAdditem}"/>
+    <aura:attribute name="items" type="Camping_Item__c[]" required="false"/>
+    <aura:attribute name="newItem" 
+                    type="Camping_Item__c" 
+                    required="false" 
+                    default="{ 'sobjectType': 'Camping_Item__c',
+                    'Name': '',
+                    'test40__Quantity__c': 0,
+                    'test40__Price__c': 0,
+                    'test40__Packed__c': false }"/>
+    <c:campingListForm />
+    
+
+    
+    
+    
+    <ui:button label="Create Camping"
+              class="slds-button slds-button--brand"
+              press="{!c.clickCreateCamping}"/>
+    <ui:button label="Get Camping"
+              class="slds-button slds-button--brand"
+              press="{!c.doInit}"/>
+    <ui:button label="Save Campings"
+              class="slds-button slds-button--brand"
+              press="{!c.saveRecords}"/>
+    
+        <table class="slds-table slds-table--bordered slds-table--cell-buffer">
+          <thead>
+            <tr class="slds-text-heading--label">
+              <th scope="col" title="Opportunity Name">
+                 <div class="slds-truncate">Name</div>
+              </th>
+              <th scope="col" title="Account Name">
+                 <div class="slds-truncate">Quantity</div>
+              </th>
+              <th scope="col" title="Close Date">
+                 <div class="slds-truncate">Price</div>
+              </th>
+              <th scope="col" title="Stage">
+                 <div class="slds-truncate">Packed</div>
+              </th>
+            </tr>
+          </thead>
+          <aura:iteration items="{!v.items}" var="item">
+              <tbody>
+                <c:campingListItem item="{!item}" />
+              </tbody>
+          </aura:iteration>
+        </table>
+</aura:component>

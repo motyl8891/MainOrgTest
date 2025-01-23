@@ -1,0 +1,32 @@
+/*.THIS{}
+.THIS .menu-Item-Link{
+    float: left;
+    width: 80%;
+    color: #EEE;
+}
+.THIS .menu-Item-image {
+    float: left;
+    width: 20%;
+    padding-right: 8px;
+}
+.THIS .menu-Item {
+    margin: 4px 8px 4px 8px;
+    padding: 10px;
+    border: 12px;
+}
+.THIS .hide {
+    display: none;
+}
+.THIS .show {
+    display: inline-block;
+}
+.THIS .logo:hover {
+    background-color: red;
+    border-radius: 2px;
+}
+.THIS .menu-Item-Link:hover {
+    background-color: #061C3F;
+    border-radius: 4px;
+}
+.THIS .menu-content {
+}*/
