@@ -1,4 +1,4 @@
-Public class AccountHandler {
+public class AccountHandler {
 ///////////////////////////////aaff
     public static Account insertNewAccount(String param) {
         Account acc = new Account();
