@@ -1,7 +1,5 @@
 <aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForRecordHome,force:hasRecordId" access="global" controller="auraButtonHandler">
-	<style>
-    
-    </style>
+
     <aura:attribute name="recordId" type="String"/>
 	<aura:handler name="init" value="{!this}" action="{!c.init}" />
     
