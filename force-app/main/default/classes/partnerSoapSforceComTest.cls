@@ -1,6 +1,6 @@
-@isTest
+@IsTest
 public class partnerSoapSforceComTest {
-    @isTest 
+    @IsTest
 	static void testRunAs() { 
         Test.setMock(WebServiceMock.class, new partnerSoapSforceComCalloutMockTest());        
         Test.startTest();
@@ -25,7 +25,7 @@ public class partnerSoapSforceComTest {
         
     }   
 	
-	@isTest 
+	@IsTest
 	static void testWrapper() { 
         sobjectPartnerSoapSforceCom.sObject_x objectRecord = new sobjectPartnerSoapSforceCom.sObject_x();
     }   

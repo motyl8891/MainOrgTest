@@ -1,11 +1,11 @@
-@isTest
+@IsTest
 public class TestDataFactory {
     public static User ConstructUser() {
         User userRecord = new User(
             FirstName = 'Test',
             LastName = 'TestUser', 
-            email = 'maile@doesnotexist.com', 
-            profileId = [SELECT id FROM Profile WHERE name='Standard Platform User'][0].Id, 
+            Email = 'maile@doesnotexist.com',
+            ProfileId = [SELECT Id FROM Profile WHERE Name='Standard Platform User'][0].Id,
             Username = 'puser000@amamama.com' + System.currentTimeMillis(),
             CompanyName = 'TEST',
             Title = 'title',
@@ -15,6 +15,7 @@ public class TestDataFactory {
             LanguageLocaleKey = 'en_US',
             LocaleSidKey = 'en_US'
         );
+
         return userRecord;
     }
     
@@ -29,7 +30,7 @@ public class TestDataFactory {
     public static List<Contact> ConstructContacts(Integer cnt, List<Account> accts){
         List<Contact> contactList = new List<Contact>();
         for(Integer i = 0; i < cnt; i++) {
-            contactList.add(new Contact(LastName = 'Test' + String.valueOf(i), accountId = accts[i].Id));
+            contactList.add(new Contact(LastName = 'Test' + String.valueOf(i), AccountId = accts[i].Id));
         }
         return contactList;
     }

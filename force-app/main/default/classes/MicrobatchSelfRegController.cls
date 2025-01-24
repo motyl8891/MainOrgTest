@@ -6,8 +6,8 @@ public class MicrobatchSelfRegController {
 
     public MicrobatchSelfRegController() {
         String expid = ApexPages.currentPage().getParameters().get('expid');
-        if (expId != null) {
-            Site.setExperienceId(expId);
+        if (expid != null) {
+            Site.setExperienceId(expid);
         }
     }
 
@@ -33,7 +33,7 @@ public class MicrobatchSelfRegController {
         Account acc = new Account();
         acc.Name = 'Account for ' + lastName;
         Contact c = new Contact();
-        c.lastName = lastName;
+        c.LastName = lastName;
 
         try {
             UUID =  Network.createExternalUserAsync(u, c,acc);

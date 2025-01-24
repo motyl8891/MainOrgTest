@@ -6,7 +6,7 @@ public with sharing class TestController {
         AggregateResult[] results = [
             SELECT
                 Name,
-                Count(Id) Quantity
+                COUNT(Id) Quantity
             FROM Opportunity
             GROUP BY Name
         ];

@@ -1,9 +1,9 @@
 public class test2s {
-    Public Date datename {get; set;}
+    public Date datename {get; set;}
     
-    public contact acc {get; set;}
+    public Contact acc {get; set;}
     //jakis tekst
     public test2s() {
-    acc = new contact();
+    acc = new Contact();
     }
 }

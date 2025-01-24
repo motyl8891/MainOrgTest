@@ -4,7 +4,7 @@ public class pdfGenerate {
         @AuraEnabled
         public static String  generatePdf(){
 		System.debug('generatePdf');
-            List<Account> records = [SELECT ID, Name, AccountNumber FROM Account LIMIT :limitRecords];
+            List<Account> records = [SELECT Id, Name, AccountNumber FROM Account LIMIT :limitRecords];
             // String pdfText;
             // pdfText = '<HTML><BODY>';
             // pdfText = pdfText + '<H2>Account Records in PDF</H2>';

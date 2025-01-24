@@ -1,4 +1,4 @@
-@RestResource(urlMapping='/Account/*')
+@RestResource(UrlMapping='/Account/*')
 global class RestApiSample {
     global class ETResponse {
         public Integer Status {get; set;}

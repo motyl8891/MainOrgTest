@@ -4,7 +4,7 @@
  */
 public with sharing class MyProfilePageController {
     private User user;
-    private boolean isEdit = false;
+    private Boolean isEdit = false;
 
     public User getUser() {
         return user;
@@ -13,32 +13,32 @@ public with sharing class MyProfilePageController {
     public MyProfilePageController() {
         user = [
             SELECT
-                id,
-                email,
-                username,
-                usertype,
-                communitynickname,
-                timezonesidkey,
-                languagelocalekey,
-                firstname,
-                lastname,
-                phone,
-                title,
-                street,
-                city,
-                country,
-                postalcode,
-                state,
-                localesidkey,
-                mobilephone,
-                extension,
-                fax,
-                contact.email
+                Id,
+                Email,
+                Username,
+                UserType,
+                CommunityNickname,
+                TimeZoneSidKey,
+                LanguageLocaleKey,
+                FirstName,
+                LastName,
+                Phone,
+                Title,
+                Street,
+                City,
+                Country,
+                PostalCode,
+                State,
+                LocaleSidKey,
+                MobilePhone,
+                Extension,
+                Fax,
+                Contact.Email
             FROM User
-            WHERE id = :UserInfo.getUserId()
+            WHERE Id = :UserInfo.getUserId()
         ];
         // guest users should never be able to access this page
-        if (user.usertype == 'GUEST') {
+        if (user.UserType == 'GUEST') {
             throw new NoAccessException();
         }
     }
@@ -52,13 +52,13 @@ public with sharing class MyProfilePageController {
     }
 
     public void save() {
-        if (user.contact != null) {
-            setContactFields(user.contact, user);
+        if (user.Contact != null) {
+            setContactFields(user.Contact, user);
         }
         try {
             update user;
-            if (user.contact != null) {
-                update user.contact;
+            if (user.Contact != null) {
+                update user.Contact;
             }
             isEdit=false;
         } catch(DmlException e) {
@@ -74,43 +74,43 @@ public with sharing class MyProfilePageController {
         isEdit=false;
         user = [
             SELECT
-                id,
-                email,
-                username,
-                communitynickname,
-                timezonesidkey,
-                languagelocalekey,
-                firstname,
-                lastname,
-                phone,
-                title,
-                street,
-                city,
-                country,
-                postalcode,
-                state,
-                localesidkey,
-                mobilephone,
-                extension,
-                fax,
-                contact.email
+                Id,
+                Email,
+                Username,
+                CommunityNickname,
+                TimeZoneSidKey,
+                LanguageLocaleKey,
+                FirstName,
+                LastName,
+                Phone,
+                Title,
+                Street,
+                City,
+                Country,
+                PostalCode,
+                State,
+                LocaleSidKey,
+                MobilePhone,
+                Extension,
+                Fax,
+                Contact.Email
             FROM User
-            WHERE id = :UserInfo.getUserId()
+            WHERE Id = :UserInfo.getUserId()
         ];
     }
 
     public static void setContactFields(Contact c, User u) {
-        c.title = u.title;
-        c.firstname = u.firstname;
-        c.lastname = u.lastname;
-        c.email = u.email;
-        c.phone = u.phone;
-        c.mobilephone = u.mobilephone;
-        c.fax = u.fax;
-        c.mailingstreet = u.street;
-        c.mailingcity = u.city;
-        c.mailingstate = u.state;
-        c.mailingpostalcode = u.postalcode;
-        c.mailingcountry = u.country;
+        c.Title = u.Title;
+        c.FirstName = u.FirstName;
+        c.LastName = u.LastName;
+        c.Email = u.Email;
+        c.Phone = u.Phone;
+        c.MobilePhone = u.MobilePhone;
+        c.Fax = u.Fax;
+        c.MailingStreet = u.Street;
+        c.MailingCity = u.City;
+        c.MailingState = u.State;
+        c.MailingPostalCode = u.PostalCode;
+        c.MailingCountry = u.Country;
     }
 }

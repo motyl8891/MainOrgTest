@@ -8,25 +8,25 @@ public with sharing class MyProfilePageControllerTest {
     static void testSetContactFields() {
         User u = [
             SELECT
-                title,
-                firstname,
-                lastname,
-                email,
-                phone,
-                mobilephone,
-                fax,
-                street,
-                city,
-                state,
-                postalcode,
-                country
+                Title,
+                FirstName,
+                LastName,
+                Email,
+                Phone,
+                MobilePhone,
+                Fax,
+                Street,
+                City,
+                State,
+                PostalCode,
+                Country
             FROM User
-            WHERE id =: UserInfo.getUserId()
+            WHERE Id =: UserInfo.getUserId()
         ];
         Contact c = new Contact();
         MyProfilePageController.setContactFields(c, u);
-        System.assertEquals(c.firstname, u.firstname, 'firstname should have been set as the firstname of the user for the contact');
-        System.assertEquals(c.lastname, u.lastname, 'lastname should have been set as the lastname of the user for the contact');
+        System.assertEquals(c.FirstName, u.FirstName, 'firstname should have been set as the firstname of the user for the contact');
+        System.assertEquals(c.LastName, u.LastName, 'lastname should have been set as the lastname of the user for the contact');
     }
 
     @IsTest(SeeAllData=true)
@@ -34,28 +34,28 @@ public with sharing class MyProfilePageControllerTest {
         // Modify the test to query for a portal user that exists in your org
         List<User> existingPortalUsers = [
             SELECT
-                profileId,
-                userRoleId
+                ProfileId,
+                UserRoleId
             FROM User
-            WHERE UserRoleId <> null AND UserType='CustomerSuccess'
+            WHERE UserRoleId <> NULL AND UserType='CustomerSuccess'
         ];
         if (existingPortalUsers.isEmpty()) {
             User currentUser = [
                 SELECT
-                    title,
-                    firstname,
-                    lastname,
-                    email,
-                    phone,
-                    mobilephone,
-                    fax,
-                    street,
-                    city,
-                    state,
-                    postalcode,
-                    country
+                    Title,
+                    FirstName,
+                    LastName,
+                    Email,
+                    Phone,
+                    MobilePhone,
+                    Fax,
+                    Street,
+                    City,
+                    State,
+                    PostalCode,
+                    Country
                 FROM User
-                WHERE id =: UserInfo.getUserId()
+                WHERE Id =: UserInfo.getUserId()
             ];
             MyProfilePageController controller = new MyProfilePageController();
             System.assertEquals(currentUser.Id, controller.getUser().Id, 'Did not successfully load the current user');
@@ -68,18 +68,18 @@ public with sharing class MyProfilePageControllerTest {
             c.LastName = 'TestContact';
             insert c;
 
-            c.title = currentUser.title;
-            c.firstname = currentUser.firstname;
-            c.lastname = currentUser.lastname;
-            c.email = currentUser.email;
-            c.phone = currentUser.phone;
-            c.mobilephone = currentUser.mobilephone;
-            c.fax = currentUser.fax;
-            c.mailingstreet = currentUser.street;
-            c.mailingcity = currentUser.city;
-            c.mailingstate = currentUser.state;
-            c.mailingpostalcode = currentUser.postalcode;
-            c.mailingcountry = currentUser.country;
+            c.Title = currentUser.Title;
+            c.FirstName = currentUser.FirstName;
+            c.LastName = currentUser.LastName;
+            c.Email = currentUser.Email;
+            c.Phone = currentUser.Phone;
+            c.MobilePhone = currentUser.MobilePhone;
+            c.Fax = currentUser.Fax;
+            c.MailingStreet = currentUser.Street;
+            c.MailingCity = currentUser.City;
+            c.MailingState = currentUser.State;
+            c.MailingPostalCode = currentUser.PostalCode;
+            c.MailingCountry = currentUser.Country;
             controller.save();
             System.assert(Page.ChangePassword.getUrl().equals(controller.changePassword().getUrl()));
         } else {
@@ -98,9 +98,9 @@ public with sharing class MyProfilePageControllerTest {
                 System.assert(controller.getIsEdit() == false);
             }
             // verify that the user and contact were updated
-            existingPortalUser = [Select id, fax, Contact.Fax from User where id =: existingPortalUser.Id];
-            System.assert(existingPortalUser.fax == randFax);
-            System.assert(existingPortalUser.Contact.fax == randFax);
+            existingPortalUser = [SELECT Id, Fax, Contact.Fax FROM User WHERE Id =: existingPortalUser.Id];
+            System.assert(existingPortalUser.Fax == randFax);
+            System.assert(existingPortalUser.Contact.Fax == randFax);
         }
     }
 }

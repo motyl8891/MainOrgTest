@@ -14,13 +14,14 @@ global class RemoteSiteHelperController {
 		MetadataConnectionWarning = false;
 		if(!RemoteSiteHelperController.checkMetadataAPIConnection())
 		{
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Error, 'Unable to connect to the Salesforce Metadata API.'));
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Error, 'A Remote Site Setting must be created in your org before you can use this tool.'));
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Error, 'Press the Create Remote Site Setting button to perform this step or refer to the post install step below to perform this manually.'));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.ERROR, 'Unable to connect to the Salesforce Metadata API.'));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.ERROR, 'A Remote Site Setting must be created in your org before you can use this tool.'));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.ERROR, 'Press the Create Remote Site Setting button to perform this step or refer to the post install step below to perform this manually.'));
 			MetadataConnectionWarning = true;
 			MetadataApiException = '';
-			if(RemoteSiteHelperController.LastMetadataAPIConnectionException!=null)
+			if (RemoteSiteHelperController.LastMetadataAPIConnectionException != null) {
 				MetadataApiException = RemoteSiteHelperController.LastMetadataAPIConnectionException.getMessage();
+			}
 		}
 		
 	}
@@ -28,15 +29,15 @@ global class RemoteSiteHelperController {
 	public PageReference displayMetadataResponse()
 	{
 		// Display the response from the client side Metadata API callout
-		if(metadataResponse.length()==0)
+		if(MetadataResponse.length()==0)
 		{
 			String infoString = String.format('Remote Site Setting {0} has been created.',new String[]{rssNameString});
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, infoString));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, infoString));
 			MetadataConnectionWarning = false;
 		}
 		else
 		{
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Error, metadataResponse));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.ERROR, MetadataResponse));
 			MetadataConnectionWarning = true;
 		}
 		return null;
