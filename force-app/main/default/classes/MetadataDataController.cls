@@ -45,10 +45,13 @@ public with sharing class MetadataDataController
 				{
 					nodes.add(new FolderNode(metadataObject.xmlName, metadataObject.xmlName, false, null));
 					// Include child Metadata Types (such as CustomField, ValidationRule etc..)
-					if(metadataObject.childXmlNames!=null)
-						for(String childXmlName : metadataObject.childXmlNames)
-							if(childXmlName!=null)
+					if (metadataObject.childXmlNames != null) {
+						for (String childXmlName : metadataObject.childXmlNames) {
+							if (childXmlName != null) {
 								nodes.add(new FolderNode(childXmlName, childXmlName, false, null));
+							}
+						}
+					}
 				}
 			}			
 			else
@@ -64,8 +67,9 @@ public with sharing class MetadataDataController
 				// Emit leaf nodes (ensure unique IDs)
 				if(fileProperties!=null) {
 					Integer index = 0;
-					for(MetadataService.FileProperties fileProperty : fileProperties)
-						nodes.add(new LeafNode(fileProperty.fullName + ':' + index++, EncodingUtil.urlDecode(fileProperty.fullName, 'UTF-8'), false));					
+					for (MetadataService.FileProperties fileProperty : fileProperties) {
+						nodes.add(new LeafNode(fileProperty.fullName + ':' + index++, EncodingUtil.urlDecode(fileProperty.fullName, 'UTF-8'), false));
+					}
 				}
 			}
 			Data = JSON.serialize(nodes);			
@@ -81,15 +85,15 @@ public with sharing class MetadataDataController
 		public String id;
 		public String text;
 		public String cls;
-		public boolean leaf;
-		public boolean checked;
-		public boolean expanded;
+		public Boolean leaf;
+		public Boolean checked;
+		public Boolean expanded;
 		public List<Node> children;			
 	}
 	
 	public class FolderNode extends Node
 	{
-		public FolderNode(String id, String text, boolean expanded, List<Node> children)
+		public FolderNode(String id, String text, Boolean expanded, List<Node> children)
 		{	
 			this.id = id;
 			this.text = text;
@@ -103,7 +107,7 @@ public with sharing class MetadataDataController
 	
 	public class LeafNode extends Node
 	{
-		public LeafNode(String id, String text, boolean checked)
+		public LeafNode(String id, String text, Boolean checked)
 		{	
 			this.id = id;
 			this.text = text;

@@ -19,17 +19,17 @@ public with sharing class EmployeeJobAdvertiseTriggerHandler extends TriggerHand
     protected override void handleAfterInsert() {
         List<Id> jobAdvertiseIdsList = new List<Id>();
         List<Id> employeeIdsList = new List<Id>();
-        system.debug(trigger.new);
-        for(test40__EmployeeJobAdvertise__c EmployeeJobAdvertise : (List<test40__EmployeeJobAdvertise__c>)trigger.new) {
+        System.debug(Trigger.new);
+        for(test40__EmployeeJobAdvertise__c EmployeeJobAdvertise : (List<test40__EmployeeJobAdvertise__c>)Trigger.new) {
             jobAdvertiseIdsList.add(EmployeeJobAdvertise.test40__JobAdvertise__c);
             employeeIdsList.add(EmployeeJobAdvertise.test40__Employee__c);
         }
-        List<test40__Job__c> jobsList = [SELECT id FROM test40__job__c WHERE test40__JobAdvertise__c IN: jobAdvertiseIdsList];
-        List<test40__Employee__c> employeesList = [SELECT id, test40__Job__c FROM test40__Employee__c WHERE Id IN: employeeIdsList];
+        List<test40__Job__c> jobsList = [SELECT Id FROM test40__Job__c WHERE test40__JobAdvertise__c IN: jobAdvertiseIdsList];
+        List<test40__Employee__c> employeesList = [SELECT Id, test40__Job__c FROM test40__Employee__c WHERE Id IN: employeeIdsList];
         List<test40__JobEmployee__c> jobEmployeesList = new List<test40__JobEmployee__c>();
         for(test40__Employee__c employee : employeesList) {
             for(test40__Job__c job : jobsList) {
-                jobEmployeesList.add(new test40__JobEmployee__c(test40__Employee__c = employee.id, test40__Job__c = job.id));
+                jobEmployeesList.add(new test40__JobEmployee__c(test40__Employee__c = employee.Id, test40__Job__c = job.Id));
             }
         }
         upsert jobEmployeesList;

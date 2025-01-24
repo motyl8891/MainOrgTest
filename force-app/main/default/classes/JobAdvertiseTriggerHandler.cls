@@ -17,8 +17,8 @@ public class JobAdvertiseTriggerHandler extends TriggerHandlerBase {
     private JobAdvertiseTriggerHandler() {}
 
     protected override void handleAfterInsert() {
-        List<test40__job__c> jobsList = new List<test40__job__c>();
-        for(test40__JobAdvertise__c jobAdvertise : (List<test40__JobAdvertise__c>)trigger.new) {
+        List<test40__Job__c> jobsList = new List<test40__Job__c>();
+        for(test40__JobAdvertise__c jobAdvertise : (List<test40__JobAdvertise__c>)Trigger.new) {
             if(jobAdvertise.test40__Cleaning_Start_Date__c <= jobAdvertise.test40__Cleaning_End_Date__c) {
                 jobsList = makeJobList(jobAdvertise);
             }
@@ -65,11 +65,11 @@ public class JobAdvertiseTriggerHandler extends TriggerHandlerBase {
                 if (jobAdvertise.test40__Booking_Type__c == 'Month' ) {
                     job.test40__Execute_Date__c = jobAdvertise.test40__Cleaning_Start_Date__c.addMonths(i);
                     job.test40__Begining_of_month__c = jobAdvertise.test40__Cleaning_Start_Date__c.addMonths(i).toStartOfMonth();
-                    job.test40__End_of_month__c = jobAdvertise.test40__Cleaning_Start_Date__c.addMonths(i).addMonths(1).toStartofMonth().addDays(-1);
+                    job.test40__End_of_Month__c = jobAdvertise.test40__Cleaning_Start_Date__c.addMonths(i).addMonths(1).toStartOfMonth().addDays(-1);
                 } else {
                     job.test40__Execute_Date__c = jobAdvertise.test40__Cleaning_Start_Date__c.addDays(multiplynumber * i);
                     job.test40__Begining_of_month__c = jobAdvertise.test40__Cleaning_Start_Date__c.addDays(multiplynumber * i).toStartOfMonth();
-                    job.test40__End_of_month__c = jobAdvertise.test40__Cleaning_Start_Date__c.addDays(multiplynumber * i).addMonths(1).toStartofMonth().addDays(-1);
+                    job.test40__End_of_Month__c = jobAdvertise.test40__Cleaning_Start_Date__c.addDays(multiplynumber * i).addMonths(1).toStartOfMonth().addDays(-1);
                 }
                 jobsList.add(job);
                 job = new test40__Job__c();

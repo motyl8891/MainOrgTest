@@ -1,6 +1,6 @@
 public with sharing class LearningDataSelector {
     @AuraEnabled
-    Public static List<Learning_Data__c> getAll() {
+    public static List<Learning_Data__c> getAll() {
        return [
            SELECT
                Name,
@@ -14,7 +14,7 @@ public with sharing class LearningDataSelector {
     }
     
     @AuraEnabled
-    Public static List<Learning_Data__c> getByDataType(String dataType) {
+    public static List<Learning_Data__c> getByDataType(String dataType) {
         return [
             SELECT
                 Name,

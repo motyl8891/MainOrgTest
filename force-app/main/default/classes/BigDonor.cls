@@ -7,7 +7,7 @@ Public class BigDonor {
         set {Name = value;}
     }
     /////////////
-    List<sObject> slaweksList = new List<sObject>();
+    List<SObject> slaweksList = new List<SObject>();
     List<String> someStringList = new List<String>(); 
     //constructorkkkxkcvxvsx
     public BigDonor(String inName) {

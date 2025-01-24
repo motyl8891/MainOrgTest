@@ -1,4 +1,4 @@
-@isTest
+@IsTest
 public class ATriggerTest {
     @TestSetup
     static void testSetup() {
@@ -12,7 +12,7 @@ public class ATriggerTest {
         Database.insert(aRecord);
     }
     
-    @isTest
+    @IsTest
     static void testATrigger() {
         A__c a = [SELECT Name FROM A__c][0];
         System.assertEquals(a.Name, 'testA');

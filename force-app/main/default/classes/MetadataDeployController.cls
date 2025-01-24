@@ -64,7 +64,7 @@ public with sharing class MetadataDeployController
 	
 	public PageReference deployZip()
 	{
-		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Deploying...'));
+		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Deploying...'));
 
 		// Deploy zip file posted back from the page action function				
 		MetadataService.MetadataPort service = createService();
@@ -78,7 +78,7 @@ public with sharing class MetadataDeployController
         deployOptions.rollbackOnError = true;
         deployOptions.testLevel = 'NoTestRun';
         deployOptions.singlePackage = true;		
-		AsyncResult = service.deploy(ZipData, DeployOptions);				
+		AsyncResult = service.deploy(ZipData, deployOptions);
 		return null;
 	}	
 	
@@ -86,25 +86,28 @@ public with sharing class MetadataDeployController
 	{	
 		// Check the status of the retrieve request
 		MetadataService.MetadataPort service = createService();
-		MetadataService.DeployResult deployResult = service.checkDeployStatus(AsyncResult.Id, true);
+		MetadataService.DeployResult deployResult = service.checkDeployStatus(AsyncResult.id, true);
 		if(deployResult.done)
 		{
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Deployment complete'));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Deployment complete'));
 
 			// Deployment errors?
-			if(deployResult.details!=null && deployResult.details.componentFailures!=null)
-				for(MetadataService.DeployMessage deployMessage : deployResult.details.componentFailures)
-					if(deployMessage.problem!=null)
+			if (deployResult.details != null && deployResult.details.componentFailures != null) {
+				for (MetadataService.DeployMessage deployMessage : deployResult.details.componentFailures) {
+					if (deployMessage.problem != null) {
 						ApexPages.addMessage(
-							new ApexPages.Message(ApexPages.Severity.Error, 
-								deployMessage.fileName + 
-									' (Line: ' + deployMessage.lineNumber + ': Column:' + deployMessage.columnNumber + ') : ' + 
-										deployMessage.problem));
+								new ApexPages.Message(ApexPages.Severity.ERROR,
+										deployMessage.fileName +
+												' (Line: ' + deployMessage.lineNumber + ': Column:' + deployMessage.columnNumber + ') : ' +
+												deployMessage.problem));
+					}
+				}
+			}
 			AsyncResult = null;
 		}
 		else
 		{
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Deploying...'));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Deploying...'));
 		}	
 		return null;
 	}

@@ -1,8 +1,8 @@
 public with sharing class DashboardVisualForceController {
-    public List<string> GetIdFromCustomSetting { get; set; }
+    public List<String> GetIdFromCustomSetting { get; set; }
 	public List<String> lstAssignToArray {get;set;}
 
-    public list<dashboard> getFillText() {
+    public List<Dashboard> getFillText() {
         return GetTitleFromCustomSettingId();
     }
 
@@ -10,14 +10,14 @@ public with sharing class DashboardVisualForceController {
     	return GetTitleFromCustomSettingId().size();
     }
 
-	public List<dashboard> GetTitleFromCustomSettingId() {
-		List<test40__Dashboard_IDs__c> CSDashboard_IdList = test40__Dashboard_IDs__c.getall().values();
+	public List<Dashboard> GetTitleFromCustomSettingId() {
+		List<test40__Dashboard_IDs__c> CSDashboard_IdList = test40__Dashboard_IDs__c.getAll().values();
 		Set<Id> CSDashboard_IdSet = new Set<Id>();
 		for(test40__Dashboard_IDs__c ds : CSDashboard_IdList) {
 		    CSDashboard_IdSet.add(ds.Name);
 		}
-		List<dashboard> dashboardList = [
-			SELECT title
+		List<Dashboard> dashboardList = [
+			SELECT Title
 			FROM Dashboard
 			WHERE Id IN : CSDashboard_IdSet
 		];

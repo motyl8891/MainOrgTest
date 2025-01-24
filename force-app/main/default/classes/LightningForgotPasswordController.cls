@@ -12,7 +12,7 @@ global class LightningForgotPasswordController {
             if(!Site.isValidUsername(username)) {
                 return Label.Site.invalid_email;
             }
-            aura.redirect(checkEmailRef);
+            Aura.redirect(checkEmailRef);
             return null;
         }
         catch (Exception ex) {

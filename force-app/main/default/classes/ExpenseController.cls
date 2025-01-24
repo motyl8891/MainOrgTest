@@ -3,12 +3,12 @@ public class ExpenseController {
     public static List<Expense__c> getExpenses() {
     	return [
             SELECT
-                name,
-                amount__c,
-                client__c,
-                date__c,
-                reimbursed__c,
-                createdDate
+                Name,
+                test40__Amount__c,
+                test40__Client__c,
+                test40__Date__c,
+                test40__Reimbursed__c,
+                CreatedDate
             FROM Expense__c
         ];
     }

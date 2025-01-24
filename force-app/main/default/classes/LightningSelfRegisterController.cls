@@ -4,11 +4,11 @@ global class LightningSelfRegisterController {
 
     }
 
-    private static boolean isValidPassword(String password, String confirmPassword) {
+    private static Boolean isValidPassword(String password, String confirmPassword) {
         return password == confirmPassword;
     }
     
-    private static boolean siteAsContainerEnabled(Id networkId) {
+    private static Boolean siteAsContainerEnabled(Id networkId) {
         Auth.AuthConfiguration authConfig = new Auth.AuthConfiguration(networkId,'');
         return authConfig.isCommunityUsingSiteAsContainer();
     }
@@ -61,7 +61,7 @@ global class LightningSelfRegisterController {
                         
             if (includePassword) {    
                 if (!isValidPassword(password, confirmPassword)) {
-                    return Label.site.passwords_dont_match;
+                    return Label.Site.passwords_dont_match;
                 }
                 validatePassword(u, password, confirmPassword);
             }
@@ -74,11 +74,11 @@ global class LightningSelfRegisterController {
             if (userId != null) { 
                 if (password != null && password.length() > 1) {
                     ApexPages.PageReference lgn = Site.login(email, password, startUrl);
-                    aura.redirect(lgn);
+                    Aura.redirect(lgn);
                 }
                 else {
                     ApexPages.PageReference confirmRef = new PageReference(regConfirmUrl);
-                    aura.redirect(confirmRef);
+                    Aura.redirect(confirmRef);
                 }
             }
             return null;
@@ -96,7 +96,7 @@ global class LightningSelfRegisterController {
         if (fieldSet != null) {
             for (Schema.FieldSetMember f : fieldSet.getFields()) {
                 Map<String, Object> fieldDetail = new Map<String, Object>();
-                fieldDetail.put('dbRequired', f.getDBRequired());
+                fieldDetail.put('dbRequired', f.getDbRequired());
                 fieldDetail.put('fieldPath', f.getFieldPath());
                 fieldDetail.put('label', f.getLabel());
                 fieldDetail.put('required', f.getRequired());

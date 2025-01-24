@@ -5,11 +5,11 @@ public class DLF_Accounts {
         // create a wrapper class object and set the wrapper class @AuraEnabled properties and return it to the lightning component.
         wrapperClass returnwrapperClass = new  wrapperClass ();
         returnwrapperClass.headerMsg = 'This is Sample Header Msg from Wrapper Class';
-        User loggedInUser = [Select Id,contactId,accountId FROM User WHERE ID=:userinfo.getUserId()];
-        returnwrapperClass.contactId = loggedInUser.contactId;
-        returnwrapperClass.varAccountId = loggedInUser.accountId;
-        returnwrapperClass.AccountRecords = [SELECT Id, name, industry, Type, NumberOfEmployees, Phone FROM Account ORDER BY name ASC]; 
-        returnwrapperClass.ContactRecords = [SELECT AccountId,Id,Name FROM Contact ORDER BY name ASC]; 
+        User loggedInUser = [SELECT Id,ContactId,AccountId FROM User WHERE Id=:UserInfo.getUserId()];
+        returnwrapperClass.contactId = loggedInUser.ContactId;
+        returnwrapperClass.varAccountId = loggedInUser.AccountId;
+        returnwrapperClass.AccountRecords = [SELECT Id, Name, Industry, Type, NumberOfEmployees, Phone FROM Account ORDER BY Name ASC];
+        returnwrapperClass.ContactRecords = [SELECT AccountId,Id,Name FROM Contact ORDER BY Name ASC];
         return returnwrapperClass;    
     }
     

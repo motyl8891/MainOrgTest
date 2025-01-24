@@ -8,7 +8,7 @@ global class LightningLoginFormController {
     public static String login(String username, String password, String startUrl) {
         try{
             ApexPages.PageReference lgn = Site.login(username, password, startUrl);
-            aura.redirect(lgn);
+            Aura.redirect(lgn);
             return null;
         }
         catch (Exception ex) {

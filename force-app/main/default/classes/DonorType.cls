@@ -1,1 +1,1 @@
-public Enum DonorType {Individual, ORG}
+public enum DonorType {Individual, ORG}

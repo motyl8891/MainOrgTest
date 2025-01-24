@@ -63,15 +63,15 @@ public class DNPageController {
     }
     
     @TestVisible void initialize(){
-        ccId = [SELECT CallCenterId FROM USER WHERE id =: userinfo.getUserId()].CallCenterId;  
-        checkPermissionSet = [SELECT AssigneeId, Assignee.username FROM PermissionSetAssignment WHERE PermissionSet.name= 'DirectoryNumbersSupervisor' AND AssigneeId= :userinfo.getUserId()];       
+        ccId = [SELECT CallCenterId FROM User WHERE Id =: UserInfo.getUserId()].CallCenterId;
+        checkPermissionSet = [SELECT AssigneeId, Assignee.Username FROM PermissionSetAssignment WHERE PermissionSet.Name= 'DirectoryNumbersSupervisor' AND AssigneeId= :UserInfo.getUserId()];
         callCenterCheck();      
     }
     
     
     @TestVisible void callCenterCheck()
     {
-        if ((ccId == NULL) || (ccId == '')){
+        if ((ccId == null) || (ccId == '')){
             ccNotFound = true;
             ccFound = false;
         } else {
@@ -123,12 +123,12 @@ public class DNPageController {
         arrowPhone = '';
         arrowDescription = '';
         if (sortName == 0) {
-            arrowName = String.fromCharArray( new List<integer> {9650});
+            arrowName = String.fromCharArray( new List<Integer> {9650});
             orderColumn = 'name';
             descending = ', id';
             sortName++;
         } else if (sortName == 1) {
-            arrowName = String.fromCharArray( new List<integer> {9660});
+            arrowName = String.fromCharArray( new List<Integer> {9660});
             orderColumn = 'name';
             descending = 'DESC, id DESC';
             sortName++;    
@@ -146,12 +146,12 @@ public class DNPageController {
         sortName = 0;
         sortDescription = 0;
         if(sortPhone == 0) {
-            arrowPhone = String.fromCharArray( new List<integer> {9650});
+            arrowPhone = String.fromCharArray( new List<Integer> {9650});
             orderColumn = 'phone';
             descending = ', id';
             sortPhone++;
         } else if(sortPhone == 1) {
-            arrowPhone = String.fromCharArray( new List<integer> {9660});
+            arrowPhone = String.fromCharArray( new List<Integer> {9660});
             orderColumn = 'phone';
             descending = 'DESC, id DESC';
             sortPhone++; 
@@ -169,12 +169,12 @@ public class DNPageController {
         arrowName = '';
         arrowPhone = '';
         if(sortDescription == 0) {
-            arrowDescription = String.fromCharArray( new List<integer> {9650});
+            arrowDescription = String.fromCharArray( new List<Integer> {9650});
             orderColumn = 'Description';
             descending = 'NULLS FIRST, id';
             sortDescription++;
         } else if(sortDescription == 1) {
-            arrowDescription = String.fromCharArray( new List<integer> {9660});
+            arrowDescription = String.fromCharArray( new List<Integer> {9660});
             orderColumn = 'Description';
             descending = 'DESC NULLS LAST, id DESC';
             sortDescription++;
@@ -208,7 +208,7 @@ public class DNPageController {
                 sortBy = 'AND '+ orderColumn +' <= :lastRecord AND (id < :lastId OR '+ orderColumn +' <> :lastRecord)';  
             }
             query = 'SELECT Name, Phone, Description FROM AdditionalNumber WHERE CallCenterId = :ccId '+ sortBy +' '+ searchQuery +' ORDER BY '+ orderColumn +' '+ descending +' LIMIT :limitNumber';            
-            additionalNumbersList = database.query(query);
+            additionalNumbersList = Database.query(query);
         } else if(moveOperation == 'PREV') {
             moveOperation = '';      
             if(descending == ', id' || descending == 'NULLS FIRST, id') {        
@@ -216,17 +216,18 @@ public class DNPageController {
             } else {     
                 query = 'SELECT Name, Phone, Description FROM AdditionalNumber WHERE CallCenterId = :ccId AND '+ orderColumn +' >= :firstRecord AND (id > :firstId OR '+ orderColumn +' <> :firstRecord) '+ searchQuery +' ORDER BY '+ orderColumn +' NULLS FIRST, id LIMIT :limitNumber';
             }
-            toReverseList = database.query(query);
+            toReverseList = Database.query(query);
             for(Integer i = toReverseList.size() - 1; i >= 0; i--) {
                 additionalNumbersList.add(toReverseList[i]);
             }             
         }  else {
             query = 'SELECT Name, Phone, Description FROM AdditionalNumber WHERE CallCenterId = :ccId '+ sortBy +' '+ searchQuery +' ORDER BY '+ orderColumn +' '+ descending +' LIMIT :limitNumber';
-            additionalNumbersList = database.query(query);          
+            additionalNumbersList = Database.query(query);
         }       
-        queryAll = 'SELECT Name, Phone, Description FROM AdditionalNumber WHERE CallCenterId = :ccId '+ searchQuery;        
-        for(List<AdditionalNumber> queryAllChunks : database.query(queryAll))
-            discListSize += queryAllChunks.size();                
+        queryAll = 'SELECT Name, Phone, Description FROM AdditionalNumber WHERE CallCenterId = :ccId '+ searchQuery;
+        for (List<AdditionalNumber> queryAllChunks : Database.query(queryAll)) {
+            discListSize += queryAllChunks.size();
+        }
         Decimal listLimit = limitNumber;       
         Decimal calc = discListSize/listLimit;
         totalPageNumber = Integer.valueOf(calc.round(System.RoundingMode.UP));
@@ -327,7 +328,7 @@ public class DNPageController {
         partnerSoapSforceCom.LoginResult loginResult = sp.login(username, password);
         System.debug('Login result'+ loginResult);
         partnerSoapSforceCom.SessionHeader_element sh = new partnerSoapSforceCom.SessionHeader_element();
-        sh.sessionId = userinfo.getsessionid();
+        sh.sessionId = UserInfo.getSessionId();
         sp.SessionHeader = sh;
         sp.endpoint_x = DNPageCred__c.getValues('Credentials').EndPoint__c;
         return sp;      
@@ -335,9 +336,9 @@ public class DNPageController {
     
     public void addRecord() {
         if(directoryName=='') {
-            ApexPages.addmessage(new ApexPages.message(ApexPages.severity.WARNING,'Please enter directory number Name'));
+            ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.WARNING,'Please enter directory number Name'));
         } else if(directoryPhone=='') {
-            ApexPages.addmessage(new ApexPages.message(ApexPages.severity.WARNING,'Please enter directory number  phone'));        
+            ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.WARNING,'Please enter directory number  phone'));
         }
         Boolean correctPhone = true;
         pageMess= false;
@@ -371,7 +372,7 @@ public class DNPageController {
         }
         List<String> ids = new List<String>();
         for(AdditionalNumber a : selectedRecordsList) {
-            ids.add(a.id);
+            ids.add(a.Id);
         }
         partnerSoapSforceCom.Soap sp = logging();     
         partnerSoapSforceCom.DeleteResult[] res = sp.delete_x(ids);       
@@ -384,7 +385,7 @@ public class DNPageController {
     public class DNWrapper {       
         public AdditionalNumber directoryNumberRecord {get; set;}
         public Boolean selectedRecord {get; set;}
-        public DNWrapper(AdditionalNumber dnRecord, boolean selected) {
+        public DNWrapper(AdditionalNumber dnRecord, Boolean selected) {
             directoryNumberRecord = dnRecord;
             selectedRecord = selected;
         }
@@ -398,14 +399,14 @@ public class DNPageController {
         public String Phone;
         public String Description;
         public String CallCenterId;
-        private String[] type_x_type_info = new String[]{'type','urn:sobject.partner.soap.sforce.com',null,'1','1','false'};
-        private String[] fieldsToNull_type_info = new String[]{'fieldsToNull','urn:sobject.partner.soap.sforce.com',null,'0','-1','true'};
-        private String[] Id_type_info = new String[]{'Id','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] apex_schema_type_info = new String[]{'urn:sobject.partner.soap.sforce.com','true','false'};
-        private String[] Name_type_info = new String[]{'Name','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] Phone_type_info = new String[]{'Phone','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] Description_type_info = new String[]{'Description','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] CallCenterId_type_info = new String[]{'CallCenterId','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] field_order_type_info = new String[]{'type_x','fieldsToNull','Id','Name','Phone','Description','CallCenterId'};
+        private final String[] type_x_type_info = new String[]{'type','urn:sobject.partner.soap.sforce.com',null,'1','1','false'};
+        private final String[] fieldsToNull_type_info = new String[]{'fieldsToNull','urn:sobject.partner.soap.sforce.com',null,'0','-1','true'};
+        private final String[] Id_type_info = new String[]{'Id','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] apex_schema_type_info = new String[]{'urn:sobject.partner.soap.sforce.com','true','false'};
+        private final String[] Name_type_info = new String[]{'Name','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] Phone_type_info = new String[]{'Phone','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] Description_type_info = new String[]{'Description','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] CallCenterId_type_info = new String[]{'CallCenterId','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] field_order_type_info = new String[]{'type_x','fieldsToNull','Id','Name','Phone','Description','CallCenterId'};
     }  
 }

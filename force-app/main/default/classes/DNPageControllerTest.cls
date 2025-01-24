@@ -1,14 +1,14 @@
-@isTest
+@IsTest
 private class DNPageControllerTest{
     
-    @isTest static void testRunAs() { 
+    @IsTest static void testRunAs() {
         DNPageController runAsTest = new DNPageController();
         
         Profile p = [SELECT Id FROM Profile WHERE Name='Standard User']; 
         User userWithoutCC = new User(Alias = 'standt', Email='MrNoCallCenter@testorg.com', 
                                       EmailEncodingKey='UTF-8', LastName='MrNoCallCenter', LanguageLocaleKey='en_US', 
                                       LocaleSidKey='en_US', ProfileId = p.Id, 
-                                      TimeZoneSidKey='America/Los_Angeles', UserName='MrNoCallCenter@testorg.com');
+                                      TimeZoneSidKey='America/Los_Angeles', Username='MrNoCallCenter@testorg.com');
         System.runAs(userWithoutCC) {       
             runAsTest.initialize();
             System.assertEquals(true,runAsTest.ccNotFound);
@@ -17,7 +17,7 @@ private class DNPageControllerTest{
         User userWithCcNoPermissionSet = new User(Alias = 'standt', Email='MrCallCenter@testorg.com', 
                                                   EmailEncodingKey='UTF-8', LastName='MrCallCenter', LanguageLocaleKey='en_US', 
                                                   LocaleSidKey='en_US', ProfileId = p.Id, 
-                                                  TimeZoneSidKey='America/Los_Angeles', UserName='MrCallCenterNoPS@testorg.com', CallCenterId = '04v0O000000L1IhQAK');       
+                                                  TimeZoneSidKey='America/Los_Angeles', Username='MrCallCenterNoPS@testorg.com', CallCenterId = '04v0O000000L1IhQAK');
         System.runAs(userWithCcNoPermissionSet) {
             runAsTest.initialize();
             System.assertEquals(false,runAsTest.ccNotFound);
@@ -28,15 +28,15 @@ private class DNPageControllerTest{
         User userWithCcWithPermissionSet = new User(Alias = 'standt', Email='MrCallCenter@testorg.com', 
                                                     EmailEncodingKey='UTF-8', LastName='MrCallCenter', LanguageLocaleKey='en_US', 
                                                     LocaleSidKey='en_US', ProfileId = p.Id, 
-                                                    TimeZoneSidKey='America/Los_Angeles', UserName='MrCallCenterPS@testorg.com', CallCenterId = '04v0O000000L1IhQAK');
+                                                    TimeZoneSidKey='America/Los_Angeles', Username='MrCallCenterPS@testorg.com', CallCenterId = '04v0O000000L1IhQAK');
         insert userWithCcWithPermissionSet;
         PermissionSet pr = new PermissionSet(Label='Test Permission Set',Name='Test_Permission_Set');
         insert pr;  
-        PermissionSetAssignment pm = new PermissionSetAssignment(AssigneeId=userWithCcWithPermissionSet.id,PermissionSetId=pr.id);
+        PermissionSetAssignment pm = new PermissionSetAssignment(AssigneeId=userWithCcWithPermissionSet.Id,PermissionSetId=pr.Id);
         insert pm;    
         System.runAs(userWithCcWithPermissionSet) {      
-            runAsTest.ccId = [SELECT CallCenterId FROM USER WHERE id =: userinfo.getUserId()].CallCenterId;  
-            runAsTest.checkPermissionSet = [SELECT AssigneeId, Assignee.username FROM PermissionSetAssignment WHERE PermissionSet.id= :pr.id AND AssigneeId= :userWithCcWithPermissionSet.id];   
+            runAsTest.ccId = [SELECT CallCenterId FROM User WHERE Id =: UserInfo.getUserId()].CallCenterId;
+            runAsTest.checkPermissionSet = [SELECT AssigneeId, Assignee.Username FROM PermissionSetAssignment WHERE PermissionSet.Id= :pr.Id AND AssigneeId= :userWithCcWithPermissionSet.Id];
             runAsTest.callCenterCheck();
             System.assertEquals(false,runAsTest.ccNotFound);
             System.assertEquals(true,runAsTest.ccFound);
@@ -44,20 +44,20 @@ private class DNPageControllerTest{
         } 
     }
     
-    @isTest static void testLists() {
+    @IsTest static void testLists() {
         DNPageController limitTest = new DNPageController();
         limitTest.getlimitNumbers();
         System.assertEquals(10,limitTest.limitNumber);
     }
     
-    @isTest static void testSetFirstPage() {
+    @IsTest static void testSetFirstPage() {
         DNPageController sortTest = new DNPageController();
         sortTest.setFirstPage();
         System.assertEquals(0,sortTest.offsetNumber);
         System.assertEquals(1,sortTest.currPageNumber);
     }
     
-    @isTest static void testRefresh() {
+    @IsTest static void testRefresh() {
         DNPageController refreshTestDesc = new DNPageController();
         refreshTestDesc.runQuery();            
         System.assertEquals('SELECT Name, Phone, Description FROM AdditionalNumber WHERE CallCenterId = :ccId  AND (Name LIKE :searchText OR Phone LIKE :searchText OR Description Like :searchText) ORDER BY Id DESC LIMIT :limitNumber',refreshTestDesc.query);
@@ -91,7 +91,7 @@ private class DNPageControllerTest{
         DNPageController tableShowTest = new DNPageController();        
         List<AdditionalNumber> additionalNumbersList1 =  new List<AdditionalNumber>();
         String query = 'Select id from AdditionalNumber limit 0';
-        additionalNumbersList1=database.query(query);
+        additionalNumbersList1=Database.query(query);
         tableShowTest.tableVisibility(additionalNumbersList1);            
         System.assertEquals(true, tableShowTest.noMatch);
         System.assertEquals(false, tableShowTest.Match);
@@ -105,7 +105,7 @@ private class DNPageControllerTest{
         System.assertEquals(true, tableShowTest.Match);        
     }
     
-    @isTest static void testsetOffset() {
+    @IsTest static void testsetOffset() {
         DNPageController offsetTest = new DNPageController();
         List<AdditionalNumber> additionalNumbersList =  new List<AdditionalNumber>{
             new AdditionalNumber(Id='04m9E000000CaSZQA0', Name='Andrzej Makala', Phone='+41123123451', Description='a'), 
@@ -134,7 +134,7 @@ private class DNPageControllerTest{
     }
     
     
-    @isTest static void testPrevious() {       
+    @IsTest static void testPrevious() {
         DNPageController prevTest = new DNPageController();
         prevTest.offsetNumber = 10;
         prevTest.currPageNumber = 2;
@@ -143,7 +143,7 @@ private class DNPageControllerTest{
         System.assertEquals(0,prevTest.offsetNumber);
     }
     
-    @isTest static void testNext() {
+    @IsTest static void testNext() {
         DNPageController nextTest = new DNPageController();
         nextTest.currPageNumber = 2;
         nextTest.totalPageNumber = 10;       
@@ -153,7 +153,7 @@ private class DNPageControllerTest{
         System.assertEquals(20,nextTest.offsetNumber);       
     }
     
-    @isTest static void testButtonShowing() {
+    @IsTest static void testButtonShowing() {
         DNPageController buttonsTest = new DNPageController();
         buttonsTest.buttonsShowing();
         System.assertEquals(false,buttonsTest.showPrevious);
@@ -178,7 +178,7 @@ private class DNPageControllerTest{
         
     }
     
-    @isTest static void testSortingNamePhone() {
+    @IsTest static void testSortingNamePhone() {
         DNPageController sortTest = new DNPageController();
         //sort by Name
         sortTest.sortParam = 'Name'; 
@@ -188,14 +188,14 @@ private class DNPageControllerTest{
         System.assertEquals(0,sortTest.sortDescription);
         System.assertEquals('',sortTest.arrowPhone);
         System.assertEquals('',sortTest.arrowDescription);
-        System.assertEquals(String.fromCharArray( new List<integer> {9650}),sortTest.arrowName);
+        System.assertEquals(String.fromCharArray( new List<Integer> {9650}),sortTest.arrowName);
         System.assertEquals('name',sortTest.orderColumn);
         System.assertEquals(', id',sortTest.descending);
         System.assertEquals(1,sortTest.sortName);
         
         //Second click - sort by name descending
         sortTest.sorting();
-        System.assertEquals(String.fromCharArray( new List<integer> {9660}),sortTest.arrowName);
+        System.assertEquals(String.fromCharArray( new List<Integer> {9660}),sortTest.arrowName);
         System.assertEquals('name',sortTest.orderColumn);
         System.assertEquals('DESC, id DESC',sortTest.descending);
         System.assertEquals(2,sortTest.sortName);
@@ -215,14 +215,14 @@ private class DNPageControllerTest{
         System.assertEquals(0,sortTest.sortDescription);
         System.assertEquals('',sortTest.arrowName);
         System.assertEquals('',sortTest.arrowDescription);
-        System.assertEquals(String.fromCharArray( new List<integer> {9650}),sortTest.arrowPhone);
+        System.assertEquals(String.fromCharArray( new List<Integer> {9650}),sortTest.arrowPhone);
         System.assertEquals('phone',sortTest.orderColumn);
         System.assertEquals(', id',sortTest.descending);
         System.assertEquals(1,sortTest.sortPhone);
         
         //Second click - sort by phone descending
         sortTest.sorting();
-        System.assertEquals(String.fromCharArray( new List<integer> {9660}),sortTest.arrowPhone);
+        System.assertEquals(String.fromCharArray( new List<Integer> {9660}),sortTest.arrowPhone);
         System.assertEquals('phone',sortTest.orderColumn);
         System.assertEquals('DESC, id DESC',sortTest.descending);
         System.assertEquals(2,sortTest.sortPhone);
@@ -236,7 +236,7 @@ private class DNPageControllerTest{
         
     }
     
-    @isTest static void testSortingDescription() {
+    @IsTest static void testSortingDescription() {
         DNPageController sortTest = new DNPageController();
         //Sort by Description
         sortTest.sortParam = 'Description'; 
@@ -246,14 +246,14 @@ private class DNPageControllerTest{
         System.assertEquals(0,sortTest.sortPhone);
         System.assertEquals('',sortTest.arrowName);
         System.assertEquals('',sortTest.arrowPhone);
-        System.assertEquals(String.fromCharArray( new List<integer> {9650}),sortTest.arrowDescription);
+        System.assertEquals(String.fromCharArray( new List<Integer> {9650}),sortTest.arrowDescription);
         System.assertEquals('Description',sortTest.orderColumn);
         System.assertEquals('NULLS FIRST, id',sortTest.descending);
         System.assertEquals(1,sortTest.sortDescription);
         
         //Second click - sort by name descending
         sortTest.sorting();
-        System.assertEquals(String.fromCharArray( new List<integer> {9660}),sortTest.arrowDescription);
+        System.assertEquals(String.fromCharArray( new List<Integer> {9660}),sortTest.arrowDescription);
         System.assertEquals('Description',sortTest.orderColumn);
         System.assertEquals('DESC NULLS LAST, id DESC',sortTest.descending);
         System.assertEquals(2,sortTest.sortDescription);
@@ -268,7 +268,7 @@ private class DNPageControllerTest{
         System.assertEquals(1,sortTest.currPageNumber);
     }
     
-    @isTest static void testaddRecord() {
+    @IsTest static void testaddRecord() {
         DNPageController addRecordTest = new DNPageController();
         addRecordTest.addRecord();
         System.assertEquals('',addRecordTest.directoryName);
@@ -276,7 +276,7 @@ private class DNPageControllerTest{
         System.assertEquals(true,addRecordTest.pageMess);             
     }
     
-    @isTest static void testClearFields() {
+    @IsTest static void testClearFields() {
         DNPageController clearFieldsTest = new DNPageController();
         clearFieldsTest.clearFields();
         System.assertEquals('',clearFieldsTest.directoryName);

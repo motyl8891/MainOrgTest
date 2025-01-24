@@ -25,7 +25,7 @@ public class CommunityTest {
         parentnamesStringList = convertSObjectAttributeToString([SELECT Name FROM test40__Parent__c], 'Name');          
     }
     
-    List<String> convertSObjectAttributeToString(List<SObject> genericSObjectsList, String attributeName) {
+    static List<String> convertSObjectAttributeToString(List<SObject> genericSObjectsList, String attributeName) {
         List<String> convertedAttributeList = new List<String>();
         for(SObject genericSObject : genericSObjectsList) {
             convertedAttributeList.add((String)genericSObject.get(attributeName));

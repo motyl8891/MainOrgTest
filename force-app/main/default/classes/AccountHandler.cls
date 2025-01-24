@@ -3,7 +3,7 @@ Public class AccountHandler {
     public static Account insertNewAccount(String param) {
         Account acc = new Account();
         acc.Name = param;
-        Account account = [SELECT id FROM account WHERE id =: '' LIMIT 1];
+        Account account = [SELECT Id FROM Account WHERE Id =: '' LIMIT 1];
         System.debug('Test');
         try{
             //Canvas.testas;
@@ -13,7 +13,7 @@ Public class AccountHandler {
             String testString32u;
             insert acc;
             return acc;
-        } catch(exception e) {
+        } catch(Exception e) {
              return null;
         }
     }

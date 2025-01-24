@@ -53,17 +53,21 @@ public with sharing class MetadataRetrieveController
 		{
 			metadataTypeNames.add(metadataObject.xmlName);
 			// Include child Metadata Types (such as CustomField, ValidationRule etc..)
-			if(metadataObject.childXmlNames!=null)
-				for(String childXmlName : metadataObject.childXmlNames)
-					if(childXmlName!=null)
+			if (metadataObject.childXmlNames != null) {
+				for (String childXmlName : metadataObject.childXmlNames) {
+					if (childXmlName != null) {
 						metadataTypeNames.add(childXmlName);
+					}
+				}
+			}
 		}	
 
 		// Sort Metadata Types
 		metadataTypeNames.sort();
-		MetaDataTypes = new List<SelectOption>();				
-		for(String metadataTypeName : metadataTypeNames)
+		MetaDataTypes = new List<SelectOption>();
+		for (String metadataTypeName : metadataTypeNames) {
 			MetaDataTypes.add(new SelectOption(metadataTypeName, metadataTypeName));
+		}
 					
 		// Default to first Metadata Type returned	
 		MetaDataType = MetaDataTypes[0].getValue();				
@@ -79,8 +83,9 @@ public with sharing class MetadataRetrieveController
 		MetadataService.MetadataPort service = createService();				
 		List<MetadataService.ListMetadataQuery> queries = new List<MetadataService.ListMetadataQuery>();		
 		MetadataService.ListMetadataQuery queryLayout = new MetadataService.ListMetadataQuery();
-		if(MetaDataFolder!=null && MetaDataFolder.length()>0)
+		if (MetaDataFolder != null && MetaDataFolder.length() > 0) {
 			queryLayout.folder = MetaDataFolder;
+		}
 		queryLayout.type_x = MetaDataType;
 		queries.add(queryLayout);		
 		MetadataService.FileProperties[] fileProperties = service.listMetadata(queries, METADATA_API_VERSION);
@@ -89,11 +94,13 @@ public with sharing class MetadataRetrieveController
 		List<String> fullNames = new List<String>();
 		if(fileProperties!=null)
 		{
-			for(MetadataService.FileProperties fileProperty : fileProperties)
+			for (MetadataService.FileProperties fileProperty : fileProperties) {
 				fullNames.add(fileProperty.fullName);
+			}
 			fullNames.sort();
-			for(String fullName : fullNames)
-				MetaDataItems.add(new SelectOption(fullName,EncodingUtil.urlDecode(fullName, 'UTF-8')));
+			for (String fullName : fullNames) {
+				MetaDataItems.add(new SelectOption(fullName, EncodingUtil.urlDecode(fullName, 'UTF-8')));
+			}
 		}
 
 		return null;	
@@ -101,7 +108,7 @@ public with sharing class MetadataRetrieveController
 	
 	public PageReference retrieveMetadataItem()
 	{		
-		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Retrieving metadata...'));
+		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Retrieving metadata...'));
 		
 		// Reset state from any previous requests
 		MetaDataRetrieveZip = null;
@@ -118,7 +125,7 @@ public with sharing class MetadataRetrieveController
 		retrieveRequest.unpackaged.types = new List<MetadataService.PackageTypeMembers>();
 		MetadataService.PackageTypeMembers packageType = new MetadataService.PackageTypeMembers();
 		packageType.name = MetaDataType; 
-		packageType.members = new String[] { MetadataFolder, MetaDataItem };
+		packageType.members = new String[] { MetaDataFolder, MetaDataItem };
 		retrieveRequest.unpackaged.types.add(packageType);
 		AsyncResult = service.retrieve(retrieveRequest);
 						
@@ -129,13 +136,13 @@ public with sharing class MetadataRetrieveController
 	{
 		// Check the status of the retrieve request
 		MetadataService.MetadataPort service = createService();
-		MetadataService.RetrieveResult retrieveResult = service.checkRetrieveStatus(AsyncResult.Id, true);
+		MetadataService.RetrieveResult retrieveResult = service.checkRetrieveStatus(AsyncResult.id, true);
 		if(retrieveResult.done)
 		{
 			// Errors?
 			if(retrieveResult.status != 'Succeeded')
 			{
-				ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, retrieveResult.errorMessage));
+				ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, retrieveResult.errorMessage));
 				AsyncResult = null;				
 			}
 			else
@@ -143,13 +150,13 @@ public with sharing class MetadataRetrieveController
 				// Place Base64 encoded zip data onto the page for the JSZip library to handle
 				MetaDataRetrieveZip = retrieveResult.zipFile;
 				MetadataFiles = new List<MetadataFile>();
-				ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Expanding...'));
+				ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Expanding...'));
 				AsyncResult = null;
 			}
 		}
 		else
 		{
-			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Retrieving metadata...'));
+			ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Retrieving metadata...'));
 		}	
 
 		return null;
@@ -158,10 +165,10 @@ public with sharing class MetadataRetrieveController
 	public PageReference receiveMetadataZipFile()
 	{
 		// In this example the retrieved metadata is stored in viewstate in production cases you would probably use a custom object / attachment
-		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Expanding ' + MetaDataFileName + '...'));
+		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Expanding ' + MetadataFileName + '...'));
 		MetadataFile metaDataFile = new MetadataFile();
-		metaDataFile.fullName = MetaDataFileName;
-		metaDataFile.content = MetaDataFileData;
+		metaDataFile.fullName = MetadataFileName;
+		metaDataFile.content = MetadataFileData;
 		MetadataFiles.add(metaDataFile);
 		return null;
 	}
@@ -169,7 +176,7 @@ public with sharing class MetadataRetrieveController
 	public PageReference receiveComplete()
 	{
 		// Completed, cleared Base64 encoded zip data from viewstate
-		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.Info, 'Metadata retrieve completed'));
+		ApexPages.addMessage(new ApexPages.Message(ApexPages.Severity.INFO, 'Metadata retrieve completed'));
 		MetaDataRetrieveZip = null;		
 		return null;
 	}
