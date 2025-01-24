@@ -9,14 +9,14 @@ public class sobjectPartnerSoapSforceCom {
         public String Phone;
         public String Description;
         public String CallCenterId;
-        private String[] type_x_type_info = new String[]{'type','urn:sobject.partner.soap.sforce.com',null,'1','1','false'};
-        private String[] fieldsToNull_type_info = new String[]{'fieldsToNull','urn:sobject.partner.soap.sforce.com',null,'0','-1','true'};
-        private String[] Id_type_info = new String[]{'Id','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] apex_schema_type_info = new String[]{'urn:sobject.partner.soap.sforce.com','true','false'};
-        private String[] Name_type_info = new String[]{'Name','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] Phone_type_info = new String[]{'Phone','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] Description_type_info = new String[]{'Description','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] CallCenterId_type_info = new String[]{'CallCenterId','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
-        private String[] field_order_type_info = new String[]{'type_x','fieldsToNull','Id','Name','Phone','Description','CallCenterId'};
+        private final String[] type_x_type_info = new String[]{'type','urn:sobject.partner.soap.sforce.com',null,'1','1','false'};
+        private final String[] fieldsToNull_type_info = new String[]{'fieldsToNull','urn:sobject.partner.soap.sforce.com',null,'0','-1','true'};
+        private final String[] Id_type_info = new String[]{'Id','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] apex_schema_type_info = new String[]{'urn:sobject.partner.soap.sforce.com','true','false'};
+        private final String[] Name_type_info = new String[]{'Name','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] Phone_type_info = new String[]{'Phone','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] Description_type_info = new String[]{'Description','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] CallCenterId_type_info = new String[]{'CallCenterId','urn:sobject.partner.soap.sforce.com',null,'1','1','true'};
+        private final String[] field_order_type_info = new String[]{'type_x','fieldsToNull','Id','Name','Phone','Description','CallCenterId'};
     }
 }

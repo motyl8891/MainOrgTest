@@ -11,7 +11,7 @@ global class RestApiSample {
     global class Token {
         public String token {get; set;}
         public String tokenValue  {get; set;}
-        public List<attribute> attributes  {get; set;}
+        public List<Attribute> attributes  {get; set;}
     }
     
     global class Attribute {
@@ -21,7 +21,7 @@ global class RestApiSample {
     
     @HttpPost
     global static ETResponse doPost(String token) {
-        Contact contact = [SELECT email FROM contact][0];
+        Contact contact = [SELECT Email FROM Contact][0];
         Map<String, String> attributes = new Map<String, String>();
         ETResponse response = new ETResponse();
         Token testToken = new Token();
@@ -29,7 +29,7 @@ global class RestApiSample {
         attribute.name = 'FirstName';
         attribute.value = 'Slawek';
         testToken.token = '123email@email.pl';
-        testToken.attributes = new List<attribute>();
+        testToken.attributes = new List<Attribute>();
         testToken.attributes.add(attribute);
         testToken.tokenValue = 'slawekgolabek@gmail.com';
         response.Status = 200;

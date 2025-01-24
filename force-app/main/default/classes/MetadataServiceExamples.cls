@@ -289,8 +289,9 @@ public with sharing class MetadataServiceExamples
         queryCustomField.type_x = 'CustomField';
         queries.add(queryCustomField);
         MetadataService.FileProperties[] fileProperties = service.listMetadata(queries, 25);
-        for(MetadataService.FileProperties fileProperty : fileProperties)
+        for (MetadataService.FileProperties fileProperty : fileProperties) {
             System.debug(fileProperty.fullName);
+        }
     }
 
     public static void createPicklistField()
@@ -300,9 +301,9 @@ public with sharing class MetadataServiceExamples
         customField.fullName = 'Lead.picklist__c';
         customField.label = 'picklist';
         customField.type_x = 'Picklist';
-        metadataservice.Picklist pt = new metadataservice.Picklist();
+        MetadataService.Picklist pt = new MetadataService.Picklist();
         pt.sorted= false;
-        metadataservice.PicklistValue one = new metadataservice.PicklistValue();
+        MetadataService.PicklistValue one = new MetadataService.PicklistValue();
         one.fullName= 'first';
         one.default_x=false ;
         pt.picklistValues = new List<MetadataService.PicklistValue>{one};
@@ -320,15 +321,15 @@ public with sharing class MetadataServiceExamples
         customField.fullName = 'Lead.picklist__c';
         customField.label = 'picklist';
         customField.type_x = 'Picklist';
-        metadataservice.Picklist pt = new metadataservice.Picklist();
+        MetadataService.Picklist pt = new MetadataService.Picklist();
         pt.sorted= false;
-        metadataservice.PicklistValue two = new metadataservice.PicklistValue();
+        MetadataService.PicklistValue two = new MetadataService.PicklistValue();
         two.fullName= 'second';
         two.default_x=false ;
-        metadataservice.PicklistValue three = new metadataservice.PicklistValue();
+        MetadataService.PicklistValue three = new MetadataService.PicklistValue();
         three.fullName= 'third';
         three.default_x=false ;
-        pt.picklistValues = new list<metadataservice.PicklistValue>{two,three};
+        pt.picklistValues = new List<MetadataService.PicklistValue>{two,three};
         customField.picklist = pt ;
         List<MetadataService.SaveResult> results =
             service.updateMetadata(
@@ -536,7 +537,7 @@ public with sharing class MetadataServiceExamples
         // Define Metadata item to create a Visualforce page to display the above field
         MetadataService.ApexPage apexPage = new MetadataService.ApexPage();
         apexPage.apiVersion = 25;
-        apexPage.fullName = objectName.toLowercase();
+        apexPage.fullName = objectName.toLowerCase();
         apexPage.label = objectName + ' Page';
         apexPage.content = EncodingUtil.base64Encode(Blob.valueOf(
             '<apex:page standardController=\''+objectName+'__c\'>'+
@@ -822,8 +823,9 @@ public with sharing class MetadataServiceExamples
         listView.type_x = 'ListView';
         queries.add(listView);
         MetadataService.FileProperties[] fileProperties = service.listMetadata(queries, 25);
-        for(MetadataService.FileProperties fileProperty : fileProperties)
+        for (MetadataService.FileProperties fileProperty : fileProperties) {
             System.debug(fileProperty.fullName);
+        }
     }
 
     public static void readListView()
@@ -834,12 +836,16 @@ public with sharing class MetadataServiceExamples
         MetadataService.ListView listView =
             (MetadataService.ListView) service.readMetadata('ListView',
                 new String[] { 'Test__c.MyListView' }).getRecords()[0];
-        if(listView.columns!=null)
-            for(String column : listView.columns)
+        if (listView.columns != null) {
+            for (String column : listView.columns) {
                 System.debug('Column ' + column);
-        if(listView.filters!=null)
-            for(MetadataService.ListViewFilter filter : listView.filters)
+            }
+        }
+        if (listView.filters != null) {
+            for (MetadataService.ListViewFilter filter : listView.filters) {
                 System.debug('Filter ' + filter.field + ' ' + filter.operation + ' ' + filter.value);
+            }
+        }
     }
 
     public static void createApprovalProcess()
@@ -899,8 +905,9 @@ public with sharing class MetadataServiceExamples
                 new String[] { 'Test__c-Test Layout' }).getRecords()[0];
 
         // Add the Custom Button to the Layout
-        if(layout.customButtons==null)
+        if (layout.customButtons == null) {
             layout.customButtons = new List<String>();
+        }
         layout.customButtons.add('googleButton');
 
         // Update the Layout
@@ -920,8 +927,9 @@ public with sharing class MetadataServiceExamples
                 new String[] { 'Test__c-Test Layout' }).getRecords()[0];
 
         // Add Layout section, layout, item and field
-        if(layout.layoutSections==null)
+        if (layout.layoutSections == null) {
             layout.layoutSections = new List<MetadataService.LayoutSection>();
+        }
         MetadataService.LayoutSection newLayoutSection = new MetadataService.LayoutSection();
         newLayoutSection.style = 'OneColumn';
         MetadataService.LayoutColumn newLayoutColumn = new MetadataService.LayoutColumn();
@@ -947,10 +955,10 @@ public with sharing class MetadataServiceExamples
                 new String[] { 'Lead.picklist__c' }).getRecords()[0];
 
         // Add pick list values
-        metadataservice.PicklistValue two = new metadataservice.PicklistValue();
+        MetadataService.PicklistValue two = new MetadataService.PicklistValue();
         two.fullName= 'second';
         two.default_x=false;
-        metadataservice.PicklistValue three = new metadataservice.PicklistValue();
+        MetadataService.PicklistValue three = new MetadataService.PicklistValue();
         three.fullName= 'third';
         three.default_x=false;
         customField.picklist.picklistValues.add(two);
@@ -1005,8 +1013,9 @@ public with sharing class MetadataServiceExamples
         MetadataService.CustomObject customObject =
             (MetadataService.CustomObject) service.readMetadata('CustomObject',
                 new String[] { 'Test__c' }).getRecords()[0];
-        for(MetadataService.CustomField field : customObject.fields)
+        for (MetadataService.CustomField field : customObject.fields) {
             System.debug(field.fullName);
+        }
     }
 
     public static void addComponentsToHomePageLayout()
@@ -1029,8 +1038,9 @@ public with sharing class MetadataServiceExamples
                 new MetadataService.Metadata[] { homePageComponent })[0]);
 
         // Add component to Home Page Layout and Update
-        if(homePageLayout.wideComponents==null)
+        if (homePageLayout.wideComponents == null) {
             homePageLayout.wideComponents = new List<String>();
+        }
         homePageLayout.wideComponents.add('helloworld');
         handleSaveResults(
             service.updateMetadata(
@@ -1250,8 +1260,9 @@ public with sharing class MetadataServiceExamples
         MetadataService.Translations translations =
             (MetadataService.Translations) service.readMetadata('Translations',
                 new String[] { 'nl_NL' }).getRecords()[0];
-        for(MetadataService.CustomLabelTranslation customLabelTranslation : translations.customLabels)
+        for (MetadataService.CustomLabelTranslation customLabelTranslation : translations.customLabels) {
             System.debug(customLabelTranslation.label);
+        }
     }
 
     public static void readApprovalProcess()
@@ -1380,9 +1391,9 @@ public with sharing class MetadataServiceExamples
             (MetadataService.Flow) service.readMetadata('Flow',
                 new String[] { 'NewFlow-1' }).getRecords()[0];
         System.debug('Description ' + flow.description);
-        System.debug('Name ' + flow.RecordCreates[0].name);
-        System.debug('Location X ' + flow.RecordCreates[0].locationX);
-        System.debug('Location Y ' + flow.RecordCreates[0].locationY);
+        System.debug('Name ' + flow.recordCreates[0].name);
+        System.debug('Location X ' + flow.recordCreates[0].locationX);
+        System.debug('Location Y ' + flow.recordCreates[0].locationY);
     }    
 
     public static void updateFlow() {
@@ -1463,26 +1474,26 @@ public with sharing class MetadataServiceExamples
 
     public static final Map<DisplayType, String> FLOWTYPEBYDISPLAYTYPE = 
             new Map<DisplayType, String>{ 
-                DisplayType.anytype => 'String',
-                DisplayType.base64 => 'String',
-                DisplayType.Boolean => 'Boolean', 
-                DisplayType.Combobox => 'String',
-                DisplayType.Currency => 'Currency',
-                DisplayType.Date => 'Date',
-                DisplayType.DateTime => 'DateTime', 
-                DisplayType.Double => 'Number',
-                DisplayType.Email => 'String',
-                DisplayType.EncryptedString => 'String',
-                DisplayType.Id => 'String',
-                DisplayType.Integer => 'Number',
-                DisplayType.MultiPicklist => 'Multipicklist',
-                DisplayType.Percent => 'Number', 
-                DisplayType.Phone => 'String',
-                DisplayType.Picklist => 'Picklist',
-                DisplayType.Reference => 'Reference',
-                DisplayType.String => 'String',
-                DisplayType.TextArea => 'String',
-                DisplayType.Time => 'String',
+                DisplayType.ANYTYPE => 'String',
+                DisplayType.BASE64 => 'String',
+                DisplayType.BOOLEAN => 'Boolean',
+                DisplayType.COMBOBOX => 'String',
+                DisplayType.CURRENCY => 'Currency',
+                DisplayType.DATE => 'Date',
+                DisplayType.DATETIME => 'DateTime',
+                DisplayType.DOUBLE => 'Number',
+                DisplayType.EMAIL => 'String',
+                DisplayType.ENCRYPTEDSTRING => 'String',
+                DisplayType.ID => 'String',
+                DisplayType.INTEGER => 'Number',
+                DisplayType.MULTIPICKLIST => 'Multipicklist',
+                DisplayType.PERCENT => 'Number',
+                DisplayType.PHONE => 'String',
+                DisplayType.PICKLIST => 'Picklist',
+                DisplayType.REFERENCE => 'Reference',
+                DisplayType.STRING => 'String',
+                DisplayType.TEXTAREA => 'String',
+                DisplayType.TIME => 'String',
                 DisplayType.URL => 'String'};
 
     /**
@@ -1504,8 +1515,9 @@ public with sharing class MetadataServiceExamples
                 flowScreenField.scale = fieldDescribe.getScale();
             }
             // Add to Screen field list
-            if(flowScreen.fields==null)
+            if (flowScreen.fields == null) {
                 flowScreen.fields = new List<MetadataService.FlowScreenField>();
+            }
             flowScreen.fields.add(flowScreenField);
         }
     }
@@ -1517,7 +1529,7 @@ public with sharing class MetadataServiceExamples
         service.SessionHeader.sessionId = UserInfo.getSessionId();
         MetadataService.ConnectedApp connectedApp =
                 (MetadataService.ConnectedApp)service.readMetadata('ConnectedApp', new String[] {'Test' }).getRecords()[0];
-        system.debug('connectedApp = ' + connectedApp);        
+        System.debug('connectedApp = ' + connectedApp);
     }
 
     public class MetadataServiceExamplesException extends Exception { }
@@ -1536,8 +1548,9 @@ public with sharing class MetadataServiceExamples
     public static void handleSaveResults(MetadataService.SaveResult saveResult)
     {
         // Nothing to see?
-        if(saveResult==null || saveResult.success)
+        if (saveResult == null || saveResult.success) {
             return;
+        }
         // Construct error message and throw an exception
         if(saveResult.errors!=null)
         {
@@ -1545,16 +1558,19 @@ public with sharing class MetadataServiceExamples
             messages.add(
                 (saveResult.errors.size()==1 ? 'Error ' : 'Errors ') +
                     'occured processing component ' + saveResult.fullName + '.');
-            for(MetadataService.Error error : saveResult.errors)
+            for (MetadataService.Error error : saveResult.errors) {
                 messages.add(
-                    error.message + ' (' + error.statusCode + ').' +
-                    ( error.fields!=null && error.fields.size()>0 ?
-                        ' Fields ' + String.join(error.fields, ',') + '.' : '' ) );
-            if(messages.size()>0)
+                        error.message + ' (' + error.statusCode + ').' +
+                                (error.fields != null && error.fields.size() > 0 ?
+                                        ' Fields ' + String.join(error.fields, ',') + '.' : ''));
+            }
+            if (messages.size() > 0) {
                 throw new MetadataServiceExamplesException(String.join(messages, ' '));
+            }
         }
-        if(!saveResult.success)
+        if (!saveResult.success) {
             throw new MetadataServiceExamplesException('Request failed with no specified error.');
+        }
     }
 
     /**
@@ -1563,8 +1579,9 @@ public with sharing class MetadataServiceExamples
     public static void handleDeleteResults(MetadataService.DeleteResult deleteResult)
     {
         // Nothing to see?
-        if(deleteResult==null || deleteResult.success)
+        if (deleteResult == null || deleteResult.success) {
             return;
+        }
         // Construct error message and throw an exception
         if(deleteResult.errors!=null)
         {
@@ -1572,16 +1589,19 @@ public with sharing class MetadataServiceExamples
             messages.add(
                 (deleteResult.errors.size()==1 ? 'Error ' : 'Errors ') +
                     'occured processing component ' + deleteResult.fullName + '.');
-            for(MetadataService.Error error : deleteResult.errors)
+            for (MetadataService.Error error : deleteResult.errors) {
                 messages.add(
-                    error.message + ' (' + error.statusCode + ').' +
-                    ( error.fields!=null && error.fields.size()>0 ?
-                        ' Fields ' + String.join(error.fields, ',') + '.' : '' ) );
-            if(messages.size()>0)
+                        error.message + ' (' + error.statusCode + ').' +
+                                (error.fields != null && error.fields.size() > 0 ?
+                                        ' Fields ' + String.join(error.fields, ',') + '.' : ''));
+            }
+            if (messages.size() > 0) {
                 throw new MetadataServiceExamplesException(String.join(messages, ' '));
+            }
         }
-        if(!deleteResult.success)
+        if (!deleteResult.success) {
             throw new MetadataServiceExamplesException('Request failed with no specified error.');
+        }
     }
 
     /**
@@ -1590,8 +1610,9 @@ public with sharing class MetadataServiceExamples
     public static void handleUpsertResults(MetadataService.UpsertResult upsertResult)
     {
         // Nothing to see?
-        if(upsertResult==null || upsertResult.success)
+        if (upsertResult == null || upsertResult.success) {
             return;
+        }
         // Construct error message and throw an exception
         if(upsertResult.errors!=null)
         {
@@ -1599,15 +1620,18 @@ public with sharing class MetadataServiceExamples
             messages.add(
                 (upsertResult.errors.size()==1 ? 'Error ' : 'Errors ') +
                     'occured processing component ' + upsertResult.fullName + '.');
-            for(MetadataService.Error error : upsertResult.errors)
+            for (MetadataService.Error error : upsertResult.errors) {
                 messages.add(
-                    error.message + ' (' + error.statusCode + ').' +
-                    ( error.fields!=null && error.fields.size()>0 ?
-                        ' Fields ' + String.join(error.fields, ',') + '.' : '' ) );
-            if(messages.size()>0)
+                        error.message + ' (' + error.statusCode + ').' +
+                                (error.fields != null && error.fields.size() > 0 ?
+                                        ' Fields ' + String.join(error.fields, ',') + '.' : ''));
+            }
+            if (messages.size() > 0) {
                 throw new MetadataServiceExamplesException(String.join(messages, ' '));
+            }
         }
-        if(!upsertResult.success)
+        if (!upsertResult.success) {
             throw new MetadataServiceExamplesException('Request failed with no specified error.');
+        }
     }
 }

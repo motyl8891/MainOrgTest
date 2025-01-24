@@ -14,14 +14,14 @@ public with sharing class SiteRegisterController {
     public SiteRegisterController () {
     }
 
-    private boolean isValidPassword() {
+    private Boolean isValidPassword() {
         return password == confirmPassword;
     }
     
     public PageReference registerUser() {
         // it's okay if password is null - we'll send the user a random password in that case
         if (!isValidPassword()) {
-        	ApexPages.Message msg = new ApexPages.Message(ApexPages.Severity.ERROR, Label.site.passwords_dont_match);
+        	ApexPages.Message msg = new ApexPages.Message(ApexPages.Severity.ERROR, Label.Site.passwords_dont_match);
         	ApexPages.addMessage(msg);
             return null;
         }    

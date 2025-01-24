@@ -5,10 +5,10 @@ public class SampleFailingTestClass {
         Account acc = new Account(Name= 'fred');
         insert acc;
         Account retAcc = [
-            SELECT phone
+            SELECT Phone
             FROM Account
-            WHERE id=:acc.id
+            WHERE Id=:acc.Id
         ][0];
-        System.assertNotEquals('867-5309', retAcc.phone); // Always fails.
+        System.assertNotEquals('867-5309', retAcc.Phone); // Always fails.
     }
 }

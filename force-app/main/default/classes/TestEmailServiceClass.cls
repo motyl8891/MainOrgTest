@@ -1,6 +1,6 @@
 global class TestEmailServiceClass implements Messaging.InboundEmailHandler {
 	  global Messaging.InboundEmailResult handleInboundEmail(Messaging.InboundEmail email, Messaging.InboundEnvelope envelope) {
-		  Messaging.InboundEmailResult result = new Messaging.InboundEmailresult();
+		  Messaging.InboundEmailResult result = new Messaging.InboundEmailResult();
           return result;
       }
   }

@@ -6,25 +6,25 @@ public abstract class TriggerHandlerBase {
     public void handleTrigger() {
 
         // Call the correct handle method
-        if (trigger.isBefore && trigger.isInsert) {
+        if (Trigger.isBefore && Trigger.isInsert) {
             handleBeforeInsert();
         }
-        if (trigger.isAfter && trigger.isInsert) {
+        if (Trigger.isAfter && Trigger.isInsert) {
             handleAfterInsert();
         }
-        if (trigger.isBefore && trigger.isUpdate) {
+        if (Trigger.isBefore && Trigger.isUpdate) {
             handleBeforeUpdate();
         }
-        if (trigger.isAfter && trigger.isUpdate) {
+        if (Trigger.isAfter && Trigger.isUpdate) {
             handleAfterUpdate();
         }
-        if (trigger.isBefore && trigger.isDelete) {
+        if (Trigger.isBefore && Trigger.isDelete) {
             handleBeforeDelete();
         }
-        if (trigger.isAfter && trigger.isDelete) {
+        if (Trigger.isAfter && Trigger.isDelete) {
             handleAfterDelete();
         }
-        if (trigger.isBefore && trigger.isUndelete) {
+        if (Trigger.isBefore && Trigger.isUndelete) {
             handleBeforeUndelete();
         }
     }
