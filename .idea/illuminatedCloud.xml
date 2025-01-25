@@ -11,5 +11,6 @@
         </IlluminatedCloudConnection>
       </list>
     </option>
+    <option name="maxApexSourceFileBytes" value="2000000" />
   </component>
 </project>

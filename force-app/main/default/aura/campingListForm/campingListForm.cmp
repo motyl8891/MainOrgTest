@@ -10,21 +10,21 @@
                     'test40__Packed__c': false }"/>
     <div class="slds-form-element slds-is-required">
         <div class="slds-form-element__control">
-            <ui:inputText aura:id="campingName" label="Name" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Name}" required="true"/>
+            <lightning:input type="text" aura:id="campingName" label="Name" class="slds-input slds-form-element__label" value="{!v.newItem.Name}" required="true"/>
         </div>
     </div>
     <div class="slds-form-element slds-is-required">
-        <ui:inputNumber aura:id="campingQuantity" label="Camping Quantity" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Quantity__c}" required="true"/>
+        <lightning:input type="number" aura:id="campingQuantity" label="Camping Quantity" class="slds-input slds-form-element__label"  value="{!v.newItem.Quantity__c}" required="true"/>
     </div>
     <div class="slds-form-element slds-is-required">
-        <ui:inputCurrency aura:id="campingPrice" label="Camping Price" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Price__c}" required="true"/>
+        <lightning:input type="number" aura:id="campingPrice" label="Camping Price" class="slds-input slds-form-element__label"  value="{!v.newItem.Price__c}" required="true"/>
     </div>
     <div class="slds-form-element slds-is-required">
-        <ui:inputCheckbox label="Camping Packed" class="slds-input" labelClass="slds-form-element__label" value="{!v.newItem.Packed__c}" required="true"/>
+        <lightning:input type="checkbox" label="Camping Packed" class="slds-input slds-form-element__label" value="{!v.newItem.Packed__c}" required="true"/>
     </div>
     <div class="slds-form-element">
-    	<ui:button label="Submit Form"
-                  class="slds-button slds-button--brand"
-                  press="{!c.submitForm}"/>
+    	<lightning:button label="Submit Form"
+                  class="slds-button slds-button_brand"
+                  onclick="{!c.submitForm}"/>
     </div>
 </aura:component>

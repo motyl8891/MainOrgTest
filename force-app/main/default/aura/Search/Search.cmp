@@ -3,7 +3,7 @@
     <aura:attribute name="data" type="sObject[]"/>
     <aura:attribute name="toDisplay" type="sObject[]"/>      
     <div aura:id="searchPanel" class="search">
-        <ui:inputText aura:id="inputQuery" class="searchInput" updateOn="keyup" keyup="{!c.search}" blur="{!c.hideSearchResult}" focus="{!c.showSearchResult}" placeholder="Search Salesforce"/>
+        <lightning:input type="text" label="" aura:id="inputQuery" class="searchInput" onchange="{!c.search}" onblur="{!c.hideSearchResult}" onfocus="{!c.showSearchResult}" placeholder="Search Salesforce"/>
         <!--<div aura:id="searchResult" >
             <table aura:id="table">
                 <aura:iteration items="{!v.toDisplay}" var="obj">

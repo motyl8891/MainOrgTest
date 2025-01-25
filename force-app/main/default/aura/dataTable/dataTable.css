@@ -1,8 +1,7 @@
 .THIS .btn{
     width: auto;
-    margin: auto;
     text-align: center;
-    margin-right: 2px;
+    margin: auto 2px auto auto;
 }
 .THIS table {
     height: auto;

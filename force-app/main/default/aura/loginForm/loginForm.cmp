@@ -28,22 +28,22 @@
             <span>
                 <aura:renderIf isTrue="{!v.showError}">
                     <div id="error">
-                        <ui:outputRichText value="{!v.errorMessage}"/>
+                        <lightning:input type="text" value="{!v.errorMessage}" label=""/>
                     </div>
                 </aura:renderIf>
             </span>            
             <div id="sfdc_username_container" class="sfdc">
                 <span id="sfdc_user" class="login-icon" data-icon="a"></span>
-                <ui:inputText value="" aura:id="username" placeholder="{!v.usernameLabel}" keyup="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc" label="{!v.usernameLabel}" labelClass="assistiveText"/>
+                <lightning:input type="text" value="" aura:id="username" placeholder="{!v.usernameLabel}" onchange="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc" label="{!v.usernameLabel}"/>
             </div>
     
             <div id="sfdc_password_container" class="sfdc">
                 <span id="sfdc_lock" class="login-icon sfdc" data-icon="c"></span>
-                <ui:inputSecret value="" aura:id="password" placeholder="{!v.passwordLabel}" keyup="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc" label="{!v.passwordLabel}" labelClass="assistiveText"/>
+                <lightning:input type="password"  value="" aura:id="password" placeholder="{!v.passwordLabel}" onchange="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc" label="{!v.passwordLabel}" labelClass="assistiveText"/>
             </div>
     
             <div class="sfdc">
-                <ui:button aura:id="submitButton" label="{!v.loginButtonLabel}" press="{!c.handleLogin}" class="sfdc_button"/>
+                <lightning:button aura:id="submitButton" label="{!v.loginButtonLabel}" onclick="{!c.handleLogin}" class="sfdc_button"/>
             </div>
             
             <div id="sfdc_forgot" class="sfdc">

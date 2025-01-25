@@ -4,10 +4,10 @@
 
     
       <div class="menu-content">
-        <ui:menu >
-            <button class="toggleButton" onclick="{!c.toggle}">
+        <lightning:buttonMenu >
+            <lightning:button class="toggleButton" onclick="{!c.toggle}">
                 <img src="/resource/LightningAppResources/images/lightningC2.png" />
-            </button>
+            </lightning:button>
             <!--<div aura:id="menuContent">
                 <div class="menu-Item">
                     <img class="menu-Item-image" src="/resource/LightningAppResources/images/apexc.png" />
@@ -32,6 +32,6 @@
                     <ui:menuTriggerLink aura:id="HandyLinks" label="Handy Links" class="menu-Item-Link" click="{!c.sendParam}"/>
                 </div>
             </div>-->
-        </ui:menu>
+        </lightning:buttonMenu>
     </div>
 </aura:component>

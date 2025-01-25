@@ -5,12 +5,12 @@
     <div class="slds">
         <c:campingHeader />
        <c:campingList />
-        <div class="slds-col slds-col--padded slds-p-top--large">
-            <fieldset class="slds-box slds-theme--default slds-container--small">
-                <legend id="newexpenseform" class="slds-text-heading--small slds-p-vertical--medium">
+        <div class="slds-col slds-col_padded slds-p-top_large">
+            <fieldset class="slds-box slds-theme_default slds-container_small">
+                <legend id="newexpenseform" class="slds-text-heading_small slds-p-vertical_medium">
                 	Add Camping
                 </legend>
-                <form class="slds-form--stacked">
+                <form class="slds-form_stacked">
                     <c:campingListItem item="{!v.camp}" />
                 </form>
             </fieldset>

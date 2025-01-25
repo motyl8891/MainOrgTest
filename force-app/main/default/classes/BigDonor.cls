@@ -1,4 +1,4 @@
-Public class BigDonor {
+public class BigDonor {
     public DonorType dType {get; set;}
     public Double DonationAmount {get; set;}
     public String Donat {get; set;}

@@ -1,6 +1,5 @@
 <apex:page id="communitiesSelfRegPage" showHeader="true" controller="CommunitiesSelfRegController" title="{!$Label.site.user_registration}">
      <apex:define name="body">  
-      <center>
 <apex:form id="theForm" forceSSL="true">
                     <apex:pageMessages id="error"/>
                     <apex:panelGrid columns="2" style="margin-top:1em;">
@@ -21,7 +20,6 @@
                     </apex:panelGrid> 
                   <br/>
 </apex:form>
-     </center>
       <br/>
     </apex:define>
 

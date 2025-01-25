@@ -16,19 +16,19 @@
     
     
     
-    <ui:button label="Create Camping"
-              class="slds-button slds-button--brand"
-              press="{!c.clickCreateCamping}"/>
-    <ui:button label="Get Camping"
-              class="slds-button slds-button--brand"
-              press="{!c.doInit}"/>
-    <ui:button label="Save Campings"
-              class="slds-button slds-button--brand"
-              press="{!c.saveRecords}"/>
+    <lightning:button label="Create Camping"
+              class="slds-button slds-button_brand"
+              onclick="{!c.clickCreateCamping}"/>
+    <lightning:button label="Get Camping"
+              class="slds-button slds-button_brand"
+              onclick="{!c.doInit}"/>
+    <lightning:button label="Save Campings"
+              class="slds-button slds-button_brand"
+              onclick="{!c.saveRecords}"/>
     
-        <table class="slds-table slds-table--bordered slds-table--cell-buffer">
+        <table class="slds-table slds-table_bordered slds-table_cell-buffer">
           <thead>
-            <tr class="slds-text-heading--label">
+            <tr class="slds-text-heading_label">
               <th scope="col" title="Opportunity Name">
                  <div class="slds-truncate">Name</div>
               </th>

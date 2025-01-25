@@ -191,7 +191,7 @@
         }
         
         tr:nth-child(even){
-        background-color: 102, 204, 255
+        background-color: rgb(102, 204, 255);
         }
         
         th {
@@ -275,7 +275,7 @@
         background-color: rgba(194, 194, 163, 0.2);
         display: block;
         margin: 0 auto;
-        border: 0.1px solid rgba(0, 0, 0, 0.2);
+        border: 1px solid rgba(0, 0, 0, 0.2);
         
         }
         

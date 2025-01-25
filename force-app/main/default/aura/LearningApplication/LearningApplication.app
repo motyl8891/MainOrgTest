@@ -29,7 +29,7 @@
             <div class="menuBar menuBar--down">
                 deedef
             </div>
-            <center><ui:spinner aura:id="spinner"/></center>
+            <lightning:spinner aura:id="spinner"/>
             <c:dataTable aura:id="dataTable" />
         </div>
     </div>
