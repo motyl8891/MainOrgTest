@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>standard-home</defaultLandingTab>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <tabs>standard-AppLauncher</tabs>
+    <tabs>Child__c</tabs>
+    <tabs>Parent__c</tabs>
+    <tabs>B__c</tabs>
+    <tabs>A__c</tabs>
+    <tabs>DatetimeTest__c</tabs>
+    <tabs>Expense__c</tabs>
+    <tabs>Invoice_Statement__c</tabs>
+    <tabs>Zadanie__c</tabs>
+    <tabs>Master__c</tabs>
+    <tabs>Detail__c</tabs>
+    <tabs>TCase</tabs>
+    <tabs>HelloMobile</tabs>
+    <tabs>MobileContacts</tabs>
+    <tabs>Learning_Data__c</tabs>
+    <tabs>Camping_Item__c</tabs>
+    <tabs>Pet__c</tabs>
+    <tabs>PetOwner__c</tabs>
+    <tabs>Donor__c</tabs>
+    <tabs>DonationForExam__c</tabs>
+    <tabs>Payment__c</tabs>
+    <tabs>Employee__c</tabs>
+    <tabs>JobAdvertise__c</tabs>
+    <tabs>Incident__c</tabs>
+    <tabs>standard-Quote</tabs>
+    <tabs>Trailhead__c</tabs>
+</CustomApplication>

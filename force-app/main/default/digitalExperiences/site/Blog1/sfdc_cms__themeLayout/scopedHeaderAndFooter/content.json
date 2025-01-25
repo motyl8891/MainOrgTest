@@ -1,0 +1,228 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "Scoped Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "attributes" : {
+        "hideThemeFooter" : false,
+        "showThemeFooterAtBottom" : true,
+        "stickyThemeHeader" : false
+      },
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : {
+              "margin" : {
+                "bottom" : "0px",
+                "left" : "",
+                "right" : "",
+                "top" : ""
+              },
+              "padding" : {
+                "bottom" : "0px",
+                "left" : "",
+                "right" : "",
+                "top" : "0px"
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"4c8eb549-ad24-46fa-b0ae-d2562dbbe3c6\",\"columns\":[{\"UUID\":\"5b32dbd9-f7ab-4ceb-b138-6d55c414e5c6\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : {
+                  "margin" : {
+                    "bottom" : "",
+                    "left" : "40px",
+                    "right" : "40px",
+                    "top" : "20px"
+                  }
+                },
+                "imageInfos" : "",
+                "richTextValue" : "<div style=\"background-color: #34495E; color: white; padding: 20px 0;\" class=\"header-content\" style=\"text-align: center;\">\n    <h1 style=\"font-size: 36px; margin-bottom: 10px; padding: 0 10px;\">My Awesome Blog</h1>\n    <p style=\"font-size: 18px; font-style: italic; padding: 0 10px;\">Sharing insights, tips, and stories from around the world</p>\n    <!--<nav>\n      <a href=\"/\" style=\"color: white; margin: 0 15px; text-decoration: none; font-size: 18px;\">Home</a>\n      <a href=\"/about\" style=\"color: white; margin: 0 15px; text-decoration: none; font-size: 18px;\">About</a>\n      <a href=\"/categories\" style=\"color: white; margin: 0 15px; text-decoration: none; font-size: 18px;\">Categories</a>\n      <a href=\"/contact\" style=\"color: white; margin: 0 15px; text-decoration: none; font-size: 18px;\">Contact</a>\n    </nav>\n-->\n  </div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "47a8958d-e6a7-4533-aaf0-f1283384b69d",
+              "type" : "component"
+            } ],
+            "id" : "5b32dbd9-f7ab-4ceb-b138-6d55c414e5c6",
+            "name" : "headerSection",
+            "title" : "Theme Header",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "4c8eb549-ad24-46fa-b0ae-d2562dbbe3c6",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "dxpStyle" : {
+              "padding" : {
+                "bottom" : "0px",
+                "left" : "5px",
+                "right" : "0px",
+                "top" : "0px"
+              }
+            }
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "activeLineWeight" : "3px",
+                "backgroundColor" : "rgba(255, 255, 255, 0)",
+                "dropdownAccordionIconSize" : "xx-small",
+                "dropdownActiveLineWeight" : "5px",
+                "dropdownBackgroundActiveColor" : "rgba(0, 0, 0, 0)",
+                "dropdownBackgroundColor" : "",
+                "dropdownBackgroundHoverColor" : "",
+                "dropdownBottomBorderRadius" : "5px",
+                "dropdownFontSizeOverride" : "",
+                "dropdownFontWeightOverride" : "300",
+                "dropdownItemPadding" : "{\"top\":\"10px\",\"right\":\"10px\",\"bottom\":\"10px\",\"left\":\"10px\"}",
+                "dropdownLineHeightOverride" : "",
+                "dropdownMenuPadding" : "{\"top\":\"0px\",\"right\":\"0px\",\"bottom\":\"0px\",\"left\":\"0px\"}",
+                "dropdownOverrideTextStyle" : true,
+                "dropdownShowDividerLines" : false,
+                "dropdownTextDecorationOverride" : "",
+                "dropdownTextStyle" : "body-regular",
+                "dropdownTopBorderRadius" : "5px",
+                "dxpStyle" : {
+                  "margin" : {
+                    "bottom" : "0px",
+                    "left" : "50px",
+                    "right" : "40px",
+                    "top" : "0px"
+                  },
+                  "padding" : {
+                    "bottom" : "0px",
+                    "left" : "0px",
+                    "right" : "0px",
+                    "top" : "0px"
+                  }
+                },
+                "fontSizeOverride" : "",
+                "fontWeightOverride" : "",
+                "iconSize" : "xx-small",
+                "itemBackgroundActiveColor" : "rgba(255, 255, 255, 0)",
+                "itemBackgroundHoverColor" : "rgba(255, 255, 255, 0)",
+                "lineHeightOverride" : "",
+                "menuHorizontalAlignment" : "left",
+                "overrideTextStyle" : false,
+                "showHomeLink" : true,
+                "showParentMenuIcon" : true,
+                "spaceBetweenMenuItems" : "30px",
+                "textDecorationOverride" : "",
+                "textStyle" : "body-regular"
+              },
+              "definition" : "community_navigation:customizableNavigationBarContainer",
+              "id" : "47e4b598-c7a0-49a3-bc08-468075d4cd41",
+              "type" : "component"
+            } ],
+            "id" : "32248041-7186-4dee-9c71-c5dbcc1e23b0",
+            "name" : "desktop",
+            "title" : "Desktop View",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "burgerIconHorizontalAlignment" : "left",
+                "modalAccordionIconSize" : "xx-small",
+                "modalActiveBackgroundColor" : "rgba(255, 255, 255, 0)",
+                "modalActiveLineWeight" : "5px",
+                "modalFontSizeOverride" : "",
+                "modalFontWeightOverride" : "",
+                "modalItemPadding" : "{\"top\":\"10px\",\"right\":\"10px\",\"bottom\":\"10px\",\"left\":\"15px\"}",
+                "modalLineHeightOverride" : "",
+                "modalMenuPadding" : "{\"top\":\"0px\",\"right\":\"0px\",\"bottom\":\"0px\",\"left\":\"0px\"}",
+                "modalOverrideTextStyle" : false,
+                "modalShowDividerLines" : true,
+                "modalSubmenuFontSizeOverride" : "",
+                "modalSubmenuFontWeightOverride" : "300",
+                "modalSubmenuLineHeightOverride" : "",
+                "modalSubmenuOverrideTextStyle" : true,
+                "modalSubmenuTextDecorationOverride" : "",
+                "modalSubmenuTextStyle" : "body-regular",
+                "modalTextDecorationOverride" : "",
+                "modalTextStyle" : "body-regular",
+                "showHomeLink" : true
+              },
+              "definition" : "community_navigation:customizableNavigationHamburgerMenuContainer",
+              "id" : "57747779-dbdb-4e25-9dfd-d30a623fc43e",
+              "type" : "component"
+            } ],
+            "id" : "6d7dbdbb-9802-43c2-94af-2bf0043cb33e",
+            "name" : "mobile",
+            "title" : "Mobile View",
+            "type" : "region"
+          } ],
+          "definition" : "community_navigation:customizableNavigationMenu",
+          "id" : "a65bdba4-ffb6-4dee-8b10-ccf27c9be872",
+          "type" : "component"
+        } ],
+        "id" : "6208b6a1-5fd9-4509-bd77-e4372a4ec642",
+        "name" : "header",
+        "title" : "Theme Header",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : {
+              "margin" : {
+                "bottom" : "",
+                "left" : "40px",
+                "right" : "40px",
+                "top" : ""
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"03993362-83a4-4cf4-9141-f5f160b29336\",\"columns\":[{\"UUID\":\"bdb69d65-ddde-40af-9b94-90539c3b090f\",\"columnName\":\"Column 1\",\"columnKey\":\"footerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<div style=\"background-color: #2C3E50; color: white; padding: 20px; text-align: center;\" class=\"footer-content\">\n    <p>&copy; 2025 SMG Technologies LTD. All rights reserved.</p>\n    <nav>\n      <a href=\"/about\" style=\"color: white; margin: 0 10px; text-decoration: none;\">About Us</a> |\n      <a href=\"/privacy-policy\" style=\"color: white; margin: 0 10px; text-decoration: none;\">Privacy Policy</a> |\n      <a href=\"/contact\" style=\"color: white; margin: 0 10px; text-decoration: none;\">Contact</a>\n    </nav>\n    <div style=\"margin-top: 10px;\">\n      <a href=\"https://facebook.com/yourpage\" target=\"_blank\" style=\"margin: 0 5px;\">\n        <img src=\"facebook-icon.png\" alt=\"Facebook\" style=\"width: 20px;\">\n      </a>\n      <a href=\"https://twitter.com/yourpage\" target=\"_blank\" style=\"margin: 0 5px;\">\n        <img src=\"twitter-icon.png\" alt=\"Twitter\" style=\"width: 20px;\">\n      </a>\n      <a href=\"https://linkedin.com/company/yourpage\" target=\"_blank\" style=\"margin: 0 5px;\">\n        <img src=\"linkedin-icon.png\" alt=\"LinkedIn\" style=\"width: 20px;\">\n      </a>\n    </div>\n  </div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "caba5c9a-7c5c-4505-ace0-730e0d291397",
+              "type" : "component"
+            } ],
+            "id" : "bdb69d65-ddde-40af-9b94-90539c3b090f",
+            "name" : "footerSection",
+            "title" : "Theme Footer",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "03993362-83a4-4cf4-9141-f5f160b29336",
+          "type" : "component"
+        } ],
+        "id" : "f9ce7468-6a79-49a5-a4a6-66c97457d651",
+        "name" : "footer",
+        "title" : "Theme Footer",
+        "type" : "region"
+      } ],
+      "definition" : "community_byo:scopedHeaderAndFooter",
+      "id" : "3eea2406-6807-421b-867c-bfacab1e1e32",
+      "type" : "component"
+    }
+  },
+  "urlName" : "scoped-header-and-footer"
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AnalyticSnapshot xmlns="http://soap.sforce.com/2006/04/metadata">
+    <groupColumn>CUST_NAME</groupColumn>
+    <mappings>
+        <sourceField>ExecutionTime</sourceField>
+        <sourceType>snapshot</sourceType>
+        <targetField>Parent__c.LastViewedDate</targetField>
+    </mappings>
+    <mappings>
+        <sourceField>ExecutionTime</sourceField>
+        <sourceType>snapshot</sourceType>
+        <targetField>Parent__c.LastReferencedDate</targetField>
+    </mappings>
+    <name>testsnap</name>
+    <runningUser>slawekgolabek@gmail.com</runningUser>
+    <sourceReport>unfiled$public/Test_Raport_2</sourceReport>
+    <targetObject>Parent__c</targetObject>
+</AnalyticSnapshot>

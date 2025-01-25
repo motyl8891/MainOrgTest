@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCategoryGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <dataCategory>
+        <dataCategory>
+            <label>Best Solutions</label>
+            <name>Best_Solutions</name>
+        </dataCategory>
+        <dataCategory>
+            <label>Workarounds</label>
+            <name>Workarounds</name>
+        </dataCategory>
+        <label>All</label>
+        <name>All</name>
+    </dataCategory>
+    <label>Solutions</label>
+    <objectUsage/>
+</DataCategoryGroup>

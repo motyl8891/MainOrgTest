@@ -1,0 +1,7 @@
+<messaging:emailTemplate subject="Hello" recipientType="User" language="{!recipient.LanguageLocaleKey}">
+<messaging:plainTextEmailBody >
+{!$Label.test40__contactusformemailinformation}
+Congratulations!
+This is your new Visualforce Email Template.
+</messaging:plainTextEmailBody>
+</messaging:emailTemplate>

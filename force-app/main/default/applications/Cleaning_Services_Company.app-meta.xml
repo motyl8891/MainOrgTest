@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>standard-home</defaultLandingTab>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Cleaning Services Company</label>
+    <tabs>Job__c</tabs>
+    <tabs>Payment__c</tabs>
+    <tabs>Employee__c</tabs>
+    <tabs>JobAdvertise__c</tabs>
+    <tabs>Incident__c</tabs>
+    <tabs>Trailhead__c</tabs>
+</CustomApplication>

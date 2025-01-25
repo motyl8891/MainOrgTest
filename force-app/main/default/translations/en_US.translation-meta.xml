@@ -1,0 +1,1225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customApplications>
+        <label><!-- CandidateMgmt --></label>
+        <name>CandidateMgmt</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Cleaning Services Company --></label>
+        <name>Cleaning_Services_Company</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Garage --></label>
+        <name>Garage</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- LookupTrening --></label>
+        <name>LookupTrening</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Masterdetailtrening --></label>
+        <name>Masterdetailtrening</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Rekrutacja --></label>
+        <name>Rekrutacja</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- TestOAuth --></label>
+        <name>TestOAuth</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Lightning --></label>
+        <name>Test_menu</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Warehouse --></label>
+        <name>Warehouse</name>
+    </customApplications>
+    <customPageWebLinks>
+        <label><!-- Dynamic Buttons AJAX Import --></label>
+        <name>Dynamic_Buttons_AJAX_Import</name>
+    </customPageWebLinks>
+    <customPageWebLinks>
+        <label><!-- injection --></label>
+        <name>injection</name>
+    </customPageWebLinks>
+    <customTabs>
+        <label><!-- HelloMobile --></label>
+        <name>HelloMobile</name>
+    </customTabs>
+    <customTabs>
+        <label><!-- LearningPage --></label>
+        <name>LearningPage</name>
+    </customTabs>
+    <customTabs>
+        <label><!-- MobileContacts --></label>
+        <name>MobileContacts</name>
+    </customTabs>
+    <customTabs>
+        <label><!-- MyLightning --></label>
+        <name>MyLightning</name>
+    </customTabs>
+    <customTabs>
+        <label><!-- My Data --></label>
+        <name>My_Data</name>
+    </customTabs>
+    <customTabs>
+        <label><!-- TCase --></label>
+        <name>TCase</name>
+    </customTabs>
+    <customTabs>
+        <label><!-- TestLightning --></label>
+        <name>TestLightning</name>
+    </customTabs>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>confirmation_message</name>
+                </fields>
+                <name>Done</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>fault_message</name>
+                </fields>
+                <name>Fault_Screen</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Line_Item_Number</name>
+                </fields>
+                <fields>
+                    <name>Merchandise</name>
+                </fields>
+                <fields>
+                    <name>Quantity_Ordered</name>
+                </fields>
+                <fields>
+                    <name>Unit_Price</name>
+                </fields>
+                <name>Get_Line_Item_Info_From_User</name>
+            </screens>
+        </flows>
+        <fullName>Add_Line_Item_from_Invoice_and_Update_Stock_Quantity</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>AutoRenewNumberOfBadges</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>First_Name</name>
+                </fields>
+                <fields>
+                    <name>Last_Name</name>
+                </fields>
+                <fields>
+                    <name>Opportunity_Amount</name>
+                </fields>
+                <fields>
+                    <name>Opportunity_Stage</name>
+                </fields>
+                <name>Screen_Block</name>
+            </screens>
+        </flows>
+        <fullName>New_Customer_Flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <textTemplates>
+                <name>EmailBody</name>
+            </textTemplates>
+        </flows>
+        <fullName>Pvent_Published_Flow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Test1</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>CloseModalLWC2</name>
+                </fields>
+                <name>Screen</name>
+            </screens>
+        </flows>
+        <fullName>Trailhead</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Trailhead_decrementation</fullName>
+    </flowDefinitions>
+    <quickActions>
+        <label><!-- Learning App --></label>
+        <name>Go_to_Learning_App</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Guest Community Case --></label>
+        <name>GuestCommunityCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- LogACall --></label>
+        <name>LogACall</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- My Business Card --></label>
+        <name>My_Business_Card</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewAccount --></label>
+        <name>NewAccount</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewCase --></label>
+        <name>NewCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Community Case --></label>
+        <name>NewCommunityCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewContact --></label>
+        <name>NewContact</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewEvent --></label>
+        <name>NewEvent</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewGroup --></label>
+        <name>NewGroup</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewLead --></label>
+        <name>NewLead</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewNote --></label>
+        <name>NewNote</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewOpportunity --></label>
+        <name>NewOpportunity</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewTask --></label>
+        <name>NewTask</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- SendEmail --></label>
+        <name>SendEmail</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Test Button --></label>
+        <name>Test_Button</name>
+    </quickActions>
+    <reportTypes>
+        <description><!-- AllJobs --></description>
+        <label><!-- AllJobs --></label>
+        <name>AllJobs</name>
+        <sections>
+            <label><!-- Contacts --></label>
+            <name>Contacts</name>
+        </sections>
+        <sections>
+            <label><!-- JobAdvertises --></label>
+            <name>JobAdvertises</name>
+        </sections>
+        <sections>
+            <label><!-- Jobs --></label>
+            <name>Jobs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Daily --></description>
+        <label><!-- Bot Metrics Daily --></label>
+        <name>Bot_Metrics_Daily</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Daily Metrics --></label>
+            <name>Conversation Definition Dialog Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Daily Summer ’22 --></description>
+        <label><!-- Bot Metrics Daily Summer ’22 --></label>
+        <name>Bot_Metrics_Daily_v2</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Daily Metrics --></label>
+            <name>Conversation Definition Dialog Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Daily Winter &apos;23 --></description>
+        <label><!-- Bot Metrics Daily Winter &apos;23 --></label>
+        <name>Bot_Metrics_Daily_v3</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Daily Metrics --></label>
+            <name>Conversation Definition Dialog Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Daily Spring &apos;23 --></description>
+        <label><!-- Bot Metrics Daily Spring &apos;23 --></label>
+        <name>Bot_Metrics_Daily_v4</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Daily Metrics --></label>
+            <name>Conversation Definition Dialog Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Daily Summer &apos;23 --></description>
+        <label><!-- Bot Metrics Daily Summer &apos;23 --></label>
+        <name>Bot_Metrics_Daily_v5</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Daily Metrics --></label>
+            <name>Conversation Definition Dialog Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Hourly --></description>
+        <label><!-- Bot Metrics Hourly --></label>
+        <name>Bot_Metrics_Hourly</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Hourly Metrics --></label>
+            <name>Conversation Definition Dialog Hourly Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Hourly Summer ’22 --></description>
+        <label><!-- Bot Metrics Hourly Summer ’22 --></label>
+        <name>Bot_Metrics_Hourly_v2</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Hourly Metrics --></label>
+            <name>Conversation Definition Dialog Hourly Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Hourly Winter &apos;23 --></description>
+        <label><!-- Bot Metrics Hourly Winter &apos;23 --></label>
+        <name>Bot_Metrics_Hourly_v3</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Hourly Metrics --></label>
+            <name>Conversation Definition Dialog Hourly Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Hourly Spring &apos;23 --></description>
+        <label><!-- Bot Metrics Hourly Spring &apos;23 --></label>
+        <name>Bot_Metrics_Hourly_v4</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Hourly Metrics --></label>
+            <name>Conversation Definition Dialog Hourly Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Bot Metrics Hourly Summer &apos;23 --></description>
+        <label><!-- Bot Metrics Hourly Summer &apos;23 --></label>
+        <name>Bot_Metrics_Hourly_v5</name>
+        <sections>
+            <label><!-- Conversation Definition Dialog Hourly Metrics --></label>
+            <name>Conversation Definition Dialog Hourly Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Session Metrics Summer ’22 --></description>
+        <label><!-- Session Metrics Summer ’22 --></label>
+        <name>Bot_Sessions_v2</name>
+        <sections>
+            <label><!-- Conversation Definition Session Metrics --></label>
+            <name>Conversation Definition Session Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Session Metrics Winter &apos;23 --></description>
+        <label><!-- Session Metrics Winter &apos;23 --></label>
+        <name>Bot_Sessions_v3</name>
+        <sections>
+            <label><!-- Conversation Definition Session Metrics --></label>
+            <name>Conversation Definition Session Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Session Metrics Spring &apos;23 --></description>
+        <label><!-- Session Metrics Spring &apos;23 --></label>
+        <name>Bot_Sessions_v4</name>
+        <sections>
+            <label><!-- Conversation Definition Session Metrics --></label>
+            <name>Conversation Definition Session Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Session Metrics Summer &apos;23 --></description>
+        <label><!-- Session Metrics Summer &apos;23 --></label>
+        <name>Bot_Sessions_v5</name>
+        <sections>
+            <label><!-- Conversation Definition Session Metrics --></label>
+            <name>Conversation Definition Session Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Activity 1.0 --></description>
+        <label><!-- Chatter Activity 1.0 --></label>
+        <name>Chatter_Activity_1_0</name>
+        <sections>
+            <label><!-- Chatter Activity --></label>
+            <name>Chatter Activity</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Activity Daily Metrics 1.0 --></description>
+        <label><!-- Chatter Activity Daily Metrics 1.0 --></label>
+        <name>Chatter_Activity_Daily_Metrics_1_0</name>
+        <sections>
+            <label><!-- Network Activity Daily Metrics --></label>
+            <name>Network Activity Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Edits 1.0 --></description>
+        <label><!-- Chatter Edits 1.0 --></label>
+        <name>Chatter_Edits_1_0</name>
+        <sections>
+            <label><!-- Feed Revisions --></label>
+            <name>Feed Revisions</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Group Members 1.0 --></description>
+        <label><!-- Chatter Group Members 1.0 --></label>
+        <name>Chatter_Group_Members_1_0</name>
+        <sections>
+            <label><!-- Group Members --></label>
+            <name>Group Members</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Groups Activity 1.0 --></description>
+        <label><!-- Chatter Groups Activity 1.0 --></label>
+        <name>Chatter_Groups_Activity_1_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Group Feed --></label>
+            <name>Group Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Knowledgeable Users 1.0 --></description>
+        <label><!-- Chatter Knowledgeable Users 1.0 --></label>
+        <name>Chatter_Knowledgeable_Users_1_0</name>
+        <sections>
+            <label><!-- Knowledgeable Users --></label>
+            <name>Knowledgeable Users</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Topic Assignments 1.0 --></description>
+        <label><!-- Chatter Topic Assignments 1.0 --></label>
+        <name>Chatter_Topic_Assignments_1_0</name>
+        <sections>
+            <label><!-- Topic Assignments --></label>
+            <name>Topic Assignments</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Topics 1.0 --></description>
+        <label><!-- Chatter Topics 1.0 --></label>
+        <name>Chatter_Topics_1_0</name>
+        <sections>
+            <label><!-- Topics --></label>
+            <name>Topics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter Unique Contributor Daily Metrics 1.0 --></description>
+        <label><!-- Chatter Unique Contributor Daily Metrics 1.0 --></label>
+        <name>Chatter_Unique_Contributor_Daily_Metrics_1_0</name>
+        <sections>
+            <label><!-- Network Unique Contributor Daily Metrics --></label>
+            <name>Network Unique Contributor Daily Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Chatter User Activity 1.0 --></description>
+        <label><!-- Chatter User Activity 1.0 --></label>
+        <name>Chatter_User_Activity_1_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- User Feed --></label>
+            <name>User Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Users --></label>
+            <name>Users</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clients with JobAdvertises with Jobs --></description>
+        <label><!-- Clients with JobAdvertises with Jobs --></label>
+        <name>Clients_with_JobAdvertises_with_Jobs</name>
+        <sections>
+            <label><!-- Clients --></label>
+            <name>Clients</name>
+        </sections>
+        <sections>
+            <label><!-- JobAdvertises --></label>
+            <name>JobAdvertises</name>
+        </sections>
+        <sections>
+            <label><!-- Jobs --></label>
+            <name>Jobs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Community Searches 1.0 --></description>
+        <label><!-- Community Searches 1.0 --></label>
+        <name>Community_Searches_1_0</name>
+        <sections>
+            <label><!-- Network Search Query Frequency --></label>
+            <name>Network Search Query Frequency</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Unique Contributor Daily Metrics 2.0 --></description>
+        <label><!-- Network Unique Contributor Daily Metrics 2.0 --></label>
+        <name>NetworkUniqueContributorMetrics</name>
+        <sections>
+            <label><!-- Network Unique Contributor Daily Metrics --></label>
+            <name>Network Unique Contributor Daily Metrics</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Activity Audit 1.0 --></description>
+        <label><!-- Network Activity Audit 1.0 --></label>
+        <name>Network_Activity_Audit_1_0</name>
+        <sections>
+            <label><!-- Network Audits --></label>
+            <name>Network Audits</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Activity Daily Metrics 2.0 --></description>
+        <label><!-- Network Activity Daily Metrics 2.0 --></label>
+        <name>Network_Activity_Daily_Metrics_20</name>
+        <sections>
+            <label><!-- Network Activity Daily Metrics --></label>
+            <name>Network Activity Daily Metrics</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Cases 1.0 --></description>
+        <label><!-- Network Cases 1.0 --></label>
+        <name>Network_Case_1_0</name>
+        <sections>
+            <label><!-- Case Feed --></label>
+            <name>Case Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Cases --></label>
+            <name>Cases</name>
+        </sections>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Chatter Edits 1.0 --></description>
+        <label><!-- Network Chatter Edits 1.0 --></label>
+        <name>Network_Chatter_Edits_1_0</name>
+        <sections>
+            <label><!-- Feed Revisions --></label>
+            <name>Feed Revisions</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Comments Pending Approval 1.0 --></description>
+        <label><!-- Network Comments Pending Approval 1.0 --></label>
+        <name>Network_Comments_Pending_Approval_1_0</name>
+        <sections>
+            <label><!-- Feed Comments --></label>
+            <name>Feed Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Unpublished Feed Entities --></label>
+            <name>Unpublished Feed Entities</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Custom Recommendations 1.0 --></description>
+        <label><!-- Network Custom Recommendations 1.0 --></label>
+        <name>Network_Custom_Recommendations_1_0</name>
+        <sections>
+            <label><!-- Recommendation Metrics --></label>
+            <name>Recommendation Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Frozen Members 1.0 --></description>
+        <label><!-- Network Frozen Members 1.0 --></label>
+        <name>Network_Frozen_Members_1_0</name>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- User Login --></label>
+            <name>User Login</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Frozen Members 2.0 --></description>
+        <label><!-- Network Frozen Members 2.0 --></label>
+        <name>Network_Frozen_Members_2_0</name>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- User Login --></label>
+            <name>User Login</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Groups Activity 2.0 --></description>
+        <label><!-- Network Groups Activity 2.0 --></label>
+        <name>Network_Group_Activity_2_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Group Feed --></label>
+            <name>Group Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Group Membership 2.0 --></description>
+        <label><!-- Network Group Membership 2.0 --></label>
+        <name>Network_Group_Members_20</name>
+        <sections>
+            <label><!-- Group Members --></label>
+            <name>Group Members</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Group Membership 3.0 --></description>
+        <label><!-- Network Group Membership 3.0 --></label>
+        <name>Network_Group_Members_30</name>
+        <sections>
+            <label><!-- Group Members --></label>
+            <name>Group Members</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Groups Activity 3.0 --></description>
+        <label><!-- Network Groups Activity 3.0 --></label>
+        <name>Network_Groups_Activity_3_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Group Feed --></label>
+            <name>Group Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Groups Q&amp;A Activity 1.0 --></description>
+        <label><!-- Network Groups Q&amp;A Activity 1.0 --></label>
+        <name>Network_Groups_Q_A_Activity_1_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Group Feed --></label>
+            <name>Group Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Groups --></label>
+            <name>Groups</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Login History 2.0 --></description>
+        <label><!-- Network Login History 2.0 --></label>
+        <name>Network_Login_History_20</name>
+        <sections>
+            <label><!-- Login History --></label>
+            <name>Login History</name>
+        </sections>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Login History 3.0 --></description>
+        <label><!-- Network Login History 3.0 --></label>
+        <name>Network_Login_History_3_0</name>
+        <sections>
+            <label><!-- Login History --></label>
+            <name>Login History</name>
+        </sections>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Login History 4.0 --></description>
+        <label><!-- Network Login History 4.0 --></label>
+        <name>Network_Login_History_40</name>
+        <sections>
+            <label><!-- Login History --></label>
+            <name>Login History</name>
+        </sections>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Login History 5.0 --></description>
+        <label><!-- Network Login History 5.0 --></label>
+        <name>Network_Login_History_5_0</name>
+        <sections>
+            <label><!-- Login History --></label>
+            <name>Login History</name>
+        </sections>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Member Activity 1.0 --></description>
+        <label><!-- Network Member Activity 1.0 --></label>
+        <name>Network_Member_Activity_1_0</name>
+        <sections>
+            <label><!-- Chatter Activity --></label>
+            <name>Chatter Activity</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Members 2.0 --></description>
+        <label><!-- Network Members 2.0 --></label>
+        <name>Network_Members_20</name>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Members 3.0 --></description>
+        <label><!-- Network Members 3.0 --></label>
+        <name>Network_Members_30</name>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Membership Daily Metrics 2.0 --></description>
+        <label><!-- Network Membership Daily Metrics 2.0 --></label>
+        <name>Network_Membership_Daily_Metrics</name>
+        <sections>
+            <label><!-- Network Membership Daily Metrics --></label>
+            <name>Network Membership Daily Metrics</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Pending 1.0 --></description>
+        <label><!-- Network Moderation Pending 1.0 --></label>
+        <name>Network_Moderation_1_0</name>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation 2.0 --></description>
+        <label><!-- Network Moderation 2.0 --></label>
+        <name>Network_Moderation_20</name>
+        <sections>
+            <label><!-- Network Audits --></label>
+            <name>Network Audits</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Comments 1.0 --></description>
+        <label><!-- Network Moderation Flagged Comments 1.0 --></label>
+        <name>Network_Moderation_Flagged_Comments_1_0</name>
+        <sections>
+            <label><!-- Feed Comments --></label>
+            <name>Feed Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Comments 2.0 --></description>
+        <label><!-- Network Moderation Flagged Comments 2.0 --></label>
+        <name>Network_Moderation_Flagged_Comments_2_0</name>
+        <sections>
+            <label><!-- Feed Comments --></label>
+            <name>Feed Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Files 1.0 --></description>
+        <label><!-- Network Moderation Flagged Files 1.0 --></label>
+        <name>Network_Moderation_Flagged_Files_1_0</name>
+        <sections>
+            <label><!-- Content Documents --></label>
+            <name>Content Documents</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Files 2.0 --></description>
+        <label><!-- Network Moderation Flagged Files 2.0 --></label>
+        <name>Network_Moderation_Flagged_Files_2_0</name>
+        <sections>
+            <label><!-- Content Documents --></label>
+            <name>Content Documents</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Messages 1.0 --></description>
+        <label><!-- Network Moderation Flagged Messages 1.0 --></label>
+        <name>Network_Moderation_Flagged_Messages_1_0</name>
+        <sections>
+            <label><!-- Chatter Messages --></label>
+            <name>Chatter Messages</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Messages 2.0 --></description>
+        <label><!-- Network Moderation Flagged Messages 2.0 --></label>
+        <name>Network_Moderation_Flagged_Messages_2_0</name>
+        <sections>
+            <label><!-- Chatter Messages --></label>
+            <name>Chatter Messages</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Posts 1.0 --></description>
+        <label><!-- Network Moderation Flagged Posts 1.0 --></label>
+        <name>Network_Moderation_Flagged_Posts_1_0</name>
+        <sections>
+            <label><!-- Feed Posts --></label>
+            <name>Feed Posts</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Moderation Flagged Posts 2.0 --></description>
+        <label><!-- Network Moderation Flagged Posts 2.0 --></label>
+        <name>Network_Moderation_Flagged_Posts_2_0</name>
+        <sections>
+            <label><!-- Feed Posts --></label>
+            <name>Feed Posts</name>
+        </sections>
+        <sections>
+            <label><!-- Network Moderations --></label>
+            <name>Network Moderations</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Posts Pending Approval 1.0 --></description>
+        <label><!-- Network Posts Pending Approval 1.0 --></label>
+        <name>Network_Posts_Pending_Approval_1_0</name>
+        <sections>
+            <label><!-- Feed Posts --></label>
+            <name>Feed Posts</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Unpublished Feed Entities --></label>
+            <name>Unpublished Feed Entities</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Posts Pending Approval 2.0 --></description>
+        <label><!-- Network Posts Pending Approval 2.0 --></label>
+        <name>Network_Posts_Pending_Approval_2_0</name>
+        <sections>
+            <label><!-- Feed Posts --></label>
+            <name>Feed Posts</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Unpublished Feed Entities --></label>
+            <name>Unpublished Feed Entities</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Private Messages 2.0 --></description>
+        <label><!-- Network Private Messages 2.0 --></label>
+        <name>Network_Private_Messages_20</name>
+        <sections>
+            <label><!-- Chatter Messages --></label>
+            <name>Chatter Messages</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Private Messages 3.0 --></description>
+        <label><!-- Network Private Messages 3.0 --></label>
+        <name>Network_Private_Messages_30</name>
+        <sections>
+            <label><!-- Chatter Messages --></label>
+            <name>Chatter Messages</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Public Usage Daily Metrics 2.0 --></description>
+        <label><!-- Network Public Usage Daily Metrics 2.0 --></label>
+        <name>Network_Public_Usage_Daily_Metrics_20</name>
+        <sections>
+            <label><!-- Network Public Usage Daily Metrics --></label>
+            <name>Network Public Usage Daily Metrics</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Tenant Usage Entitlement WeeklyMetrics 2.0 --></description>
+        <label><!-- Network Tenant Usage Entitlement WeeklyMetrics 2.0 --></label>
+        <name>Network_Tenant_Usage_Entitlement_Weekly_Metrics</name>
+        <sections>
+            <label><!-- Network Tenant Usage Entitlement Weekly Metrics --></label>
+            <name>Network Tenant Usage Entitlement Weekly Metrics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Topic Assignments 2.0 --></description>
+        <label><!-- Network Topic Assignments 2.0 --></label>
+        <name>Network_Topic_Assignments_2_0</name>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Topic Assignments --></label>
+            <name>Topic Assignments</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Topic Assignments 3.0 --></description>
+        <label><!-- Network Topic Assignments 3.0 --></label>
+        <name>Network_Topic_Assignments_3_0</name>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Topic Assignments --></label>
+            <name>Topic Assignments</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Topics 2.0 --></description>
+        <label><!-- Network Topics 2.0 --></label>
+        <name>Network_Topics_2_0</name>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Topics --></label>
+            <name>Topics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network Topics 3.0 --></description>
+        <label><!-- Network Topics 3.0 --></label>
+        <name>Network_Topics_3_0</name>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- Topic Feed --></label>
+            <name>Topic Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Topics --></label>
+            <name>Topics</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network User Activity 2.0 --></description>
+        <label><!-- Network User Activity 2.0 --></label>
+        <name>Network_User_Activity_2_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- User Feed --></label>
+            <name>User Feed</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network User Activity 3.0 --></description>
+        <label><!-- Network User Activity 3.0 --></label>
+        <name>Network_User_Activity_3_0</name>
+        <sections>
+            <label><!-- Comments --></label>
+            <name>Comments</name>
+        </sections>
+        <sections>
+            <label><!-- Network Members --></label>
+            <name>Network Members</name>
+        </sections>
+        <sections>
+            <label><!-- Networks --></label>
+            <name>Networks</name>
+        </sections>
+        <sections>
+            <label><!-- User Feed --></label>
+            <name>User Feed</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Network User Licenses 1.0 --></description>
+        <label><!-- Network User Licenses 1.0 --></label>
+        <name>Network_User_Licenses_1_0</name>
+        <sections>
+            <label><!-- Users --></label>
+            <name>Users</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- OnlyJobs --></description>
+        <label><!-- OnlyJobs --></label>
+        <name>OnlyJobs</name>
+        <sections>
+            <label><!-- Jobs --></label>
+            <name>Jobs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- OnlyPayments --></description>
+        <label><!-- OnlyPayments --></label>
+        <name>OnlyPayments</name>
+        <sections>
+            <label><!-- Payments --></label>
+            <name>Payments</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- TestReport --></description>
+        <label><!-- TestReport --></label>
+        <name>TestReport</name>
+        <sections>
+            <label><!-- As --></label>
+            <name>As</name>
+        </sections>
+        <sections>
+            <label><!-- Bs --></label>
+            <name>Bs</name>
+        </sections>
+    </reportTypes>
+</Translations>
