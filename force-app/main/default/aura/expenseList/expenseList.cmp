@@ -6,7 +6,7 @@
                 <div class="itemTitle">{!v.expense.Name}</div>
             </a>
         <div class="recordItem">
-            <lightning:input type="number" value="{!v.expense.test40__Amount__c}" format=".00" label="Amount:"/>
+            <lightning:formattedNumber maximumFractionDigits="2" value="{!v.expense.test40__Amount__c}"/>
         </div>
         <div class="recordItem">
             <lightning:input type="text" readonly="true" value="{!v.expense.test40__Client__c}" label="Client:"/>
@@ -15,7 +15,7 @@
             <lightning:formattedDateTime  value="{!v.expense.test40__Date__c}" />
         </div>
         <div class="recordItem">
-            <lightning:input type="checkbox" value="{!v.expense.test40__Reimbursed__c}" click="{!c.update}" label="Reimbursed?"/>
+            <lightning:input type="checkbox" value="{!v.expense.test40__Reimbursed__c}" onchange="{!c.update}" label="Reimbursed?"/>
         </div>
         <div>
         Ciekawe czy sie pokaże

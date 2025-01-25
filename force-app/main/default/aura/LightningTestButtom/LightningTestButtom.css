@@ -2,7 +2,7 @@
    display: table; 
 }
 .THIS .button_incrementValue {
-        align: center;
+        /*align: center;*/
     }
 
 button.slds-button.slds-button--brand.button_incrementValue.test40LightningTestButtom {

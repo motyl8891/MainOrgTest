@@ -1,6 +1,6 @@
 <aura:component controller="LearningDataSelector" implements="flexipage:availableForAllPageTypes">
     <aura:attribute name="LearningDataArray" type="sObject[]"/>
-    <aura:attribute name="FiltredDataArray" type="sObject[]"/>
+    <aura:attribute name="FilteredDataArray" type="sObject[]"/>
     <aura:attribute name="msg" type="String" default="Apex" />
     <aura:attribute name="edit" type="Boolean" default="true"/>
     <aura:handler name="init" value="{!this}" action="{!c.getData}"/>

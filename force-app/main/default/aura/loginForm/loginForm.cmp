@@ -39,7 +39,7 @@
     
             <div id="sfdc_password_container" class="sfdc">
                 <span id="sfdc_lock" class="login-icon sfdc" data-icon="c"></span>
-                <lightning:input type="password"  value="" aura:id="password" placeholder="{!v.passwordLabel}" onchange="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc" label="{!v.passwordLabel}" labelClass="assistiveText"/>
+                <lightning:input type="password"  value="" aura:id="password" placeholder="{!v.passwordLabel}" onchange="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc assistiveText" label="{!v.passwordLabel}"/>
             </div>
     
             <div class="sfdc">

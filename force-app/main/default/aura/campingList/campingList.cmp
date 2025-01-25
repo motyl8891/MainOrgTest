@@ -22,7 +22,7 @@
     <lightning:button label="Get Camping"
               class="slds-button slds-button_brand"
               onclick="{!c.doInit}"/>
-    <lightning:button label="Save Campings"
+    <lightning:button label="Save Camping"
               class="slds-button slds-button_brand"
               onclick="{!c.saveRecords}"/>
     

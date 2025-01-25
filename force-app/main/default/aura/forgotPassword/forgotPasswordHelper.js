@@ -1,8 +1,8 @@
 ({
-    handleForgotPassword: function (component, event, helpler) {
+    handleForgotPassword: function (component, event, helper) {
         var username = component.find("username").get("v.value");
         var checkEmailUrl = component.get("v.checkEmailUrl");
-        var action = component.get("c.forgotPassowrd");
+        var action = component.get("c.forgotPassword");
         action.setParams({username:username, checkEmailUrl:checkEmailUrl});
         action.setCallback(this, function(a) {
             var rtnValue = a.getReturnValue();

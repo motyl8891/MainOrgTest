@@ -1,7 +1,5 @@
 <aura:component access="GLOBAL" extensible="false">
 	<aura:attribute access="GLOBAL" name="pdfData" type="String" description="PDF data in base64 encoded format"/>
-<a href="/resource/lcins1_pdfjs/web/viewer.html" download="newname" target="_blank" >Download Link</a>
 <input type="button" title="Test" onclick="PDFViewerApplication.download();" />
 
-	<iframe aura:id="pdfFrame" src="/resource/lcins1_pdfjs/web/viewer.html" class="pdfFrame" onload="{!c.loadpdf}"></iframe>
 </aura:component>

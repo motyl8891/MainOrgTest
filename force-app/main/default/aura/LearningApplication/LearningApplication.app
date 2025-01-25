@@ -27,7 +27,7 @@
         
         <div class="slds-panel">
             <div class="menuBar menuBar--down">
-                deedef
+                deeded
             </div>
             <lightning:spinner aura:id="spinner"/>
             <c:dataTable aura:id="dataTable" />

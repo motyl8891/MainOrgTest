@@ -24,7 +24,7 @@
     search : function(component, event, helper) {
         
         var query = component.find("inputQuery").get("v.value").replace('\\', '\\\\'),
-            val = '^(?=.*\\b' + $A.util.trim(query).split(/\s+/).join('\\b)(?=.*\\b') + ').*$',
+            // val = '^(?=.*\\b' + $A.util.trim(query).split(/\s+/).join('\\b)(?=.*\\b') + ').*$',
             reg = RegExp(val, 'i'),
             searchData = component.get("v.data"),
             searchResults = [],

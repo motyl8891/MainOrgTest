@@ -6,7 +6,6 @@
       <div class="menu-content">
         <lightning:buttonMenu >
             <lightning:button class="toggleButton" onclick="{!c.toggle}">
-                <img src="/resource/LightningAppResources/images/lightningC2.png" />
             </lightning:button>
             <!--<div aura:id="menuContent">
                 <div class="menu-Item">

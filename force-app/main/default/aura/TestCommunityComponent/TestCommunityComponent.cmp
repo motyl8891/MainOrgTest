@@ -5,7 +5,6 @@
 <!-- /> -->
 <aura:attribute name="type" type="String" default="Loading" />
 <aura:attribute name="pdfBlob" type="Blob" />
-<iframe aura:id="pdfFrame" src="/resource/lcins1_pdfjs/web/viewer.html" class="pdfFrame" onload="{!c.loadpdf}"></iframe>
 {!v.type}
 	<!--<aura:handler name="init" value="{!this}" action="{!c.initHandler}"/> -->
     Test component

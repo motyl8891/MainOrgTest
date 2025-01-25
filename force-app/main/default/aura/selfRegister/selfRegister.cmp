@@ -30,35 +30,35 @@
             </aura:renderIf>
             <div id="sfdc_username_container" class="sfdc">
                 <span id="sfdc_user" class="login-icon" data-icon="a"></span>
-                <lightning:input label="" type="text" value="" aura:id="firstname" placeholder="{!v.firstnameLabel}" keyup="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc"/>
+                <lightning:input label="" type="text" value="" aura:id="firstname" placeholder="{!v.firstnameLabel}" onchange="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc"/>
             </div>
 
             <div id="sfdc_nickname_container" class="sfdc">
                 <span id="sfdc_user" class="login-icon" data-icon="a"></span>
-                <lightning:input label="" type="text" value="" aura:id="lastname" placeholder="{!v.lastnameLabel}" keyup="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc"/>
+                <lightning:input label="" type="text" value="" aura:id="lastname" placeholder="{!v.lastnameLabel}" onchange="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc"/>
             </div>
 
             <div id="sfdc_email_container" class="sfdc">
                 <span id="sfdc_user" class="login-icon" data-icon="k"></span>
-                <lightning:input label="" type="text" value="" aura:id="email" placeholder="{!v.emailLabel}" keyup="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc"/>
+                <lightning:input label="" type="text" value="" aura:id="email" placeholder="{!v.emailLabel}" onchange="{!c.onKeyUp}" class="input sfdc_usernameinput sfdc"/>
             </div>
             
             <aura:iteration aura:id="extraFields" items="{!v.extraFields}" var="curField" indexVar="index">
                 <div id="sfdc_extrafield_container" class="sfdc">
                     <span id="sfdc_user" class="login-icon" data-icon="a"></span>
-                    <lightning:input label="" type="text" value="{!curField.value}" aura:id="{!curField.fieldPath}" placeholder="{!curField.label}" keyup="{!c.onKeyUp}" class="input sfdc_extrafieldinput sfdc"/>
+                    <lightning:input label="" type="text" value="{!curField.value}" aura:id="{!curField.fieldPath}" placeholder="{!curField.label}" onchange="{!c.onKeyUp}" class="input sfdc_extrafieldinput sfdc"/>
                 </div>
             </aura:iteration>
 
             <aura:renderIf isTrue="{!v.includePasswordField}">
                 <div id="sfdc_password_container" class="sfdc">
                     <span id="sfdc_lock" class="login-icon sfdc" data-icon="c"></span>
-                    <lightning:input label="" type="password" value="" aura:id="password" placeholder="{!v.passwordLabel}" keyup="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc"/>
+                    <lightning:input label="" type="password" value="" aura:id="password" placeholder="{!v.passwordLabel}" onchange="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc"/>
                 </div>
     
                 <div id="sfdc_confirm_password_container" class="sfdc">
                     <span id="sfdc_lock" class="login-icon sfdc" data-icon="c"></span>
-                    <lightning:input label="" type="password" value="" aura:id="confirmPassword" placeholder="{!v.confirmPasswordLabel}" keyup="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc"/>
+                    <lightning:input label="" type="password" value="" aura:id="confirmPassword" placeholder="{!v.confirmPasswordLabel}" onchange="{!c.onKeyUp}" class="input sfdc_passwordinput sfdc"/>
                 </div>
             </aura:renderIf>
 

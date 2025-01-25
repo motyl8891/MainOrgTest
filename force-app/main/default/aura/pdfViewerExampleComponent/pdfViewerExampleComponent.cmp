@@ -10,5 +10,5 @@
 	<a href="{!v.pdfDataDownload}" download="file.pdf">download</a>
 
 	<!-- {!v.pdfData} -->
-	<img src="http://sennheiser-brandzone.com/themes/custom/images/brand-visual.jpg"/>
+	<img alt="" src="http://sennheiser-brandzone.com/themes/custom/images/brand-visual.jpg"/>
 </aura:component>

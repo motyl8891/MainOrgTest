@@ -7,11 +7,11 @@
         component.set("v.communitySelfRegisterUrl", helper.getCommunitySelfRegisterUrl(component, event, helper));
     },
     
-    handleLogin: function (component, event, helpler) {
-        helpler.handleLogin(component, event, helpler);
+    handleLogin: function (component, event, helper) {
+        helpler.handleLogin(component, event, helper);
     },
     
-    setStartUrl: function (component, event, helpler) {
+    setStartUrl: function (component, event, helper) {
         var startUrl = event.getParam('startURL');
         if(startUrl) {
             component.set("v.startUrl", startUrl);

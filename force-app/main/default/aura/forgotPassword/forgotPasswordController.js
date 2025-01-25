@@ -1,11 +1,11 @@
 ({
-    handleForgotPassword: function (component, event, helpler) {
-        helpler.handleForgotPassword(component, event, helpler);
+    handleForgotPassword: function (component, event, helper) {
+        helpler.handleForgotPassword(component, event, helper);
     },
-    onKeyUp: function(component, event, helpler){
+    onKeyUp: function(component, event, helper){
     //checks for "enter" key
         if (event.getParam('keyCode')===13) {
-            helpler.handleForgotPassword(component, event, helpler);
+            helper.handleForgotPassword(component, event, helper);
         }
     }
 })
