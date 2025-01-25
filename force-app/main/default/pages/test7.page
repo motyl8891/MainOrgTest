@@ -8,14 +8,14 @@
         <apex:pageBlock title="Tooltip page block">
             <apex:outputPanel id="Enterprise">
 	        	<apex:pageBlockSection >
-		            <apex:pageBlockSectionItem helpText="{!$Label.ToolTipDescription}">
-		                <apex:outputLabel value="{!$Label.ToolTipLabel}"/>
+		            <apex:pageBlockSectionItem helpText="{!$Label.test40__ToolTipDescription}">
+		                <apex:outputLabel value="{!$Label.test40__ToolTipLabel}"/>
 				        <apex:inputField value="{!aObject.YesName__c}">
 			                <apex:actionSupport event="onchange" reRender="Enterprise"/>
 			          	</apex:inputField>
 				    </apex:pageBlockSectionItem>
-				    <apex:pageBlockSectionItem helpText="{!$Label.ToolTipDescription}">
-		                <apex:outputLabel value="{!$Label.ToolTipLabel}"/>
+				    <apex:pageBlockSectionItem helpText="{!$Label.test40__ToolTipDescription}">
+		                <apex:outputLabel value="{!$Label.test40__ToolTipLabel}"/>
 				        <apex:OutputField value="{!aObject.YesName__c}" />
 				    </apex:pageBlockSectionItem>
 	        	</apex:pageBlockSection>

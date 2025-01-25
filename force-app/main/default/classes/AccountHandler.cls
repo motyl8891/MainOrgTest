@@ -1,5 +1,12 @@
 public class AccountHandler {
 ///////////////////////////////aaff
+
+    /**
+     *
+     */
+    public AccountHandler() {
+    }
+
     public static Account insertNewAccount(String param) {
         Account acc = new Account();
         acc.Name = param;

@@ -5,13 +5,13 @@
     <confirmationTokenRequired>false</confirmationTokenRequired>
     <label>CTICustomButtons</label>
     <packageVersions>
-        <majorNumber>2</majorNumber>
-        <minorNumber>1</minorNumber>
-        <namespace>TOKENSEND</namespace>
-    </packageVersions>
-    <packageVersions>
         <majorNumber>8</majorNumber>
         <minorNumber>0</minorNumber>
         <namespace>ca_collab_2_0</namespace>
+    </packageVersions>
+    <packageVersions>
+        <majorNumber>1</majorNumber>
+        <minorNumber>7</minorNumber>
+        <namespace>sf_com_apps</namespace>
     </packageVersions>
 </ApexPage>

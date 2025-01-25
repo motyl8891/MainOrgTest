@@ -2,8 +2,8 @@
     <div class="slds-page-header" role="banner">
       <div class="slds-grid">
         <div class="slds-col">
-          <p class="slds-text-heading_label">Expenses</p>
-          <h1 class="slds-text-heading_medium">Camping List</h1>
+          <p class="slds-text-heading--label">Expenses</p>
+          <h1 class="slds-text-heading--medium">Camping List</h1>
         </div>
       </div>
     </div>

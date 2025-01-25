@@ -5,7 +5,7 @@ public class DonorManager
         get{return m_DonorCount;}
         set{m_DonorCount = value;}
     }
-    public final static Double Threshold = 500;
+    public final Double Threshold = 500;
     public BigDonor RetrieveBigDonor() {
         BigDonor d = new BigDonor('Richard');
         d.Name = 'Richard';
