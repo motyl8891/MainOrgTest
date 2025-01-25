@@ -1,9 +1,11 @@
 ({
 
 	loadpdf:function(component,event){
+		var pdfData;
+		var pdfjsframe;
 		try{
-			var pdfData = component.get('v.pdfData');
-			var pdfjsframe = component.find('pdfFrame')
+			pdfData = component.get('v.pdfData');
+			pdfjsframe = component.find('pdfFrame')
 			if(typeof pdfData != 'undefined'){
 				pdfjsframe.getElement().contentWindow.postMessage(pdfData,'*');	
 			}

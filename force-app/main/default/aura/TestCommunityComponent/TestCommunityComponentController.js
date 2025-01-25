@@ -1,12 +1,14 @@
 ({
     initHandler: function(component, event, helper) { 
-		console.log('initHandler');
-        var action = component.get('c.generatePdf');
+		var action;
+        console.log('initHandler');
+        action = component.get('c.generatePdf');
         console.log('action');
         action.setCallback(this, function(response) {
 		           
+            var templateData;
             if (response.getState() == 'SUCCESS') {
-                var templateData = response.getReturnValue();
+                templateData = response.getReturnValue();
                 console.log(templateData);
 
                  // var reader = new FileReader();

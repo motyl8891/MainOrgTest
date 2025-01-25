@@ -25,21 +25,23 @@
     },
     
     navigateToForgotPassword: function(cmp, event, helper) {
+        var attributes;
         var forgotPwdUrl = cmp.get("v.communityForgotPasswordUrl");
         if ($A.util.isUndefinedOrNull(forgotPwdUrl)) {
             forgotPwdUrl = cmp.get("v.forgotPasswordUrl");
         }
-        var attributes = { url: forgotPwdUrl };
+        attributes = { url: forgotPwdUrl };
         $A.get("e.force:navigateToURL").setParams(attributes).fire();
     },
     
     navigateToSelfRegister: function(cmp, event, helper) {
+        var attributes;
         var selrRegUrl = cmp.get("v.communitySelfRegisterUrl");
         if (selrRegUrl == null) {
             selrRegUrl = cmp.get("v.selfRegisterUrl");
         }
     
-        var attributes = { url: selrRegUrl };
+        attributes = { url: selrRegUrl };
         $A.get("e.force:navigateToURL").setParams(attributes).fire();
     } 
 })

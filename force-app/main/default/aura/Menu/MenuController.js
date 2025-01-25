@@ -10,8 +10,9 @@
     sendParam : function(component, event, helper) {
 		//helper.doSearch(component);
 		// console.log(event.getSource().getLocalId());
+        var searchTerm;
         component.set('v.term',"works!");
-        var searchTerm = event.getSource().getLocalId();
+        searchTerm = event.getSource().getLocalId();
         $A.get("e.c:dataTransferEvent").setParams({term: searchTerm}).fire();
 	}
 })

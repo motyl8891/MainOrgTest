@@ -6,6 +6,7 @@
         component.set('v.items', campingsArray);
         action.setParams({ "campingItem" : component.get('v.newItem') });
         action.setCallback(this, function(response) {
+            var errors;
             var state = response.getState(),fitredData = [], filter = "Apex";
 			if (state === "SUCCESS") {
        //        console.log(response.getReturnValue());
@@ -14,7 +15,7 @@
        //         }
        //         component.set("v.items",response.getReturnValue());
                 } else if (state === "ERROR") {
-                	var errors = response.getError();
+                	errors = response.getError();
                 	if (errors) {
                     	if (errors[0] && errors[0].message) {
                         	console.log("Error message: " + errors[0].message);
@@ -27,8 +28,9 @@
         $A.enqueueAction(action);       
     },
     clickCreateCamping : function(component, event, helper) {
+        var i;
         var campingsArray = component.get('v.items'), newCamping = JSON.parse(JSON.stringify(component.get('v.newItem'))), validateFlag = true, fieldNames = ["campingName", "campingQuantity", "campingPrice"];
-        for (var i = 0; i < fieldNames.length; i++) {
+        for (i = 0; i < fieldNames.length; i++) {
             validateFlag = validateFlag && helper.checkField(component, fieldNames[i]);
         }  
         if(validateFlag) {

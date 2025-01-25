@@ -11,11 +11,12 @@
          });
 
       action.setCallback(this, function(a) {
+         var toastEvent;
          var response = a.getReturnValue();
          var state = action.getState();
          if(component.isValid() && state == "SUCCESS"){
             $A.get("e.force:closeQuickAction").fire();
-            var toastEvent = $A.get("e.force:showToast");
+            toastEvent = $A.get("e.force:showToast");
             toastEvent.setParams({
                   "title": "Success!",
                "message": "The test user has been created."
@@ -47,6 +48,8 @@
       },
 
    validateEmail : function(component, event, helper) {
+      var apos;
+      var dotpos;
       var inputCmp = component.find("userEmail");
       var value = inputCmp.get("v.value");
 
@@ -55,8 +58,8 @@
          return;
       }
 
-      var apos = value.indexOf("@");
-      var dotpos = value.lastIndexOf(".");
+      apos = value.indexOf("@");
+      dotpos = value.lastIndexOf(".");
 
       if (apos<1||dotpos-apos<2){
          inputCmp.set("v.errors", [{message: "Email is not in the correct format: " + value}]);

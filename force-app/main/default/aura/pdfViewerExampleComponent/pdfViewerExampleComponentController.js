@@ -1,19 +1,23 @@
 ({
 	doInit : function(cmp, event, helper) {
-    console.log('initHandler');
-    var action = cmp.get('c.generatePdf');
+    var action;
+        console.log('initHandler');
+    action = cmp.get('c.generatePdf');
     console.log('action');
     action.setCallback(this, function(response) {
-      if (response.getState() == 'SUCCESS') {
-        var templateData = response.getReturnValue();
-        var pdfData = cmp.set("v.pdfData", response.getReturnValue());
+      var templateData;
+        var pdfData;
+        if (response.getState() == 'SUCCESS') {
+        templateData = response.getReturnValue();
+        pdfData = cmp.set("v.pdfData", response.getReturnValue());
       }
     });
     $A.enqueueAction(action);
 	},
   handleCreate: function(cmp, event, helper) {
-    console.log('test');
-    var pdfData = cmp.get("v.pdfData");
+    var pdfData;
+      console.log('test');
+    pdfData = cmp.get("v.pdfData");
     cmp.set('v.pdfDataDownload','data:application/pdf;base64,'+ cmp.get("v.pdfData"));
     $A.createComponent(
       "c:pdfViewer",
@@ -21,8 +25,9 @@
           "pdfData": pdfData
       },
       function(pdfViewer, status, errorMessage){
-        if (status === "SUCCESS") {
-          var pdfContainer = cmp.get("v.pdfContainer");
+        var pdfContainer;
+          if (status === "SUCCESS") {
+          pdfContainer = cmp.get("v.pdfContainer");
           pdfContainer.push(pdfViewer);
           cmp.set("v.pdfContainer", pdfContainer);
         }

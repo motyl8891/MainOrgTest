@@ -3,6 +3,7 @@
     doGetData : function(component, event) {
         var action = component.get("c.getCampingItem");
         action.setCallback(this, function(response) {
+            var errors;
             var state = response.getState(),fitredData = [], filter = "Apex";
 			if (state === "SUCCESS") {
                 component.set("v.camp", response.getReturnValue());
@@ -14,7 +15,7 @@
                 component.set("v.FiltredDataArray", fitredData);*/
                 //$A.get("e.c:SearchDataLoadEvent").setParams({searchData: response.getReturnValue()}).fire();
 			} else if (state === "ERROR") {
-                var errors = response.getError();
+                errors = response.getError();
                 if (errors) {
                     if (errors[0] && errors[0].message) {
                         console.log("Error message: " + errors[0].message);

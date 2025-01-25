@@ -9,10 +9,12 @@ self.updateTotal(component);
 $A.enqueueAction(action);
 },
 updateTotal : function(component) {
-var expenses = component.get("v.expenses");
+var i;
+    var e;
+    var expenses = component.get("v.expenses");
 var total = 0;
-for(var i=0; i<expenses.length; i++){
-var e = expenses[i];
+for(i=0; i<expenses.length; i++){
+e = expenses[i];
 total += e.namespace__Amount__c;
 }
 //Update counters

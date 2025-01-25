@@ -23,8 +23,10 @@
     
     search : function(component, event, helper) {
         
+        var i;
+        var j;
         var query = component.find("inputQuery").get("v.value").replace('\\', '\\\\'),
-            // val = '^(?=.*\\b' + $A.util.trim(query).split(/\s+/).join('\\b)(?=.*\\b') + ').*$',
+            val = '^(?=.*\\b',// + $A.util.trim(query).split(/\s+/).join('\\b)(?=.*\\b') + ').*$'
             reg = RegExp(val, 'i'),
             searchData = component.get("v.data"),
             searchResults = [],
@@ -34,10 +36,10 @@
             currentSearchDataId,
             currentSearchData;
         
-        for(var i=0; i < searchData.length; ++i) {
+        for(i=0; i < searchData.length; ++i) {
             currentSearchData = searchData[i];
             keys = Object.keys(currentSearchData);
-            for (var j = 0; j < keys.length; ++j) {
+            for (j = 0; j < keys.length; ++j) {
                 
                 text = currentSearchData[keys[j]]+"".replace(/\s+/g, ' ');
                 if(reg.test(text)) {
