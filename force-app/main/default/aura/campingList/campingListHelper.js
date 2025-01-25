@@ -5,8 +5,7 @@
         if ($A.util.isEmpty(fieldValue)){            
             requestedField.set("v.errors", [{message: fieldName + " can't be blank."}]);
             return false;
-        }
-        else {            
+        } else {
             requestedField.set("v.errors", null);
             return true;
         }

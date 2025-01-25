@@ -1,18 +1,10 @@
 import { LightningElement } from 'lwc';
-import { CloseActionScreenEvent } from 'lightning/actions';
 import {
-    FlowAttributeChangeEvent,
-    FlowNavigationNextEvent,
     FlowNavigationFinishEvent
 } from 'lightning/flowSupport';
 export default class CloseModalLWC extends LightningElement {
-    closeQuickAction() {
-        console.log('dsds');
-        this.dispatchEvent(new CloseActionScreenEvent());
-        
-    }
     connectedCallback() {
-        console.log('this conectedCallback ');
+        console.log('this connectedCallback ');
         
     } 
     renderedCallback() {
